@@ -1,0 +1,20 @@
+{
+  "id": "github:lingda-ai/dsh-plugin-replay",
+  "kind": "plugin",
+  "name": "dsh-plugin-replay",
+  "description": "黑匣子 · DSH 会话回放插件：时间轴 / 热点归因 / 会话对比，只记结构不记内容",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lingda-ai/dsh-plugin-replay",
+  "repositoryUrl": "https://github.com/lingda-ai/dsh-plugin-replay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10131
+}
