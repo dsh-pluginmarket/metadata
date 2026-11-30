@@ -1,0 +1,20 @@
+{
+  "id": "github:jjjjjjjjnnjnn/dsh-triage",
+  "kind": "plugin",
+  "name": "dsh-triage",
+  "description": "分诊台 / Triage — the judgment layer for DeepSeek Harness plugins: why a plugin silently disappeared, and whether a candidate survives your exact environment.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jjjjjjjjnnjnn/dsh-triage",
+  "repositoryUrl": "https://github.com/jjjjjjjjnnjnn/dsh-triage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10031
+}
