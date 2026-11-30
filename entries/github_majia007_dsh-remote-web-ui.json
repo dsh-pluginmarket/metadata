@@ -1,0 +1,20 @@
+{
+  "id": "github:majia007/dsh-remote-web-ui",
+  "kind": "plugin",
+  "name": "dsh-remote-web-ui",
+  "description": "Password-protected entry to the local DSH Web UI: an independent reverse proxy with its own login, no relay server or account system, usable behind any tunnel or port forwarder",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "majia007/dsh-remote-web-ui",
+  "repositoryUrl": "https://github.com/majia007/dsh-remote-web-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10382
+}
