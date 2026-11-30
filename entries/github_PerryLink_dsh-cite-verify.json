@@ -1,0 +1,20 @@
+{
+  "id": "github:PerryLink/dsh-cite-verify",
+  "kind": "plugin",
+  "name": "dsh-cite-verify",
+  "description": "Verify that a citation exists and that its metadata is right, for DeepSeek Harness: DOI / PMID / arXiv / BibTeX resolution through Crossref, PubMed and arXiv, field-by-field metadata comparison, version/duplicate/retraction observations, content-addressed response snapshots and a REP v1 evidence record. not_found is reported as skipped, never as fa",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PerryLink/dsh-cite-verify",
+  "repositoryUrl": "https://github.com/PerryLink/dsh-cite-verify",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10064
+}
