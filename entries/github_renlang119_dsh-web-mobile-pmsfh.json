@@ -1,0 +1,20 @@
+{
+  "id": "github:renlang119/dsh-web-mobile-pmsfh",
+  "kind": "plugin",
+  "name": "dsh-web-mobile-pmsfh",
+  "description": "DeepSeek Harness 的移动端页面插件，窄屏专用的独立对话界面，支持会话、附件、审批与工作区文件浏览，桌面端零改动。 A standalone mobile page for DeepSeek Harness with conversations, attachments, approvals and workspace file browsing. Desktop UI untouched.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "renlang119/dsh-web-mobile-pmsfh",
+  "repositoryUrl": "https://github.com/renlang119/dsh-web-mobile-pmsfh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10159
+}
