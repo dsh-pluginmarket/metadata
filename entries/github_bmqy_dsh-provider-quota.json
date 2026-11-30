@@ -1,0 +1,20 @@
+{
+  "id": "github:bmqy/dsh-provider-quota",
+  "kind": "plugin",
+  "name": "dsh-provider-quota",
+  "description": "DSH 插件：在对话输入框上方常驻展示所有已配置模型供应商的套餐余量（5 小时 / 每周 / 每月），悬停看明细。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bmqy/dsh-provider-quota",
+  "repositoryUrl": "https://github.com/bmqy/dsh-provider-quota",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10520
+}
