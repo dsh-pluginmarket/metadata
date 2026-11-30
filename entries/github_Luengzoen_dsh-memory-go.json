@@ -1,0 +1,20 @@
+{
+  "id": "github:Luengzoen/dsh-memory-go",
+  "kind": "plugin",
+  "name": "dsh-memory-go",
+  "description": "项目级跨会话记忆，一条记忆 = 一条带证据指针的离散断言。不是文档，不是可以一直往里堆东西的容器。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Luengzoen/dsh-memory-go",
+  "repositoryUrl": "https://github.com/Luengzoen/dsh-memory-go",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10421
+}
