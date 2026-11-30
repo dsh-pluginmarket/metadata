@@ -1,0 +1,20 @@
+{
+  "id": "github:monta-6969/dsh-compact-panel",
+  "kind": "plugin",
+  "name": "dsh-compact-panel",
+  "description": "Context compaction panel for DeepSeek Harness: per-preset thresholds, automatic compaction when idle, a manual compact button and a compaction counter.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "monta-6969/dsh-compact-panel",
+  "repositoryUrl": "https://github.com/monta-6969/dsh-compact-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10489
+}
