@@ -1,0 +1,20 @@
+{
+  "id": "github:sole373/dsh-token-usage",
+  "kind": "plugin",
+  "name": "dsh-token-usage",
+  "description": "Token usage analytics and model capability leaderboard for DeepSeek Harness - privacy-first, local session logs only.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sole373/dsh-token-usage",
+  "repositoryUrl": "https://github.com/sole373/dsh-token-usage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10339
+}
