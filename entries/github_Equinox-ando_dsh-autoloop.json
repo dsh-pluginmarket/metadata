@@ -1,0 +1,20 @@
+{
+  "id": "github:Equinox-ando/dsh-autoloop",
+  "kind": "plugin",
+  "name": "dsh-autoloop",
+  "description": "需求→证据门禁驱动的自主闭环交付插件：G0–G11 机器判定 + 34 文件骨架模板 + 零依赖 CLI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Equinox-ando/dsh-autoloop",
+  "repositoryUrl": "https://github.com/Equinox-ando/dsh-autoloop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10414
+}
