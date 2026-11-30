@@ -1,0 +1,20 @@
+{
+  "id": "github:Genkkk/dsh-command-deck",
+  "kind": "plugin",
+  "name": "dsh-command-deck",
+  "description": "Multi-project command deck for DeepSeek Harness: see what every agent is doing, where you are needed, and talk to several projects at once.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Genkkk/dsh-command-deck",
+  "repositoryUrl": "https://github.com/Genkkk/dsh-command-deck",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10086
+}
