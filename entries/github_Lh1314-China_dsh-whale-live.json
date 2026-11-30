@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-whale-live",
+  "kind": "plugin",
+  "name": "dsh-whale-live",
+  "description": "A left-sidebar live console for DeepSeek Harness: persona script, stream log, Bilibili danmaku, edge-tts speech, memory inbox. Windows.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-whale-live",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-whale-live",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10013
+}
