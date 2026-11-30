@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-videocall",
+  "kind": "plugin",
+  "name": "dsh-videocall",
+  "description": "Browser-to-browser WebRTC video call for DeepSeek Harness: VTuber avatar on one side, your camera on the other, plus a low-bitrate glance channel back to the model. Windows, LAN-first.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-videocall",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-videocall",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10016
+}
