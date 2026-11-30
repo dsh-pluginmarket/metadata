@@ -1,0 +1,20 @@
+{
+  "id": "github:Ariestar/sivtr",
+  "kind": "plugin",
+  "name": "sivtr",
+  "description": "A unified agent memory workspace for human and agent | 一个统一的agent记忆工作空间",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ariestar/sivtr",
+  "repositoryUrl": "https://github.com/Ariestar/sivtr",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10296
+}
