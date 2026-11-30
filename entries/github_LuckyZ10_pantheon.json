@@ -1,0 +1,20 @@
+{
+  "id": "github:LuckyZ10/pantheon",
+  "kind": "plugin",
+  "name": "pantheon",
+  "description": "Build software out of a web of agents — an open-source DeepSeek Harness plugin. 让不懂代码的人，也能造出自己的软件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LuckyZ10/pantheon",
+  "repositoryUrl": "https://github.com/LuckyZ10/pantheon",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10522
+}
