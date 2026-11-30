@@ -1,0 +1,20 @@
+{
+  "id": "github:fubai-fenzhi/dsh-team-room",
+  "kind": "plugin",
+  "name": "dsh-team-room",
+  "description": "DSH team room as a plugin: chat, tasks, release requests, members, ownership and unread receipts, mounted on DSH webServer.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fubai-fenzhi/dsh-team-room",
+  "repositoryUrl": "https://github.com/fubai-fenzhi/dsh-team-room",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10188
+}
