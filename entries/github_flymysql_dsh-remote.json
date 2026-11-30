@@ -1,0 +1,20 @@
+{
+  "id": "github:flymysql/dsh-remote",
+  "kind": "plugin",
+  "name": "dsh-remote",
+  "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "flymysql/dsh-remote",
+  "repositoryUrl": "https://github.com/flymysql/dsh-remote",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10537
+}
