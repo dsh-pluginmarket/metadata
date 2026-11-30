@@ -1,0 +1,20 @@
+{
+  "id": "github:kittimzhe/dsh-session-eval",
+  "kind": "plugin",
+  "name": "dsh-session-eval",
+  "description": "Retrospective evaluation for DeepSeek Harness agent sessions: deterministic grade cards + cross-session regression diffs over persisted logs — no benchmarks, no LLM judges",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kittimzhe/dsh-session-eval",
+  "repositoryUrl": "https://github.com/kittimzhe/dsh-session-eval",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10353
+}
