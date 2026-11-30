@@ -1,0 +1,20 @@
+{
+  "id": "github:Fahaoxi/dsh-tdx-tools",
+  "kind": "plugin",
+  "name": "dsh-tdx-tools",
+  "description": "DeepSeek Harness 插件：将通达信 MCP 行情服务注册为 13 个原生工具，覆盖实时行情、K 线、期权链、条件选股、F10 财务、新闻公告、研报与宏观数据；共用常驻会话，服务端回收时自动重新握手。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Fahaoxi/dsh-tdx-tools",
+  "repositoryUrl": "https://github.com/Fahaoxi/dsh-tdx-tools",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10166
+}
