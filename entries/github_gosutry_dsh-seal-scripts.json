@@ -1,0 +1,20 @@
+{
+  "id": "github:gosutry/dsh-seal-scripts",
+  "kind": "plugin",
+  "name": "dsh-seal-scripts",
+  "description": "DeepSeek Harness (DSH) plugin: seal a working command chain into an executable tool script that carries a manifest, per-file sha256 and a line in the system prompt, then run it verbatim in any later session. Backed by review files that survive compaction.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "gosutry/dsh-seal-scripts",
+  "repositoryUrl": "https://github.com/gosutry/dsh-seal-scripts",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10383
+}
