@@ -1,0 +1,20 @@
+{
+  "id": "github:flowingchar/dsh-direct-human-style",
+  "kind": "plugin",
+  "name": "dsh-direct-human-style",
+  "description": "Always-on direct human style contract for DeepSeek Harness: strips GPT and DeepSeek filler from every reply, with a prose scanner.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "flowingchar/dsh-direct-human-style",
+  "repositoryUrl": "https://github.com/flowingchar/dsh-direct-human-style",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10399
+}
