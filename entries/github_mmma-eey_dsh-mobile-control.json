@@ -1,0 +1,20 @@
+{
+  "id": "github:mmma-eey/dsh-mobile-control",
+  "kind": "plugin",
+  "name": "dsh-mobile-control",
+  "description": "Android and browser access to DeepSeek Harness via a Windows Cordis plugin and private Tailscale HTTPS.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mmma-eey/dsh-mobile-control",
+  "repositoryUrl": "https://github.com/mmma-eey/dsh-mobile-control",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10225
+}
