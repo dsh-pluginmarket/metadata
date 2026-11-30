@@ -1,0 +1,20 @@
+{
+  "id": "github:flumpfox/dsh-knowledge-base",
+  "kind": "plugin",
+  "name": "dsh-knowledge-base",
+  "description": "Local knowledge bases for the DSH agent, built from external sources. Confluence Server / Data Center is supported today — over its REST API or from an HTML export zip — and so is Jira Server / Data Center, over REST API 2 and a JQL query, and an Obsidian vault: a local folder or a git repository, with frontmatter, [[wikilinks]] and attachments.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "flumpfox/dsh-knowledge-base",
+  "repositoryUrl": "https://github.com/flumpfox/dsh-knowledge-base",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10236
+}
