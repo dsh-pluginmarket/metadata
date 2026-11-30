@@ -1,0 +1,20 @@
+{
+  "id": "github:rezon-aki/dsh-context-relay",
+  "kind": "plugin",
+  "name": "dsh-context-relay",
+  "description": "Context relay plugin for DeepSeek Harness (DSH): phase protocol, budget sentinel, controlled compaction and bounded handoffs to fresh sessions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rezon-aki/dsh-context-relay",
+  "repositoryUrl": "https://github.com/rezon-aki/dsh-context-relay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10303
+}
