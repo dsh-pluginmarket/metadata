@@ -1,0 +1,20 @@
+{
+  "id": "github:1194868144/dsh-learning-coach",
+  "kind": "plugin",
+  "name": "dsh-learning-coach",
+  "description": "Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "1194868144/dsh-learning-coach",
+  "repositoryUrl": "https://github.com/1194868144/dsh-learning-coach",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10343
+}
