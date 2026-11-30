@@ -1,0 +1,20 @@
+{
+  "id": "github:Rui-Huang-dotcom/dsh-qihuang-workspace",
+  "kind": "plugin",
+  "name": "dsh-qihuang-workspace",
+  "description": "基于 DeepSeek Harness 的中医经典 AI 研习工作台，支持《伤寒论》背诵、间隔复习、默写练习与 AI 伴学。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Rui-Huang-dotcom/dsh-qihuang-workspace",
+  "repositoryUrl": "https://github.com/Rui-Huang-dotcom/dsh-qihuang-workspace",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10219
+}
