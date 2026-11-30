@@ -1,0 +1,20 @@
+{
+  "id": "github:NanQiaoMi/dsh-agent-team-workflow",
+  "kind": "plugin",
+  "name": "dsh-agent-team-workflow",
+  "description": "DeepSeek Harness 插件：Agent Team 工作流、协作互评、实时看板、并行 worktree 隔离与工具沙箱",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NanQiaoMi/dsh-agent-team-workflow",
+  "repositoryUrl": "https://github.com/NanQiaoMi/dsh-agent-team-workflow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10045
+}
