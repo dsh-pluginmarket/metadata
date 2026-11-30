@@ -1,0 +1,20 @@
+{
+  "id": "github:lingda-ai/dsh-plugin-vault",
+  "kind": "plugin",
+  "name": "dsh-plugin-vault",
+  "description": "机库 · DSH 配置备份与回滚：装插件/改 profile 前拍快照，改坏了用一条命令退回。凭据永不复制。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lingda-ai/dsh-plugin-vault",
+  "repositoryUrl": "https://github.com/lingda-ai/dsh-plugin-vault",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10125
+}
