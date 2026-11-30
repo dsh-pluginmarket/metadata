@@ -1,0 +1,20 @@
+{
+  "id": "github:MaxBill/dsh-file-explorer",
+  "kind": "plugin",
+  "name": "dsh-file-explorer",
+  "description": "DeepSeek Harness中的文件管理插件，可以管理本地文件，并快捷的和会话等联动操作",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MaxBill/dsh-file-explorer",
+  "repositoryUrl": "https://github.com/MaxBill/dsh-file-explorer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10059
+}
