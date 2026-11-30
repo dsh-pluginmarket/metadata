@@ -1,0 +1,20 @@
+{
+  "id": "github:mystic7c/dsh-superagent-panel",
+  "kind": "plugin",
+  "name": "dsh-superagent-panel",
+  "description": "DSH（DeepSeek Harness）的「超级智能体」管理面板：群消息 → 评估接单 → worker → 闸门 → MR → 合并 → UAT → 验收。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mystic7c/dsh-superagent-panel",
+  "repositoryUrl": "https://github.com/mystic7c/dsh-superagent-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10524
+}
