@@ -1,0 +1,20 @@
+{
+  "id": "github:kedeshuai/dsh-plugin",
+  "kind": "plugin",
+  "name": "dsh-plugin",
+  "description": "233",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kedeshuai/dsh-plugin",
+  "repositoryUrl": "https://github.com/kedeshuai/dsh-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10470
+}
