@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaonerner0821/dsh-toolcast",
+  "kind": "plugin",
+  "name": "dsh-toolcast",
+  "description": "Live per-tool panels for AI tool calls in DeepSeek Harness: terminal, editor, Git diff, thinking and more",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaonerner0821/dsh-toolcast",
+  "repositoryUrl": "https://github.com/xiaonerner0821/dsh-toolcast",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10440
+}
