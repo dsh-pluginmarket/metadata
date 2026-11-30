@@ -1,0 +1,20 @@
+{
+  "id": "github:Alail691/dsh-better-workplace",
+  "kind": "plugin",
+  "name": "dsh-better-workplace",
+  "description": "Per-session isolated workspace subdirectories for DeepSeek Harness (DSH). Every chat gets its own organized folder — no more cluttered workplace root.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Alail691/dsh-better-workplace",
+  "repositoryUrl": "https://github.com/Alail691/dsh-better-workplace",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10195
+}
