@@ -1,0 +1,20 @@
+{
+  "id": "github:ppmchen/dsh-timeback",
+  "kind": "plugin",
+  "name": "dsh-timeback",
+  "description": "abab",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ppmchen/dsh-timeback",
+  "repositoryUrl": "https://github.com/ppmchen/dsh-timeback",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10300
+}
