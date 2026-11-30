@@ -1,0 +1,20 @@
+{
+  "id": "github:TwinsEarth/Ai-PRISON",
+  "kind": "plugin",
+  "name": "Ai-PRISON",
+  "description": "AI Prison — defensive infrastructure for graded capability deprivation, isolation, revocation and behavioral correction of AI Agents.QQ交流群：1128556343",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TwinsEarth/Ai-PRISON",
+  "repositoryUrl": "https://github.com/TwinsEarth/Ai-PRISON",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10543
+}
