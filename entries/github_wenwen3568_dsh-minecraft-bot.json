@@ -1,0 +1,20 @@
+{
+  "id": "github:wenwen3568/dsh-minecraft-bot",
+  "kind": "plugin",
+  "name": "dsh-minecraft-bot",
+  "description": "让 DeepSeek Harness 真的玩 Minecraft：AI 能挖矿、合成、打怪、pvp等，基于原作者yzi1b/whale-craft进行了一些魔改",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wenwen3568/dsh-minecraft-bot",
+  "repositoryUrl": "https://github.com/wenwen3568/dsh-minecraft-bot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10027
+}
