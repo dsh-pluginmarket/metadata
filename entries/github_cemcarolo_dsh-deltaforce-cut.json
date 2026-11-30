@@ -1,0 +1,20 @@
+{
+  "id": "github:cemcarolo/dsh-deltaforce-cut",
+  "kind": "plugin",
+  "name": "dsh-deltaforce-cut",
+  "description": "Cut Delta Force recordings into kill highlights and JianyingPro drafts.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cemcarolo/dsh-deltaforce-cut",
+  "repositoryUrl": "https://github.com/cemcarolo/dsh-deltaforce-cut",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10046
+}
