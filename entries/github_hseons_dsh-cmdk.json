@@ -1,0 +1,20 @@
+{
+  "id": "github:hseons/dsh-cmdk",
+  "kind": "plugin",
+  "name": "dsh-cmdk",
+  "description": "⌘K command palette for DeepSeek Harness: session and full-text search with message-level jumps, query modes, and a provider API for plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hseons/dsh-cmdk",
+  "repositoryUrl": "https://github.com/hseons/dsh-cmdk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10294
+}
