@@ -1,0 +1,20 @@
+{
+  "id": "github:KKKcrk126/dsh-work-countdown",
+  "kind": "plugin",
+  "name": "dsh-work-countdown",
+  "description": "A live clock-out countdown for the DeepSeek Harness left sidebar.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KKKcrk126/dsh-work-countdown",
+  "repositoryUrl": "https://github.com/KKKcrk126/dsh-work-countdown",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10100
+}
