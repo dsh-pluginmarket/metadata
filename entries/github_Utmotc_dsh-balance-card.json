@@ -1,0 +1,20 @@
+{
+  "id": "github:Utmotc/dsh-balance-card",
+  "kind": "plugin",
+  "name": "dsh-balance-card",
+  "description": "Self-contained dsh Web sidebar card for provider balance and quota: four visual styles, per-vendor monitoring, 21 direct vendor integrations, no plugin dependencies.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Utmotc/dsh-balance-card",
+  "repositoryUrl": "https://github.com/Utmotc/dsh-balance-card",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10128
+}
