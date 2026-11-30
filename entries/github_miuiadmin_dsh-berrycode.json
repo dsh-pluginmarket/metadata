@@ -1,0 +1,20 @@
+{
+  "id": "github:miuiadmin/dsh-berrycode",
+  "kind": "plugin",
+  "name": "dsh-berrycode",
+  "description": "Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miuiadmin/dsh-berrycode",
+  "repositoryUrl": "https://github.com/miuiadmin/dsh-berrycode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10329
+}
