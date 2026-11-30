@@ -1,0 +1,20 @@
+{
+  "id": "github:meng-lx/dsh-blueprint-tree",
+  "kind": "plugin",
+  "name": "dsh-blueprint-tree",
+  "description": "给 AI 一张工作图，给你一张检查图。DeepSeek Harness 可执行蓝图：按子图组织项目，按单元查看依赖、修改和测试。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "meng-lx/dsh-blueprint-tree",
+  "repositoryUrl": "https://github.com/meng-lx/dsh-blueprint-tree",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10392
+}
