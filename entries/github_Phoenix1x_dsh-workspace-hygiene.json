@@ -1,0 +1,20 @@
+{
+  "id": "github:Phoenix1x/dsh-workspace-hygiene",
+  "kind": "plugin",
+  "name": "dsh-workspace-hygiene",
+  "description": "DSH 工作区临时文件卫生插件：下发临时文件纪律、注入 DSH_TMP，只软删除地回收临时区与散落产物",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Phoenix1x/dsh-workspace-hygiene",
+  "repositoryUrl": "https://github.com/Phoenix1x/dsh-workspace-hygiene",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10137
+}
