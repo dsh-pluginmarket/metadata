@@ -1,0 +1,20 @@
+{
+  "id": "github:tu10ng/dsh-nightshift",
+  "kind": "plugin",
+  "name": "dsh-nightshift",
+  "description": "DSH 夜班：/nightshift 把当前 Session 变成 Router，拆分任务、下发给 Worker 执行、验收并写总结报告",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tu10ng/dsh-nightshift",
+  "repositoryUrl": "https://github.com/tu10ng/dsh-nightshift",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10582
+}
