@@ -1,0 +1,20 @@
+{
+  "id": "github:yoza10635/dsh-argp",
+  "kind": "plugin",
+  "name": "dsh-argp",
+  "description": "dsh 的上下文压缩插件：工具结果按实体标签确定性剪枝（0 LLM），对话正文只在压缩事务内 LLM 摘要，剪掉的原文可按标签逐字召回，必超窗的请求先压后发。 Context compaction plugin for dsh (DeepSeek Harness): deterministic entity-label pruning of tool results (0 LLM), LLM prose summaries only inside compaction transactions, verbatim recall of pruned text by label, over-window requests compacted before sending.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yoza10635/dsh-argp",
+  "repositoryUrl": "https://github.com/yoza10635/dsh-argp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10040
+}
