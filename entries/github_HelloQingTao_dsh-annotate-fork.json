@@ -1,0 +1,20 @@
+{
+  "id": "github:HelloQingTao/dsh-annotate-fork",
+  "kind": "plugin",
+  "name": "dsh-annotate-fork",
+  "description": "Fork of dsh-annotate: element annotation and review panel for DeepSeek Harness (published as @zfgcta/dsh-annotate)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HelloQingTao/dsh-annotate-fork",
+  "repositoryUrl": "https://github.com/HelloQingTao/dsh-annotate-fork",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10044
+}
