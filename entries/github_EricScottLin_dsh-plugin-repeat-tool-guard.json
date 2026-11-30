@@ -1,0 +1,20 @@
+{
+  "id": "github:EricScottLin/dsh-plugin-repeat-tool-guard",
+  "kind": "plugin",
+  "name": "dsh-plugin-repeat-tool-guard",
+  "description": "Unattended runaway guard for DeepSeek Harness: normalises web-fetch targets, caps repeats, and cancels a turn after 60 tool calls, 30 fetches, or 15 minutes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "EricScottLin/dsh-plugin-repeat-tool-guard",
+  "repositoryUrl": "https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10012
+}
