@@ -1,0 +1,20 @@
+{
+  "id": "github:cyhgit2026/dsh-judgment-vault",
+  "kind": "plugin",
+  "name": "dsh-judgment-vault",
+  "description": "Related DeepSeek Harness project: cyhgit2026/dsh-judgment-vault",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cyhgit2026/dsh-judgment-vault",
+  "repositoryUrl": "https://github.com/cyhgit2026/dsh-judgment-vault",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10559
+}
