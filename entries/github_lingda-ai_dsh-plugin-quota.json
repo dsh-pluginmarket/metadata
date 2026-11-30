@@ -1,0 +1,20 @@
+{
+  "id": "github:lingda-ai/dsh-plugin-quota",
+  "kind": "plugin",
+  "name": "dsh-plugin-quota",
+  "description": "航油 · 周期预算与熔断：按日/周/月给 Agent 花费设额度，到线通知或降级模型。DSH 插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lingda-ai/dsh-plugin-quota",
+  "repositoryUrl": "https://github.com/lingda-ai/dsh-plugin-quota",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10129
+}
