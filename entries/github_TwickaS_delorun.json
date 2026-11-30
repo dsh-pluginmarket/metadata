@@ -1,0 +1,20 @@
+{
+  "id": "github:TwickaS/delorun",
+  "kind": "plugin",
+  "name": "delorun",
+  "description": "Your harness. No limits. An agent harness you shape to your own work: change anything, undo everything. Built on DeepSeek Harness; runs its plugins and imports your chats. Run it with `npx delorun`.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TwickaS/delorun",
+  "repositoryUrl": "https://github.com/TwickaS/delorun",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10183
+}
