@@ -1,0 +1,20 @@
+{
+  "id": "github:Bobnemimimmi/dsh-content-width-ruler",
+  "kind": "plugin",
+  "name": "dsh-content-width-ruler",
+  "description": "拖动会话正文宽度的原生拖拽条时，在指针旁显示正文边界相对默认宽度的实时读数。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Bobnemimimmi/dsh-content-width-ruler",
+  "repositoryUrl": "https://github.com/Bobnemimimmi/dsh-content-width-ruler",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10255
+}
