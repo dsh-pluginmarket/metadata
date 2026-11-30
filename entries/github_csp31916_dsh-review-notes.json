@@ -1,0 +1,20 @@
+{
+  "id": "github:csp31916/dsh-review-notes",
+  "kind": "plugin",
+  "name": "dsh-review-notes",
+  "description": "在DeepSeek Harness的文件预览里直接加审阅批注，一次转成Agent能执行的带文件、行号和原文引用修改指令，简化多轮修改中撰写提示词时难以确定修改内容和方法的问题。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "csp31916/dsh-review-notes",
+  "repositoryUrl": "https://github.com/csp31916/dsh-review-notes",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10560
+}
