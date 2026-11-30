@@ -1,0 +1,20 @@
+{
+  "id": "github:Z-Mackintosh/dsh-plugin-sufe-portal",
+  "kind": "plugin",
+  "name": "dsh-plugin-sufe-portal",
+  "description": "SUFE portal / EAMS / Canvas tools for DeepSeek Harness (DSH plugin + market index)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Z-Mackintosh/dsh-plugin-sufe-portal",
+  "repositoryUrl": "https://github.com/Z-Mackintosh/dsh-plugin-sufe-portal",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10099
+}
