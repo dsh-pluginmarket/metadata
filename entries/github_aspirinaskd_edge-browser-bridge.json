@@ -1,0 +1,20 @@
+{
+  "id": "github:aspirinaskd/edge-browser-bridge",
+  "kind": "plugin",
+  "name": "edge-browser-bridge",
+  "description": "把用户自己的 Edge 交给 Agent：MV3 扩展 + 本地桥接，通过 MCP 暴露浏览器自动化能力，后台静默执行，不抢前台、不抢屏、不闪、不开新实例。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "aspirinaskd/edge-browser-bridge",
+  "repositoryUrl": "https://github.com/aspirinaskd/edge-browser-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10556
+}
