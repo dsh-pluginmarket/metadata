@@ -1,0 +1,20 @@
+{
+  "id": "github:ac0033/skills",
+  "kind": "plugin",
+  "name": "skills",
+  "description": "面向 Claude Code、Codex、DeepSeek Harness 及其他 Agent 的工具与插件集合。各工具独立维护、按需安装，涵盖产品设计、软件工程与交付。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ac0033/skills",
+  "repositoryUrl": "https://github.com/ac0033/skills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10248
+}
