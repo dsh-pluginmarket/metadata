@@ -1,0 +1,20 @@
+{
+  "id": "github:nia-teams/agent-bridge",
+  "kind": "plugin",
+  "name": "agent-bridge",
+  "description": "Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nia-teams/agent-bridge",
+  "repositoryUrl": "https://github.com/nia-teams/agent-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10114
+}
