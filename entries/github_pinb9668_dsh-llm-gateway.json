@@ -1,0 +1,20 @@
+{
+  "id": "github:pinb9668/dsh-llm-gateway",
+  "kind": "plugin",
+  "name": "dsh-llm-gateway",
+  "description": "Local OpenAI-compatible gateway that exposes every model registered in DeepSeek Harness (DSH) to Codex and other OpenAI clients.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pinb9668/dsh-llm-gateway",
+  "repositoryUrl": "https://github.com/pinb9668/dsh-llm-gateway",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10445
+}
