@@ -1,0 +1,20 @@
+{
+  "id": "github:rezon-aki/dsh-streamfold",
+  "kind": "plugin",
+  "name": "dsh-streamfold",
+  "description": "流式折叠：运行中只留最新思考小窗，其余过程行折成一条摘要，跑完滑回你的提问；逐帧推进，折叠内容 Ctrl+F 可搜。 · DSH transcript fold: newest thinking window open, the rest in one summary, then back to your prompt.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rezon-aki/dsh-streamfold",
+  "repositoryUrl": "https://github.com/rezon-aki/dsh-streamfold",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10416
+}
