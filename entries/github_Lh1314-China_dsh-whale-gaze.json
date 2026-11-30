@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-whale-gaze",
+  "kind": "plugin",
+  "name": "dsh-whale-gaze",
+  "description": "Always-on, cheap eyes for DeepSeek Harness: watch a camera or a video window locally and let the avatar's eyes follow. No screenshots, no uploads.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-whale-gaze",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-whale-gaze",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10014
+}
