@@ -1,0 +1,20 @@
+{
+  "id": "github:Bigkingcn/dsh-goofish",
+  "kind": "plugin",
+  "name": "dsh-goofish",
+  "description": "闲鱼监控 · 在 DeepSeek Harness 里部署、运行和管理 ai-goofish-monitor：对话查货、定时汇报、管理面板。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Bigkingcn/dsh-goofish",
+  "repositoryUrl": "https://github.com/Bigkingcn/dsh-goofish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10276
+}
