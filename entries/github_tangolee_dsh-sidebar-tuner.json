@@ -1,0 +1,20 @@
+{
+  "id": "github:tangolee/dsh-sidebar-tuner",
+  "kind": "plugin",
+  "name": "dsh-sidebar-tuner",
+  "description": "DSH 桌面端侧栏样式与对话区排版：字体选择与修改、双栏布局、桌面端图标列设置、终端字体 | Sidebar and conversation typography for the DSH desktop UI: font picking and editing, two-column layout, icon rail settings, terminal fonts",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tangolee/dsh-sidebar-tuner",
+  "repositoryUrl": "https://github.com/tangolee/dsh-sidebar-tuner",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10143
+}
