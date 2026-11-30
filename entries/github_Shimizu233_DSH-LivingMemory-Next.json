@@ -1,0 +1,20 @@
+{
+  "id": "github:Shimizu233/DSH-LivingMemory-Next",
+  "kind": "plugin",
+  "name": "DSH-LivingMemory-Next",
+  "description": "一个适用于 DeepSeek Harness 的本地长期记忆插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Shimizu233/DSH-LivingMemory-Next",
+  "repositoryUrl": "https://github.com/Shimizu233/DSH-LivingMemory-Next",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10459
+}
