@@ -1,0 +1,20 @@
+{
+  "id": "github:lightrabbit/dsh-session-webhook",
+  "kind": "plugin",
+  "name": "dsh-session-webhook",
+  "description": "Per-session inbound webhook endpoints for DeepSeek Harness: named, revocable URLs that deliver one message into exactly one existing session.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lightrabbit/dsh-session-webhook",
+  "repositoryUrl": "https://github.com/lightrabbit/dsh-session-webhook",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10173
+}
