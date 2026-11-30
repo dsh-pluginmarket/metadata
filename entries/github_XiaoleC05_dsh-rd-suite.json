@@ -1,0 +1,20 @@
+{
+  "id": "github:XiaoleC05/dsh-rd-suite",
+  "kind": "plugin",
+  "name": "dsh-rd-suite",
+  "description": "DeepSeek Harness 研发套件：模式预设、卡片增强、context7、代码格式化与 GitHub Issue 流程（单包合并）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "XiaoleC05/dsh-rd-suite",
+  "repositoryUrl": "https://github.com/XiaoleC05/dsh-rd-suite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10584
+}
