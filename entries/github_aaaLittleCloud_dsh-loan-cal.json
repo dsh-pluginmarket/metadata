@@ -1,0 +1,20 @@
+{
+  "id": "github:aaaLittleCloud/dsh-loan-cal",
+  "kind": "plugin",
+  "name": "dsh-loan-cal",
+  "description": "Strict-convention loan math for DeepSeek Harness: real APR from installment fees, amortization schedules, bank-statement audits, prepayment break-even, offer comparison and LPR repricing. Zero dependencies.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "aaaLittleCloud/dsh-loan-cal",
+  "repositoryUrl": "https://github.com/aaaLittleCloud/dsh-loan-cal",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10326
+}
