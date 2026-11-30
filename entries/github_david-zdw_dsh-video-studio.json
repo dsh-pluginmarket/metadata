@@ -1,0 +1,20 @@
+{
+  "id": "github:david-zdw/dsh-video-studio",
+  "kind": "plugin",
+  "name": "dsh-video-studio",
+  "description": "DSH sidebar video workbench for Seedance / MiniMax: prompt studio, reference library, case presets and camera control.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "david-zdw/dsh-video-studio",
+  "repositoryUrl": "https://github.com/david-zdw/dsh-video-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10185
+}
