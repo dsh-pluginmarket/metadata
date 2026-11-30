@@ -1,0 +1,20 @@
+{
+  "id": "github:leinian114514/dsh-memory",
+  "kind": "plugin",
+  "name": "dsh-memory",
+  "description": "DSH 自托管记忆插件：四层 SQLite 记忆库 + BM25 中文检索 + 首轮与命中注入 + 项目核心 + 方案清单 + 时间轴还原 + 冲突治理 + 侧栏面板。零运行时依赖。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "leinian114514/dsh-memory",
+  "repositoryUrl": "https://github.com/leinian114514/dsh-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10565
+}
