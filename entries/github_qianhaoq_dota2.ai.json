@@ -1,0 +1,20 @@
+{
+  "id": "github:qianhaoq/dota2.ai",
+  "kind": "plugin",
+  "name": "dota2.ai",
+  "description": "An evidence-first Dota 2 post-match coach — web, JSON API, CLI and MCP. 拿证据说话的 Dota 2 赛后教练。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qianhaoq/dota2.ai",
+  "repositoryUrl": "https://github.com/qianhaoq/dota2.ai",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10401
+}
