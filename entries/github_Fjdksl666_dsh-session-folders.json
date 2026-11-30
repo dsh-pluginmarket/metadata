@@ -1,0 +1,20 @@
+{
+  "id": "github:Fjdksl666/dsh-session-folders",
+  "kind": "plugin",
+  "name": "dsh-session-folders",
+  "description": "会话夹子：把不常用的会话收进 DSH 侧栏底部的文件夹（DSH 插件）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Fjdksl666/dsh-session-folders",
+  "repositoryUrl": "https://github.com/Fjdksl666/dsh-session-folders",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10089
+}
