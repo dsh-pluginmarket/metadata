@@ -1,0 +1,20 @@
+{
+  "id": "github:NoneadChina/Nonead-DSH-Desktop",
+  "kind": "plugin",
+  "name": "Nonead-DSH-Desktop",
+  "description": "Nonead-DSH-Desktop An open-source desktop client for Windows, macOS, and Linux, built on DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NoneadChina/Nonead-DSH-Desktop",
+  "repositoryUrl": "https://github.com/NoneadChina/Nonead-DSH-Desktop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10500
+}
