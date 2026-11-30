@@ -1,0 +1,20 @@
+{
+  "id": "github:PerryLink/dsh-install-ledger",
+  "kind": "plugin",
+  "name": "dsh-install-ledger",
+  "description": "Install and upgrade provenance ledger for DeepSeek Harness profiles.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PerryLink/dsh-install-ledger",
+  "repositoryUrl": "https://github.com/PerryLink/dsh-install-ledger",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10074
+}
