@@ -1,0 +1,20 @@
+{
+  "id": "github:zizhennini/nextskills",
+  "kind": "plugin",
+  "name": "nextskills",
+  "description": "Related DeepSeek Harness project: zizhennini/nextskills",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zizhennini/nextskills",
+  "repositoryUrl": "https://github.com/zizhennini/nextskills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10351
+}
