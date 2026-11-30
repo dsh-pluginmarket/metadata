@@ -1,0 +1,20 @@
+{
+  "id": "github:xingwang0/chemometrics-agent-skill",
+  "kind": "plugin",
+  "name": "chemometrics-agent-skill",
+  "description": "Agent skill + CLI for reviewer-grade ML modelling on spectra and tabular data (NIR/FTIR/Raman/XRD): grouped nested CV, permutation tests, applicability domain, Methods draft. 审稿级光谱建模 agent skill",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xingwang0/chemometrics-agent-skill",
+  "repositoryUrl": "https://github.com/xingwang0/chemometrics-agent-skill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10461
+}
