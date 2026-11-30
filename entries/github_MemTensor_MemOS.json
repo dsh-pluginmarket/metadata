@@ -1,0 +1,20 @@
+{
+  "id": "github:MemTensor/MemOS",
+  "kind": "plugin",
+  "name": "MemOS",
+  "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MemTensor/MemOS",
+  "repositoryUrl": "https://github.com/MemTensor/MemOS",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10280
+}
