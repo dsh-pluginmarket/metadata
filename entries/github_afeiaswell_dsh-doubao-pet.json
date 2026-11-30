@@ -1,0 +1,20 @@
+{
+  "id": "github:afeiaswell/dsh-doubao-pet",
+  "kind": "plugin",
+  "name": "dsh-doubao-pet",
+  "description": "Related DeepSeek Harness project: afeiaswell/dsh-doubao-pet",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "afeiaswell/dsh-doubao-pet",
+  "repositoryUrl": "https://github.com/afeiaswell/dsh-doubao-pet",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10244
+}
