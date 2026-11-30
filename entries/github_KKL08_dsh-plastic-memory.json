@@ -1,0 +1,20 @@
+{
+  "id": "github:KKL08/dsh-plastic-memory",
+  "kind": "plugin",
+  "name": "dsh-plastic-memory",
+  "description": "沉淀、检索与治理一体的记忆插件，为你的 DeepSeek Harness 赋予可塑性记忆: Memory plugin with built-in curation and governance for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KKL08/dsh-plastic-memory",
+  "repositoryUrl": "https://github.com/KKL08/dsh-plastic-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10182
+}
