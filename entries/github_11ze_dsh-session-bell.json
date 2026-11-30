@@ -1,0 +1,20 @@
+{
+  "id": "github:11ze/dsh-session-bell",
+  "kind": "plugin",
+  "name": "dsh-session-bell",
+  "description": "Desktop notifications for DeepSeek Harness: a turn finished, a question waits, an approval waits. Click the banner to open the Session.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "11ze/dsh-session-bell",
+  "repositoryUrl": "https://github.com/11ze/dsh-session-bell",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10547
+}
