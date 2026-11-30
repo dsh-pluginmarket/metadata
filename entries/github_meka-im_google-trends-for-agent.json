@@ -1,0 +1,20 @@
+{
+  "id": "github:meka-im/google-trends-for-agent",
+  "kind": "plugin",
+  "name": "google-trends-for-agent",
+  "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "meka-im/google-trends-for-agent",
+  "repositoryUrl": "https://github.com/meka-im/google-trends-for-agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10307
+}
