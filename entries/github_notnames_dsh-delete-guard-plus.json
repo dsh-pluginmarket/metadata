@@ -1,0 +1,20 @@
+{
+  "id": "github:notnames/dsh-delete-guard-plus",
+  "kind": "plugin",
+  "name": "dsh-delete-guard-plus",
+  "description": "Fail-closed delete protection for DeepSeek Harness on Windows: recycle-bin-only deletion, quoting-typo detection, platform-level delete rules. Merges dsh-delete-guard.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "notnames/dsh-delete-guard-plus",
+  "repositoryUrl": "https://github.com/notnames/dsh-delete-guard-plus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10150
+}
