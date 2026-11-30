@@ -1,0 +1,20 @@
+{
+  "id": "github:Mr-cjf/cohub",
+  "kind": "plugin",
+  "name": "cohub",
+  "description": "CoHub 中文智能体编排体系 monorepo：ZCode / OpenCode / DSH 三平台插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mr-cjf/cohub",
+  "repositoryUrl": "https://github.com/Mr-cjf/cohub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10514
+}
