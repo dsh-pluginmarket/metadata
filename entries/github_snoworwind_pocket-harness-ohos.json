@@ -1,0 +1,20 @@
+{
+  "id": "github:snoworwind/pocket-harness-ohos",
+  "kind": "plugin",
+  "name": "pocket-harness-ohos",
+  "description": "DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 + libvterm 终端",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "snoworwind/pocket-harness-ohos",
+  "repositoryUrl": "https://github.com/snoworwind/pocket-harness-ohos",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10312
+}
