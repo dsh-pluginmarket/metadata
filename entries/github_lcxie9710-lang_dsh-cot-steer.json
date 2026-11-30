@@ -1,0 +1,20 @@
+{
+  "id": "github:lcxie9710-lang/dsh-cot-steer",
+  "kind": "plugin",
+  "name": "dsh-cot-steer",
+  "description": "Mid-thought CoT steering plugin for DeepSeek Harness: interrupts active reasoning streams in llm/stream and resumes seamlessly via DSH-native ctx.llm.stream() re-entry or DeepSeek /beta prefix continuation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lcxie9710-lang/dsh-cot-steer",
+  "repositoryUrl": "https://github.com/lcxie9710-lang/dsh-cot-steer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10506
+}
