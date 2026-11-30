@@ -1,0 +1,20 @@
+{
+  "id": "github:chenjunyi000/dsh-agent-hub",
+  "kind": "plugin",
+  "name": "dsh-agent-hub",
+  "description": "CLI agent hub for DeepSeek Harness: harnesses, providers, agent teams, model routing and a team status card.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenjunyi000/dsh-agent-hub",
+  "repositoryUrl": "https://github.com/chenjunyi000/dsh-agent-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10578
+}
