@@ -1,0 +1,20 @@
+{
+  "id": "github:simonsxxs/dsh-aa-bridge-doctor",
+  "kind": "plugin",
+  "name": "dsh-aa-bridge-doctor",
+  "description": "Detect & auto-recover Agents Anywhere bridge wedge for DeepSeek Harness — 桥接医生：手机端设备永久离线的自动检测与恢复",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "simonsxxs/dsh-aa-bridge-doctor",
+  "repositoryUrl": "https://github.com/simonsxxs/dsh-aa-bridge-doctor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10259
+}
