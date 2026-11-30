@@ -1,0 +1,20 @@
+{
+  "id": "github:eat-ice-gpu/wilbot",
+  "kind": "plugin",
+  "name": "wilbot",
+  "description": ".",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "eat-ice-gpu/wilbot",
+  "repositoryUrl": "https://github.com/eat-ice-gpu/wilbot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10098
+}
