@@ -1,0 +1,20 @@
+{
+  "id": "github:helloHub1212/dsh-windows-mcp",
+  "kind": "plugin",
+  "name": "dsh-windows-mcp",
+  "description": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "helloHub1212/dsh-windows-mcp",
+  "repositoryUrl": "https://github.com/helloHub1212/dsh-windows-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10229
+}
