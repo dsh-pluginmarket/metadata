@@ -1,0 +1,20 @@
+{
+  "id": "github:lzz-bot/dsh-clean-archived-sessions",
+  "kind": "plugin",
+  "name": "dsh-clean-archived-sessions",
+  "description": "Related DeepSeek Harness project: lzz-bot/dsh-clean-archived-sessions",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lzz-bot/dsh-clean-archived-sessions",
+  "repositoryUrl": "https://github.com/lzz-bot/dsh-clean-archived-sessions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10253
+}
