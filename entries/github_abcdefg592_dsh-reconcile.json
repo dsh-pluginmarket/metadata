@@ -1,0 +1,20 @@
+{
+  "id": "github:abcdefg592/dsh-reconcile",
+  "kind": "plugin",
+  "name": "dsh-reconcile",
+  "description": "交账 — DSH 插件：先核事实、含糊度打分、收工对账（evidence-backed reconciliation）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "abcdefg592/dsh-reconcile",
+  "repositoryUrl": "https://github.com/abcdefg592/dsh-reconcile",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10108
+}
