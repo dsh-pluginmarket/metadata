@@ -1,0 +1,20 @@
+{
+  "id": "github:KratosLee-6/Html-ninefox",
+  "kind": "plugin",
+  "name": "Html-ninefox",
+  "description": "Html九尾狐 · 本地优先的 HTML 创作工作台：需求 → 分析 → 组合 → 生成 → PDF / PNG / PPTX / Word 导出，离线可用，AI 可选",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KratosLee-6/Html-ninefox",
+  "repositoryUrl": "https://github.com/KratosLee-6/Html-ninefox",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10316
+}
