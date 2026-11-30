@@ -1,0 +1,20 @@
+{
+  "id": "github:lingda-ai/dsh-plugin-ledger",
+  "kind": "plugin",
+  "name": "dsh-plugin-ledger",
+  "description": "DSH plugin: session cost ledger — per-session tokens, cost, cache-hit rate and budget guard in the right sidebar, plus a ledger_query tool for the agent itself.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lingda-ai/dsh-plugin-ledger",
+  "repositoryUrl": "https://github.com/lingda-ai/dsh-plugin-ledger",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10132
+}
