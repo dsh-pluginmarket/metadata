@@ -1,0 +1,20 @@
+{
+  "id": "github:SkyWingDN/dsh-fairy-zzz",
+  "kind": "plugin",
+  "name": "dsh-fairy-zzz",
+  "description": "第三方修改版（非官方），基于 AssassinVIX/fairy-zzz-plugin（MIT）与 Chengzhibense/Fairy-DSH（Apache-2.0）修改。Fairy Ⅲ / 绝区零 H.D.D 皮肤 for DeepSeek Harness：性能优化 + 用量气泡 / 拖拽眼徽 / 外观三档 / 欢迎页文案 + 可选本地 GPT-SoVITS 语音。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SkyWingDN/dsh-fairy-zzz",
+  "repositoryUrl": "https://github.com/SkyWingDN/dsh-fairy-zzz",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10331
+}
