@@ -1,0 +1,20 @@
+{
+  "id": "github:halcyon6669/dsh-db-mcp",
+  "kind": "plugin",
+  "name": "dsh-db-mcp",
+  "description": "Import from DBeaver, tick the boxes, ask a question — no connection string to retype, no DSH file to edit, no Python to install.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "halcyon6669/dsh-db-mcp",
+  "repositoryUrl": "https://github.com/halcyon6669/dsh-db-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10176
+}
