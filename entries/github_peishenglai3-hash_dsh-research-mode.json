@@ -1,0 +1,20 @@
+{
+  "id": "github:peishenglai3-hash/dsh-research-mode",
+  "kind": "plugin",
+  "name": "dsh-research-mode",
+  "description": "Evidence-first research workflow for DeepSeek Harness: immutable artifacts, seven-face provenance, local-first, and honest about what it cannot prove.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "peishenglai3-hash/dsh-research-mode",
+  "repositoryUrl": "https://github.com/peishenglai3-hash/dsh-research-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10021
+}
