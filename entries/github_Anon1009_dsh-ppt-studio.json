@@ -1,0 +1,20 @@
+{
+  "id": "github:Anon1009/dsh-ppt-studio",
+  "kind": "plugin",
+  "name": "dsh-ppt-studio",
+  "description": "DeepSeek Harness (dsh) 一站式 PPT 创作与美化插件包：内置设计规范 Skill、6 套主题色板、0–100 审美体检与一键美化、300 DPI 图表与图示生成。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Anon1009/dsh-ppt-studio",
+  "repositoryUrl": "https://github.com/Anon1009/dsh-ppt-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10471
+}
