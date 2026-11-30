@@ -1,0 +1,20 @@
+{
+  "id": "github:REDSTONE440/dsh-exp-report-prompt",
+  "kind": "plugin",
+  "name": "dsh-exp-report-prompt",
+  "description": "Related DeepSeek Harness project: REDSTONE440/dsh-exp-report-prompt",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "REDSTONE440/dsh-exp-report-prompt",
+  "repositoryUrl": "https://github.com/REDSTONE440/dsh-exp-report-prompt",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10105
+}
