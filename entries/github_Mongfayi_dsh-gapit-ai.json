@@ -1,0 +1,20 @@
+{
+  "id": "github:Mongfayi/dsh-gapit-ai",
+  "kind": "plugin",
+  "name": "dsh-gapit-ai",
+  "description": "GAPIT AI skill for DeepSeek Harness: GWAS & genomic selection expert with a bundled GAPIT 4.1 library, R templates, and a question bank. GPL-3.0.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mongfayi/dsh-gapit-ai",
+  "repositoryUrl": "https://github.com/Mongfayi/dsh-gapit-ai",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10048
+}
