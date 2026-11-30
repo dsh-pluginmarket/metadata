@@ -1,0 +1,20 @@
+{
+  "id": "github:nocobase/nocobase",
+  "kind": "plugin",
+  "name": "nocobase",
+  "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nocobase/nocobase",
+  "repositoryUrl": "https://github.com/nocobase/nocobase",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10365
+}
