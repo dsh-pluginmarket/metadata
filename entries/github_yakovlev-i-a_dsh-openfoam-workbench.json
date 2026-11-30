@@ -1,0 +1,20 @@
+{
+  "id": "github:yakovlev-i-a/dsh-openfoam-workbench",
+  "kind": "plugin",
+  "name": "dsh-openfoam-workbench",
+  "description": "OpenFOAM workbench for DeepSeek Harness: 65 tools and 11 skills for case inspection, meshing, runs, verification and renders",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yakovlev-i-a/dsh-openfoam-workbench",
+  "repositoryUrl": "https://github.com/yakovlev-i-a/dsh-openfoam-workbench",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10322
+}
