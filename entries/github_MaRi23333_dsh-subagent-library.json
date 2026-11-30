@@ -1,0 +1,20 @@
+{
+  "id": "github:MaRi23333/dsh-subagent-library",
+  "kind": "plugin",
+  "name": "dsh-subagent-library",
+  "description": "DeepSeek Harness 的具名子代理库。把常用角色、提示词和模型保存成名册，在对话里按名字派活。支持临时换模型，也可以把多个角色编队。Named subagent roster for DeepSeek Harness Desktop and Web.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MaRi23333/dsh-subagent-library",
+  "repositoryUrl": "https://github.com/MaRi23333/dsh-subagent-library",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10037
+}
