@@ -1,0 +1,20 @@
+{
+  "id": "github:clwforluv-cloud/linwei-prompt-enhancer",
+  "kind": "plugin",
+  "name": "linwei-prompt-enhancer",
+  "description": "DSH 插件：把随手写的草稿改写成带边界的任务书 | Rewrites composer drafts into bounded task briefs (goal / facts / scope / red lines / acceptance / cadence / decision points)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "clwforluv-cloud/linwei-prompt-enhancer",
+  "repositoryUrl": "https://github.com/clwforluv-cloud/linwei-prompt-enhancer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10063
+}
