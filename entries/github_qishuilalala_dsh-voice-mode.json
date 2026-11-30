@@ -1,0 +1,20 @@
+{
+  "id": "github:qishuilalala/dsh-voice-mode",
+  "kind": "plugin",
+  "name": "dsh-voice-mode",
+  "description": "DSH 语音插件：本地流式语音识别输入、按住说话、回复朗读、实时字幕与发声打断（含 VITS/Kokoro/Edge/OpenAI/MiMo）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qishuilalala/dsh-voice-mode",
+  "repositoryUrl": "https://github.com/qishuilalala/dsh-voice-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10041
+}
