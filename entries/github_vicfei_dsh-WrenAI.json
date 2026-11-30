@@ -1,0 +1,20 @@
+{
+  "id": "github:vicfei/dsh-WrenAI",
+  "kind": "plugin",
+  "name": "dsh-WrenAI",
+  "description": "Self-hosted semantic layer for DeepSeek Harness — NL data questions where metric calibers ride with every result; single-SELECT guard, zero-dep PostgreSQL wire client, and a zero-config --weknora bridge: ask your WeKnora anything.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vicfei/dsh-WrenAI",
+  "repositoryUrl": "https://github.com/vicfei/dsh-WrenAI",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10450
+}
