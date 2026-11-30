@@ -1,0 +1,20 @@
+{
+  "id": "github:neuralsun/paper-claw",
+  "kind": "plugin",
+  "name": "paper-claw",
+  "description": "装在 DeepSeek Harness 里的科研编队：导师定方向、研究生跑实验、审稿人挑硬伤、画图角色出图，四个角色各挂各的模型，流水线产物直接落盘。/ A multi-model research crew for DeepSeek Harness: advisor plans, worker executes, reviewer audits, image draws; hot-swappable providers and a bundled skill library.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "neuralsun/paper-claw",
+  "repositoryUrl": "https://github.com/neuralsun/paper-claw",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10149
+}
