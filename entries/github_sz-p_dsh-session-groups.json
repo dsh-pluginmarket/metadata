@@ -1,0 +1,20 @@
+{
+  "id": "github:sz-p/dsh-session-groups",
+  "kind": "plugin",
+  "name": "dsh-session-groups",
+  "description": "Session groups under every workspace in the Harness sidebar, with fixed Ungrouped and Archived buckets.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sz-p/dsh-session-groups",
+  "repositoryUrl": "https://github.com/sz-p/dsh-session-groups",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10274
+}
