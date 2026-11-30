@@ -1,0 +1,20 @@
+{
+  "id": "github:QcWyGm/dsh-config-sync-plugin",
+  "kind": "plugin",
+  "name": "dsh-config-sync-plugin",
+  "description": "DSH 插件：配置同步体检面板 + 退出后执行的 push/pull/restore 脚本；标准 DSH bundle，自带 runtime。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "QcWyGm/dsh-config-sync-plugin",
+  "repositoryUrl": "https://github.com/QcWyGm/dsh-config-sync-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10103
+}
