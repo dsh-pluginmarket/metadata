@@ -1,0 +1,20 @@
+{
+  "id": "github:dzzzxq/dsh-guji-lookup",
+  "kind": "plugin",
+  "name": "dsh-guji-lookup",
+  "description": "本地古籍检索增强（DeepSeek Harness 插件）：繁简/异体字归一检索、引文溯源、术语索引、语料订阅更新。插件不含语料。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dzzzxq/dsh-guji-lookup",
+  "repositoryUrl": "https://github.com/dzzzxq/dsh-guji-lookup",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10374
+}
