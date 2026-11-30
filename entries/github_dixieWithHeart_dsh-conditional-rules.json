@@ -1,0 +1,20 @@
+{
+  "id": "github:dixieWithHeart/dsh-conditional-rules",
+  "kind": "plugin",
+  "name": "dsh-conditional-rules",
+  "description": "DSH 条件规则插件：满足条件时把自定义提醒注入对话（上下文占用 / 关键词 / 回合 / 工具调用）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dixieWithHeart/dsh-conditional-rules",
+  "repositoryUrl": "https://github.com/dixieWithHeart/dsh-conditional-rules",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10573
+}
