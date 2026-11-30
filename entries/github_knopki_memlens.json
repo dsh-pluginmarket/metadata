@@ -1,0 +1,20 @@
+{
+  "id": "github:knopki/memlens",
+  "kind": "plugin",
+  "name": "memlens",
+  "description": "Long-term memory for an agent. The agent starts each session with a map of what it already knows. One SQLite file holds the notes, and a tree of summaries stands above them.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "knopki/memlens",
+  "repositoryUrl": "https://github.com/knopki/memlens",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10412
+}
