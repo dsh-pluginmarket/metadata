@@ -1,0 +1,20 @@
+{
+  "id": "github:wojiao42/dsh-chat-to-memory",
+  "kind": "plugin",
+  "name": "dsh-chat-to-memory",
+  "description": "Unified chat-export-to-memory pipeline for DeepSeek Harness: imports official ChatGPT and DeepSeek website exports, deduplicates conversations, distills durable facts through the host LLM, and merges them via dsh-long-term-memory.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wojiao42/dsh-chat-to-memory",
+  "repositoryUrl": "https://github.com/wojiao42/dsh-chat-to-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10052
+}
