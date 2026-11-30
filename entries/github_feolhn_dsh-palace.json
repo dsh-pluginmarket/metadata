@@ -1,0 +1,20 @@
+{
+  "id": "github:feolhn/dsh-palace",
+  "kind": "plugin",
+  "name": "dsh-palace",
+  "description": "Memory Palace：DeepSeek Harness 插件，一个懂你在想什么的 AI。把书、课、剧和随手的念头放进一座宫殿，你只管记、只管聊，AI 帮你整理，也慢慢记住你。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "feolhn/dsh-palace",
+  "repositoryUrl": "https://github.com/feolhn/dsh-palace",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10154
+}
