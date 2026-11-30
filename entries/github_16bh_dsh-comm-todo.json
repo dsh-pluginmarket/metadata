@@ -1,0 +1,20 @@
+{
+  "id": "github:16bh/dsh-comm-todo",
+  "kind": "plugin",
+  "name": "dsh-comm-todo",
+  "description": "DeepSeek Harness 的跨设备待办收件箱：把事情写成 Markdown 文件放进两台机器同步的目录（通常是 Obsidian vault 里的一个目录，用坚果云、iCloud 云盘或 Syncthing 同步），另一台机器收到后亮红点，点一下就把这条待办变成新会话去执行。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "16bh/dsh-comm-todo",
+  "repositoryUrl": "https://github.com/16bh/dsh-comm-todo",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10345
+}
