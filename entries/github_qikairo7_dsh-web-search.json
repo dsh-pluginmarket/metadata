@@ -1,0 +1,20 @@
+{
+  "id": "github:qikairo7/dsh-web-search",
+  "kind": "plugin",
+  "name": "dsh-web-search",
+  "description": "DeepSeek Harness 的免费联网插件：免 Key 即用的网络搜索与网页抓取，多后端聚合、失败自动回退",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qikairo7/dsh-web-search",
+  "repositoryUrl": "https://github.com/qikairo7/dsh-web-search",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10194
+}
