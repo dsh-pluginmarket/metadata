@@ -1,0 +1,20 @@
+{
+  "id": "github:oldfe12138/dsh-wechat-bot",
+  "kind": "plugin",
+  "name": "dsh-wechat-bot",
+  "description": "微信bot",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "oldfe12138/dsh-wechat-bot",
+  "repositoryUrl": "https://github.com/oldfe12138/dsh-wechat-bot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10217
+}
