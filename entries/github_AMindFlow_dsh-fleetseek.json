@@ -1,0 +1,20 @@
+{
+  "id": "github:AMindFlow/dsh-fleetseek",
+  "kind": "plugin",
+  "name": "dsh-fleetseek",
+  "description": "Related DeepSeek Harness project: AMindFlow/dsh-fleetseek",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AMindFlow/dsh-fleetseek",
+  "repositoryUrl": "https://github.com/AMindFlow/dsh-fleetseek",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10234
+}
