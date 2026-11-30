@@ -1,0 +1,20 @@
+{
+  "id": "github:NoneadChina/dsh-nonead-prompt-rewind",
+  "kind": "plugin",
+  "name": "dsh-nonead-prompt-rewind",
+  "description": "Conversation rewind for DeepSeek Harness: rewind the conversation to any earlier user message in one click, in the same window. No new branch, no window switch, with optional workspace-file restore — the full Claude Code /rewind semantics.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NoneadChina/dsh-nonead-prompt-rewind",
+  "repositoryUrl": "https://github.com/NoneadChina/dsh-nonead-prompt-rewind",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10390
+}
