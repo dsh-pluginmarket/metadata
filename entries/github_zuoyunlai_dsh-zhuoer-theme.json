@@ -1,0 +1,20 @@
+{
+  "id": "github:zuoyunlai/dsh-zhuoer-theme",
+  "kind": "plugin",
+  "name": "dsh-zhuoer-theme",
+  "description": "卓尔主题（DSH Zhuoer Theme）：11 套内置配色 + 自定义主题编辑器（取色 / AI 生成 / 风格预设），纯本地 token 注入",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zuoyunlai/dsh-zhuoer-theme",
+  "repositoryUrl": "https://github.com/zuoyunlai/dsh-zhuoer-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10379
+}
