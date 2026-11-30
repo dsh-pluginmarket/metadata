@@ -1,0 +1,20 @@
+{
+  "id": "github:fractalsynapse/dsh-chapters",
+  "kind": "plugin",
+  "name": "dsh-chapters",
+  "description": "Lossless conversation compaction for DeepSeek Harness: fork instead of rewrite, keep the cache, share the history.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fractalsynapse/dsh-chapters",
+  "repositoryUrl": "https://github.com/fractalsynapse/dsh-chapters",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10476
+}
