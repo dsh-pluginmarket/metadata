@@ -1,0 +1,20 @@
+{
+  "id": "github:siriusyang91/dsh-astro-plan",
+  "kind": "plugin",
+  "name": "dsh-astro-plan",
+  "description": "dsh repository",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "siriusyang91/dsh-astro-plan",
+  "repositoryUrl": "https://github.com/siriusyang91/dsh-astro-plan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10177
+}
