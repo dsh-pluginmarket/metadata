@@ -1,0 +1,20 @@
+{
+  "id": "github:yuluo554/traceproof",
+  "kind": "plugin",
+  "name": "traceproof",
+  "description": "Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dual model path, race protection",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yuluo554/traceproof",
+  "repositoryUrl": "https://github.com/yuluo554/traceproof",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10241
+}
