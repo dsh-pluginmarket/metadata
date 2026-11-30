@@ -1,0 +1,20 @@
+{
+  "id": "github:TBAOT/dsh-persona-kit",
+  "kind": "plugin",
+  "name": "dsh-persona-kit",
+  "description": "Multi-persona memory for DeepSeek Harness: two-tier persona memory (user profile + agent notes) with per-turn review. 多个角色各自独立的长期记忆。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TBAOT/dsh-persona-kit",
+  "repositoryUrl": "https://github.com/TBAOT/dsh-persona-kit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10425
+}
