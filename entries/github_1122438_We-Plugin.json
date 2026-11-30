@@ -1,0 +1,20 @@
+{
+  "id": "github:1122438/We-Plugin",
+  "kind": "plugin",
+  "name": "We-Plugin",
+  "description": "DeepSeek Harness 的会话级角色扮演插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "1122438/We-Plugin",
+  "repositoryUrl": "https://github.com/1122438/We-Plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10201
+}
