@@ -1,0 +1,20 @@
+{
+  "id": "github:nonentity303/dsh-drydock",
+  "kind": "plugin",
+  "name": "dsh-drydock",
+  "description": "DSH 引擎船坞（drydock）：引擎起不来时还在的运维与救援层——独立进程 3081 自检/隔离/拉起、事务化卸载可撤销、来源三分区。装与逛请用官方插件页或插件市场。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nonentity303/dsh-drydock",
+  "repositoryUrl": "https://github.com/nonentity303/dsh-drydock",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10115
+}
