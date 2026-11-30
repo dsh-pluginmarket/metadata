@@ -1,0 +1,20 @@
+{
+  "id": "github:guohwa/dsh-plugin-image-workbench",
+  "kind": "plugin",
+  "name": "dsh-plugin-image-workbench",
+  "description": "Bluxe 手绘工坊 · 生图工作台：装在 DSH 侧栏的 AI 生图工作台插件，内置账号池装好即用，输入提示词一键生成图文 / 摄影配图，也能接你自己的 OpenAI 兼容接口。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "guohwa/dsh-plugin-image-workbench",
+  "repositoryUrl": "https://github.com/guohwa/dsh-plugin-image-workbench",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10285
+}
