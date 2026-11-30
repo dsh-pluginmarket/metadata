@@ -1,0 +1,20 @@
+{
+  "id": "github:lliaozhijin/dsh-douyin-helper",
+  "kind": "plugin",
+  "name": "dsh-douyin-helper",
+  "description": "deepseek harness 刷抖音插件，自动化剪映剪辑视频，也提供桌面版客户端",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lliaozhijin/dsh-douyin-helper",
+  "repositoryUrl": "https://github.com/lliaozhijin/dsh-douyin-helper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10306
+}
