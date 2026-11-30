@@ -1,0 +1,20 @@
+{
+  "id": "github:ZhangjiaxinGZS/dsh-role-team",
+  "kind": "plugin",
+  "name": "dsh-role-team",
+  "description": "DeepSeek Harness plugin for conversational AI role cultivation, shared long-term memory, strict per-team session isolation, and multi-column team collaboration.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ZhangjiaxinGZS/dsh-role-team",
+  "repositoryUrl": "https://github.com/ZhangjiaxinGZS/dsh-role-team",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10171
+}
