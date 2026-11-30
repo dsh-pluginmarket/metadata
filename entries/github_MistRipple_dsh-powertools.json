@@ -1,0 +1,20 @@
+{
+  "id": "github:MistRipple/dsh-powertools",
+  "kind": "plugin",
+  "name": "dsh-powertools",
+  "description": "Related DeepSeek Harness project: MistRipple/dsh-powertools",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MistRipple/dsh-powertools",
+  "repositoryUrl": "https://github.com/MistRipple/dsh-powertools",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10212
+}
