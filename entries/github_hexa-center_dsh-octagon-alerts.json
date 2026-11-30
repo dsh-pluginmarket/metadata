@@ -1,0 +1,20 @@
+{
+  "id": "github:hexa-center/dsh-octagon-alerts",
+  "kind": "plugin",
+  "name": "dsh-octagon-alerts",
+  "description": "Session chimes for choice, approval and completion — a DeepSeek Harness client plugin.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hexa-center/dsh-octagon-alerts",
+  "repositoryUrl": "https://github.com/hexa-center/dsh-octagon-alerts",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10549
+}
