@@ -1,0 +1,20 @@
+{
+  "id": "github:tyouter/dsh-notes",
+  "kind": "plugin",
+  "name": "dsh-notes",
+  "description": "A notebook inside DeepSeek Harness: one page, typeset as you write, with suggestions, structure and translation at the edge of the page.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tyouter/dsh-notes",
+  "repositoryUrl": "https://github.com/tyouter/dsh-notes",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10486
+}
