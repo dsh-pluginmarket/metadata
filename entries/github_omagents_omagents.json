@@ -1,0 +1,20 @@
+{
+  "id": "github:omagents/omagents",
+  "kind": "plugin",
+  "name": "omagents",
+  "description": "Agent toolkit for OpenCode, Codex, and DeepSeek Harness: skills, MCP, background agents, and durable job tracking",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "omagents/omagents",
+  "repositoryUrl": "https://github.com/omagents/omagents",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10477
+}
