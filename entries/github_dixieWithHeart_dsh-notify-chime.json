@@ -1,0 +1,20 @@
+{
+  "id": "github:dixieWithHeart/dsh-notify-chime",
+  "kind": "plugin",
+  "name": "dsh-notify-chime",
+  "description": "DSH 插件：工作完成 / 中断 / 出错 / Agent 提问时播放提示音（Windows Toast 可选）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dixieWithHeart/dsh-notify-chime",
+  "repositoryUrl": "https://github.com/dixieWithHeart/dsh-notify-chime",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10572
+}
