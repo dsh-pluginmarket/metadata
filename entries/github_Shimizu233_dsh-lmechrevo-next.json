@@ -1,0 +1,20 @@
+{
+  "id": "github:Shimizu233/dsh-lmechrevo-next",
+  "kind": "plugin",
+  "name": "dsh-lmechrevo-next",
+  "description": "机械革命笔记本的 DSH 插件：性能模式四档切换、键盘灯开关与接管提醒",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Shimizu233/dsh-lmechrevo-next",
+  "repositoryUrl": "https://github.com/Shimizu233/dsh-lmechrevo-next",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10094
+}
