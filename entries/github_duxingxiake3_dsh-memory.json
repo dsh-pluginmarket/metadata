@@ -1,0 +1,20 @@
+{
+  "id": "github:duxingxiake3/dsh-memory",
+  "kind": "plugin",
+  "name": "dsh-memory",
+  "description": "Long-term memory plugin for DeepSeek Harness: per-workspace recall, evolving user profile, daily/weekly recaps, AI summary page.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "duxingxiake3/dsh-memory",
+  "repositoryUrl": "https://github.com/duxingxiake3/dsh-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10384
+}
