@@ -1,0 +1,20 @@
+{
+  "id": "github:SHI2008/dsh-qgis-driver",
+  "kind": "plugin",
+  "name": "dsh-qgis-driver",
+  "description": "Drive a running QGIS from DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SHI2008/dsh-qgis-driver",
+  "repositoryUrl": "https://github.com/SHI2008/dsh-qgis-driver",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10398
+}
