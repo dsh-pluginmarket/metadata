@@ -1,0 +1,20 @@
+{
+  "id": "github:U-first/dsh-magpie-tunnel",
+  "kind": "plugin",
+  "name": "dsh-magpie-tunnel",
+  "description": "DSH 插件：通过 Cloudflare Tunnel 将本地 Magpie / OpenAI 兼容模型接口安全转发至跨网任意设备（支持 Cherry Studio、ChatBox、Cursor、LobeChat、Open WebUI、移动端 dsh-go 等） | Expose local Magpie / OpenAI-compatible gateways over HTTPS via Cloudflare Tunnel to any device across networks.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "U-first/dsh-magpie-tunnel",
+  "repositoryUrl": "https://github.com/U-first/dsh-magpie-tunnel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10203
+}
