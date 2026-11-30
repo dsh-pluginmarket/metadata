@@ -1,0 +1,20 @@
+{
+  "id": "github:finogeeks/finsafe",
+  "kind": "plugin",
+  "name": "finsafe",
+  "description": "Process level sandbox for any AI agents. Act as lightweight security guard and privacy protector for desktops",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "finogeeks/finsafe",
+  "repositoryUrl": "https://github.com/finogeeks/finsafe",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10388
+}
