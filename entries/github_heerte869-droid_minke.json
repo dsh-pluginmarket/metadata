@@ -1,0 +1,20 @@
+{
+  "id": "github:heerte869-droid/minke",
+  "kind": "plugin",
+  "name": "minke",
+  "description": "Minke · DeepSeek Harness (DSH) 电脑控制插件｜Native macOS & Chrome computer use with an independent whale cursor",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "heerte869-droid/minke",
+  "repositoryUrl": "https://github.com/heerte869-droid/minke",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10427
+}
