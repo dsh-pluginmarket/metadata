@@ -1,0 +1,20 @@
+{
+  "id": "github:wousp112/dsh-writing-style",
+  "kind": "plugin",
+  "name": "dsh-writing-style",
+  "description": "语言风格卡：让 DeepSeek Harness 从你亲手写过的文字和每一次改稿里学你的写法。Style Card for DSH: learns how you write from your own texts and edits.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wousp112/dsh-writing-style",
+  "repositoryUrl": "https://github.com/wousp112/dsh-writing-style",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10267
+}
