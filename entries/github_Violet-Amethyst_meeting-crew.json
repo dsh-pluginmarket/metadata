@@ -1,0 +1,20 @@
+{
+  "id": "github:Violet-Amethyst/meeting-crew",
+  "kind": "plugin",
+  "name": "meeting-crew",
+  "description": "Meeting Crew is an AI meeting assistant for DeepSeek Harness with live transcription, reply suggestions, and summaries.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Violet-Amethyst/meeting-crew",
+  "repositoryUrl": "https://github.com/Violet-Amethyst/meeting-crew",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10061
+}
