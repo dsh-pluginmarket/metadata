@@ -1,0 +1,20 @@
+{
+  "id": "github:NEVSTOP-LAB/dsh-nevstop-lab-flavor",
+  "kind": "plugin",
+  "name": "dsh-nevstop-lab-flavor",
+  "description": "让 DSH 更贴合 NEVSTOP-LAB 使用习惯的本地化定制插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NEVSTOP-LAB/dsh-nevstop-lab-flavor",
+  "repositoryUrl": "https://github.com/NEVSTOP-LAB/dsh-nevstop-lab-flavor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10491
+}
