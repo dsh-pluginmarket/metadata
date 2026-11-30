@@ -1,0 +1,20 @@
+{
+  "id": "github:LibreGML/dsh-hyprland",
+  "kind": "plugin",
+  "name": "dsh-hyprland",
+  "description": "DeepSeek Harness plugin for Hyprland: read screen text and element ids, click by identity, drive Firefox pages over WebDriver BiDi, arrange windows and wait on state — 26 tools,",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LibreGML/dsh-hyprland",
+  "repositoryUrl": "https://github.com/LibreGML/dsh-hyprland",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10227
+}
