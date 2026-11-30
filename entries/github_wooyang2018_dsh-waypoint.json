@@ -1,0 +1,20 @@
+{
+  "id": "github:wooyang2018/dsh-waypoint",
+  "kind": "plugin",
+  "name": "dsh-waypoint",
+  "description": "SSH remote development that behaves like a local session: install the remote DSH runtime over SSH, mirror remote workspaces and Sessions into the sidebar and Conversation UI, and use remote terminals, files and dev servers over one tunnel.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wooyang2018/dsh-waypoint",
+  "repositoryUrl": "https://github.com/wooyang2018/dsh-waypoint",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10187
+}
