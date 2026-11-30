@@ -1,0 +1,20 @@
+{
+  "id": "github:123caiji/dsh-memory-toolkit",
+  "kind": "plugin",
+  "name": "dsh-memory-toolkit",
+  "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "123caiji/dsh-memory-toolkit",
+  "repositoryUrl": "https://github.com/123caiji/dsh-memory-toolkit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10567
+}
