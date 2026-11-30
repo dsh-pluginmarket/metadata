@@ -1,0 +1,20 @@
+{
+  "id": "github:MC5lan/dsh-plugin-honestboy",
+  "kind": "plugin",
+  "name": "dsh-plugin-honestboy",
+  "description": "DeepSeek Harness subagent backend for HonestBoy CLI (hb): gated done with build/test evidence",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MC5lan/dsh-plugin-honestboy",
+  "repositoryUrl": "https://github.com/MC5lan/dsh-plugin-honestboy",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10473
+}
