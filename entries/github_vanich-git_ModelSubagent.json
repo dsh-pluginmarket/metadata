@@ -1,0 +1,20 @@
+{
+  "id": "github:vanich-git/ModelSubagent",
+  "kind": "plugin",
+  "name": "ModelSubagent",
+  "description": "DeepSeek Harness plugin: choose the model and reasoning effort for worker subagents independently from the parent model.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vanich-git/ModelSubagent",
+  "repositoryUrl": "https://github.com/vanich-git/ModelSubagent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10018
+}
