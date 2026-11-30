@@ -1,0 +1,20 @@
+{
+  "id": "github:chocobo77/llama-dsh-launcher",
+  "kind": "plugin",
+  "name": "llama-dsh-launcher",
+  "description": "llama.cpp 与 DeepSeek Harness(DSH) 的桌面管理器：参数方案、一键更新、Tauri 桌面壳接管、插件修复与实时监测",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chocobo77/llama-dsh-launcher",
+  "repositoryUrl": "https://github.com/chocobo77/llama-dsh-launcher",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10397
+}
