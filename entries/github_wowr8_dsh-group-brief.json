@@ -1,0 +1,20 @@
+{
+  "id": "github:wowr8/dsh-group-brief",
+  "kind": "plugin",
+  "name": "dsh-group-brief",
+  "description": "非官方个人自用插件：在 DeepSeek Harness 里把本机微信 / QQ 群消息整理成中文简报（PNG 长图 / HTML / Markdown）。仅处理本人账号、本人有权访问的数据。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wowr8/dsh-group-brief",
+  "repositoryUrl": "https://github.com/wowr8/dsh-group-brief",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10466
+}
