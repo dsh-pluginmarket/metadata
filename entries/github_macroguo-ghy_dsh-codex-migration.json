@@ -1,0 +1,20 @@
+{
+  "id": "github:macroguo-ghy/dsh-codex-migration",
+  "kind": "plugin",
+  "name": "dsh-codex-migration",
+  "description": "Import Codex conversations into DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "macroguo-ghy/dsh-codex-migration",
+  "repositoryUrl": "https://github.com/macroguo-ghy/dsh-codex-migration",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10348
+}
