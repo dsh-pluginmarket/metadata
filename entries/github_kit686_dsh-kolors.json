@@ -1,0 +1,20 @@
+{
+  "id": "github:kit686/dsh-kolors",
+  "kind": "plugin",
+  "name": "dsh-kolors",
+  "description": "免费生图｜DeepSeek Harness 侧栏插件，硅基流动 Kolors，多 Key 池 + 额度控制 + 历史回收站。Free Kolors image generation with key pool and quotas.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kit686/dsh-kolors",
+  "repositoryUrl": "https://github.com/kit686/dsh-kolors",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10333
+}
