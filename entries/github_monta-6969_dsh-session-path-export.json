@@ -1,0 +1,20 @@
+{
+  "id": "github:monta-6969/dsh-session-path-export",
+  "kind": "plugin",
+  "name": "dsh-session-path-export",
+  "description": "Export a DeepSeek Harness session as a folder (transcript.md + media/) and copy its absolute path, from either the conversation header menu or the sidebar session menu.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "monta-6969/dsh-session-path-export",
+  "repositoryUrl": "https://github.com/monta-6969/dsh-session-path-export",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10361
+}
