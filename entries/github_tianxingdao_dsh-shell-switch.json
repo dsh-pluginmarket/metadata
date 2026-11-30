@@ -1,0 +1,20 @@
+{
+  "id": "github:tianxingdao/dsh-shell-switch",
+  "kind": "plugin",
+  "name": "dsh-shell-switch",
+  "description": "Choose which local shell runs DSH bash commands (Niubash, Git Bash, MSYS2) and add a Shell selector page to Settings.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tianxingdao/dsh-shell-switch",
+  "repositoryUrl": "https://github.com/tianxingdao/dsh-shell-switch",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10570
+}
