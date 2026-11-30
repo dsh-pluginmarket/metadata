@@ -1,0 +1,20 @@
+{
+  "id": "github:liushutong123/dsh-local-plugins",
+  "kind": "plugin",
+  "name": "dsh-local-plugins",
+  "description": "DeepSeek Harness 插件与 agent preset 合集：飞码套件、交付团队预设、会话删除与渲染性能工具。DeepSeek Harness plugins and agent presets.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liushutong123/dsh-local-plugins",
+  "repositoryUrl": "https://github.com/liushutong123/dsh-local-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10251
+}
