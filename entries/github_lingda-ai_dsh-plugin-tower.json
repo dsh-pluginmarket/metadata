@@ -1,0 +1,20 @@
+{
+  "id": "github:lingda-ai/dsh-plugin-tower",
+  "kind": "plugin",
+  "name": "dsh-plugin-tower",
+  "description": "DSH plugin: task tower — visualize work items, dependencies and delivery flow inside DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lingda-ai/dsh-plugin-tower",
+  "repositoryUrl": "https://github.com/lingda-ai/dsh-plugin-tower",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10135
+}
