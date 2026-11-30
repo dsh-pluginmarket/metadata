@@ -1,0 +1,20 @@
+{
+  "id": "github:qingqingqinqin/dsh-prompt-enhance",
+  "kind": "plugin",
+  "name": "dsh-prompt-enhance",
+  "description": "DSH 输入框「增强提示词」插件：一键把随手写的草稿扩写成结构化 prompt（对齐 WorkBuddy 的 Enhance prompt）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qingqingqinqin/dsh-prompt-enhance",
+  "repositoryUrl": "https://github.com/qingqingqinqin/dsh-prompt-enhance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10231
+}
