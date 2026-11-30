@@ -1,0 +1,20 @@
+{
+  "id": "github:huiyaoxingkong/dsh-privacy-mode",
+  "kind": "plugin",
+  "name": "dsh-privacy-mode",
+  "description": "Asymmetric visibility modes for DeepSeek Harness: mark plugins, workspaces and chats private; NORMAL makes them absent, PRIVATE brings them back behind a password or Windows Hello / Touch ID.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "huiyaoxingkong/dsh-privacy-mode",
+  "repositoryUrl": "https://github.com/huiyaoxingkong/dsh-privacy-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10206
+}
