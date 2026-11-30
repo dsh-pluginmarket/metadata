@@ -1,0 +1,20 @@
+{
+  "id": "github:PerryLink/dsh-decision-record",
+  "kind": "plugin",
+  "name": "dsh-decision-record",
+  "description": "Turn a DeepSeek Harness session into an architecture decision record.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PerryLink/dsh-decision-record",
+  "repositoryUrl": "https://github.com/PerryLink/dsh-decision-record",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10070
+}
