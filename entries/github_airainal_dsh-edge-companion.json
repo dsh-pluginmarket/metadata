@@ -1,0 +1,20 @@
+{
+  "id": "github:airainal/dsh-edge-companion",
+  "kind": "plugin",
+  "name": "dsh-edge-companion",
+  "description": "Connects DeepSeek Harness to the user's logged-in Microsoft Edge: local bridge, MV3 side panel, and real-tab control over CDP.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "airainal/dsh-edge-companion",
+  "repositoryUrl": "https://github.com/airainal/dsh-edge-companion",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10577
+}
