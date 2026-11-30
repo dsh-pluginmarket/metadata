@@ -1,0 +1,20 @@
+{
+  "id": "github:linhuanwen/dsh-plugin-agent-browser",
+  "kind": "plugin",
+  "name": "dsh-plugin-agent-browser",
+  "description": "在右侧栏里开一块人和 agent 共用的真浏览器（DSH 插件，20 个 browser_* 工具）：预算感知快照 / 同源 iframe 直连 / 多标签定向与读并行 / 点选与框选 / 拖拽 / 表单批量填写与提交 / 上传与下载（可选带页面登录态）/落点痕迹 / 动作时间线 / 网络与 console 尾巴 / 取消传播，加租约隔离、据站点首次写确认与人工验证交接。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "linhuanwen/dsh-plugin-agent-browser",
+  "repositoryUrl": "https://github.com/linhuanwen/dsh-plugin-agent-browser",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10113
+}
