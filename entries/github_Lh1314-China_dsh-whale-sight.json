@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-whale-sight",
+  "kind": "plugin",
+  "name": "dsh-whale-sight",
+  "description": "Video vision for DeepSeek Harness: sample a clip with ffmpeg, return timestamped frames or one labelled contact sheet as native image attachments.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-whale-sight",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-whale-sight",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10011
+}
