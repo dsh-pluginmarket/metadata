@@ -1,0 +1,20 @@
+{
+  "id": "github:monta-6969/dsh-freecad-draft",
+  "kind": "plugin",
+  "name": "dsh-freecad-draft",
+  "description": "FreeCAD-style draft board for DeepSeek Harness: describe a part in one line and it grows a real outline, previewed live in the right sidebar.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "monta-6969/dsh-freecad-draft",
+  "repositoryUrl": "https://github.com/monta-6969/dsh-freecad-draft",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10358
+}
