@@ -1,0 +1,20 @@
+{
+  "id": "github:rar-zip/mcu-docs-mcp",
+  "kind": "plugin",
+  "name": "mcu-docs-mcp",
+  "description": "Line-level STM32/MCU PDF manual viewer inside AI Agents & VS Code (Ctrl+Scroll HD zoom, drag-drop PDF import, SVD/HardFault decoder, CubeMX .ioc & Keil .uvprojx auditor) — Antigravity, Claude, VS Code, DeepSeek & Codex CLI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rar-zip/mcu-docs-mcp",
+  "repositoryUrl": "https://github.com/rar-zip/mcu-docs-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10502
+}
