@@ -1,0 +1,25 @@
+{
+  "id": "github:pipiads-dev/etshop-mcp-server",
+  "kind": "skill",
+  "name": "etshop-etsy-research",
+  "description": "Etsy 市场调研技能包（6 个 SKILL.md）：选品赛道验证、爆款/新品挖掘、竞品店铺分析、Listing 标题与 13 个标签 SEO、竞品店铺 30 天监控，以及 Etshop Open API 直连。数据来自 Etshop（真实销量、关键词搜索量与竞争度）；配套 MCP server 为 npx -y @etshop/mcp-server。Etsy market research skill pack (6 SKILL.md skills): niche validation, trending product research, competitor shop analysis, listing title & 13-tag SEO, competitor shop monitoring, plus direct Etshop Open API access. Powered by live Etshop data (real sales, keyword search volume and competition); companion MCP server: npx -y @etshop/mcp-server.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pipiads-dev/etshop-mcp-server",
+  "repositoryUrl": "https://github.com/pipiads-dev/etshop-mcp-server",
+  "tags": [
+    "community",
+    "skill",
+    "etsy",
+    "ecommerce",
+    "seo",
+    "market-research",
+    "mcp"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "pipiads-dev",
+  "issueNumber": 10008
+}
