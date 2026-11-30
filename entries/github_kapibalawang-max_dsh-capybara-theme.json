@@ -1,0 +1,20 @@
+{
+  "id": "github:kapibalawang-max/dsh-capybara-theme",
+  "kind": "plugin",
+  "name": "dsh-capybara-theme",
+  "description": "圆角卡片配色皮肤 for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kapibalawang-max/dsh-capybara-theme",
+  "repositoryUrl": "https://github.com/kapibalawang-max/dsh-capybara-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10517
+}
