@@ -1,0 +1,20 @@
+{
+  "id": "github:xingyeai23/dsh-comfyui-studio",
+  "kind": "plugin",
+  "name": "dsh-comfyui-studio",
+  "description": "ComfyUI studio plugin for DeepSeek Harness: workflows, prompts, LoRA quick edit, node editor, native canvas and image lightbox.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xingyeai23/dsh-comfyui-studio",
+  "repositoryUrl": "https://github.com/xingyeai23/dsh-comfyui-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10324
+}
