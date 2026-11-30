@@ -1,0 +1,20 @@
+{
+  "id": "github:Zephyr-Axis/dsh-astrbot-unified",
+  "kind": "plugin",
+  "name": "dsh-astrbot-unified",
+  "description": "AstrBot ↔ DeepSeek Harness 统一桥：LLM 自主调用 DSH 执行任务，QQ 对话镜像进 DSH 会话。为 dsh-go 适配。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Zephyr-Axis/dsh-astrbot-unified",
+  "repositoryUrl": "https://github.com/Zephyr-Axis/dsh-astrbot-unified",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10199
+}
