@@ -1,0 +1,20 @@
+{
+  "id": "github:kapibalawang-max/dsh-cherry-theme",
+  "kind": "plugin",
+  "name": "dsh-cherry-theme",
+  "description": "Cherry Studio inspired light/dark skin plugin for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kapibalawang-max/dsh-cherry-theme",
+  "repositoryUrl": "https://github.com/kapibalawang-max/dsh-cherry-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10442
+}
