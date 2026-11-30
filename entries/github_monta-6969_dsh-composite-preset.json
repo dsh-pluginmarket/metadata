@@ -1,0 +1,20 @@
+{
+  "id": "github:monta-6969/dsh-composite-preset",
+  "kind": "plugin",
+  "name": "dsh-composite-preset",
+  "description": "Composite sub-individual: the Codex operating model as a DeepSeek Harness agent preset, with an editable system prompt and live Chinese reference translation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "monta-6969/dsh-composite-preset",
+  "repositoryUrl": "https://github.com/monta-6969/dsh-composite-preset",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10363
+}
