@@ -1,0 +1,20 @@
+{
+  "id": "github:wodaimnd/Xsdsh-purge-next",
+  "kind": "plugin",
+  "name": "Xsdsh-purge-next",
+  "description": "dsh破甲 核心精简版（DSH NEXT / rc.5 专用；独立包名、模块 id、状态目录）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wodaimnd/Xsdsh-purge-next",
+  "repositoryUrl": "https://github.com/wodaimnd/Xsdsh-purge-next",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10240
+}
