@@ -1,0 +1,20 @@
+{
+  "id": "github:chaot363/dsh-notification-focus",
+  "kind": "plugin",
+  "name": "dsh-notification-focus",
+  "description": "Focus-aware native Windows toast notifications for DSH Desktop (four alert types, quiet hours, idle reminder, local history, opt-in in-toast actions).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chaot363/dsh-notification-focus",
+  "repositoryUrl": "https://github.com/chaot363/dsh-notification-focus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10433
+}
