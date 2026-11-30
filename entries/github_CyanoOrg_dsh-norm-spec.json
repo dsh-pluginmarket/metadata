@@ -1,0 +1,20 @@
+{
+  "id": "github:CyanoOrg/dsh-norm-spec",
+  "kind": "plugin",
+  "name": "dsh-norm-spec",
+  "description": "plugin for norm-spec: session-scoped .norm convention injection, post-edit validation, and native norm tools.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "CyanoOrg/dsh-norm-spec",
+  "repositoryUrl": "https://github.com/CyanoOrg/dsh-norm-spec",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10419
+}
