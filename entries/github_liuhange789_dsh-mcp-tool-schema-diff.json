@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-mcp-tool-schema-diff",
+  "kind": "plugin",
+  "name": "dsh-mcp-tool-schema-diff",
+  "description": "Breaking-change warning for MCP tool schemas in DSH: remembers each server's tool contract and reports removed tools, dropped parameters, type and required-field changes after an upgrade.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-mcp-tool-schema-diff",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-mcp-tool-schema-diff",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10496
+}
