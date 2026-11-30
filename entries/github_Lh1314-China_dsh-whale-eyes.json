@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-whale-eyes",
+  "kind": "plugin",
+  "name": "dsh-whale-eyes",
+  "description": "不截屏的屏幕感知插件：给 DeepSeek Harness 的模型一双眼睛，读前台应用、窗口标题、焦点控件和窗口列表，一次调用约 55～75 token。Screen sense for DSH without screenshots. Windows only.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-whale-eyes",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-whale-eyes",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10015
+}
