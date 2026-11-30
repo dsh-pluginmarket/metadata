@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-shiori-bridge",
+  "kind": "plugin",
+  "name": "dsh-shiori-bridge",
+  "description": "Bridge across DeepSeek Harness sessions: list, read, relay, dispatch to subagents, and run a small project board. 中文名：汐儿的桥。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-shiori-bridge",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-shiori-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10051
+}
