@@ -1,0 +1,20 @@
+{
+  "id": "github:mugencomic/dsh-comfyui",
+  "kind": "plugin",
+  "name": "dsh-comfyui",
+  "description": "ComfyUI workflow bridge for DeepSeek Harness — 让模型按需生图/编辑/扩图/生视频/做语音，工作流在面板拖拽上传、自动识别参数。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mugencomic/dsh-comfyui",
+  "repositoryUrl": "https://github.com/mugencomic/dsh-comfyui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10435
+}
