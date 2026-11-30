@@ -1,0 +1,20 @@
+{
+  "id": "github:drscrewdriver/dsh-paste-dock",
+  "kind": "plugin",
+  "name": "dsh-paste-dock",
+  "description": "DeepSeek Harness 插件:大段文本粘贴自动存为 pastes/*.txt,输入框上方 dock 卡片管理,草稿内只留最小徽标(auto-paste × paste-to-path 整合)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "drscrewdriver/dsh-paste-dock",
+  "repositoryUrl": "https://github.com/drscrewdriver/dsh-paste-dock",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10487
+}
