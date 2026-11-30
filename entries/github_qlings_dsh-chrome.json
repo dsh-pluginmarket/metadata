@@ -1,0 +1,20 @@
+{
+  "id": "github:qlings/dsh-chrome",
+  "kind": "plugin",
+  "name": "dsh-chrome",
+  "description": "DSH Chrome 插件 + MV3 扩展：让 DeepSeek Harness 接管本机 Chrome，读写页面、提交表单、抓接口、多标签对照，61 个动作",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qlings/dsh-chrome",
+  "repositoryUrl": "https://github.com/qlings/dsh-chrome",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10541
+}
