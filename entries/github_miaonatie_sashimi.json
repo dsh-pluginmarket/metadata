@@ -1,0 +1,20 @@
+{
+  "id": "github:miaonatie/sashimi",
+  "kind": "plugin",
+  "name": "sashimi",
+  "description": "鱼片资源",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miaonatie/sashimi",
+  "repositoryUrl": "https://github.com/miaonatie/sashimi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10146
+}
