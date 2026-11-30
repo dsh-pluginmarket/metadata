@@ -1,0 +1,20 @@
+{
+  "id": "github:yugyq/dsh-composer-quill",
+  "kind": "plugin",
+  "name": "dsh-composer-quill",
+  "description": "续笔 · Ghost-text completion for the DSH composer: next sentence, inline completion, rewrite, history (DSH 输入框灰字补全)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yugyq/dsh-composer-quill",
+  "repositoryUrl": "https://github.com/yugyq/dsh-composer-quill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10145
+}
