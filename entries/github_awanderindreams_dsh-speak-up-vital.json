@@ -1,0 +1,20 @@
+{
+  "id": "github:awanderindreams/dsh-speak-up-vital",
+  "kind": "plugin",
+  "name": "dsh-speak-up-vital",
+  "description": "主动搭话 + 生命体征（个人分支）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "awanderindreams/dsh-speak-up-vital",
+  "repositoryUrl": "https://github.com/awanderindreams/dsh-speak-up-vital",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10558
+}
