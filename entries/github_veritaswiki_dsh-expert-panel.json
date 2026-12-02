@@ -1,0 +1,24 @@
+{
+  "id": "github:veritaswiki/dsh-expert-panel",
+  "kind": "plugin",
+  "name": "dsh-expert-panel",
+  "description": "DSH 专家团：主力模型卡住时的跨模型对抗式评审，三阶段（并行取证 → 交叉互审 → 终裁下发指派单），带硬性步数与时长收口契约，必定给出裁决；不预置阵容，首次使用需自行配置专家。",
+  "source": "github",
+  "sources": [
+    "github",
+    "npm"
+  ],
+  "githubRepo": "veritaswiki/dsh-expert-panel",
+  "repositoryUrl": "https://github.com/veritaswiki/dsh-expert-panel",
+  "npmPackage": "dsh-expert-panel",
+  "tags": [
+    "dsh-plugin",
+    "review",
+    "workflow",
+    "multi-model"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "veritaswiki",
+  "issueNumber": 10644
+}
