@@ -1,0 +1,20 @@
+{
+  "id": "github:tataCrayon/dsh-rampart",
+  "kind": "plugin",
+  "name": "dsh-rampart",
+  "description": "DSH fans out heavy tools until the machine and the session both die: concurrency is a fixed number with no idea how much memory or CPU is left. Say how much DSH may use, and this guard narrows concurrency, throttles the rate, and refuses heavy calls while headroom is short. Lifeline tools always pass, so the model can still wrap up.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tataCrayon/dsh-rampart",
+  "repositoryUrl": "https://github.com/tataCrayon/dsh-rampart",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11167
+}
