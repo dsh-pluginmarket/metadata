@@ -1,0 +1,20 @@
+{
+  "id": "github:Angel-Hair/dsh-instructions-policy",
+  "kind": "plugin",
+  "name": "dsh-instructions-policy",
+  "description": "给 DeepSeek Harness 的工作区指令（`AGENTS.md` / `CLAUDE.md` 等文件）加一层会话级策略：根文件可换、用户级可关、子目录遍历可关，且不复制任何预设文件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Angel-Hair/dsh-instructions-policy",
+  "repositoryUrl": "https://github.com/Angel-Hair/dsh-instructions-policy",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10862
+}
