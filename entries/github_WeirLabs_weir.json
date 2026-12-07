@@ -1,0 +1,20 @@
+{
+  "id": "github:WeirLabs/weir",
+  "kind": "plugin",
+  "name": "weir",
+  "description": "Related DeepSeek Harness project: WeirLabs/weir",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WeirLabs/weir",
+  "repositoryUrl": "https://github.com/WeirLabs/weir",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10654
+}
