@@ -1,0 +1,20 @@
+{
+  "id": "github:T0TT/dsh-sticky-recap",
+  "kind": "plugin",
+  "name": "dsh-sticky-recap",
+  "description": "Sticky-note recap for DeepSeek Harness: one line above the composer says where the task stopped and what to do next.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "T0TT/dsh-sticky-recap",
+  "repositoryUrl": "https://github.com/T0TT/dsh-sticky-recap",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10656
+}
