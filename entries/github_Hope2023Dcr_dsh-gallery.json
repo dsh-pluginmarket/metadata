@@ -1,0 +1,20 @@
+{
+  "id": "github:Hope2023Dcr/dsh-gallery",
+  "kind": "plugin",
+  "name": "dsh-gallery",
+  "description": "产出台：图片 / 文件 / 音视频实时可见、当场校验；原生产出标签（素材 / 过程稿 / 定稿 / 未归类）可手动改且持久生效，改标签动作与图上圈选批注攒进反馈篮，由人审核合并后发送，全程零自动发送；视频「截取当前帧」自动存入当前对话资产；图上左键画矩形框、右键多点闭合成实心多边形，可导出 ComfyUI 直接可用的 RGBA 遮罩（选区内 alpha=0、RGB 保留原图），另出红 / 绿 / 蓝纯色半透明填充预览图供目视核对；把图拖进对话框会自动带上文件名与绝对路径（含对应主遮罩名），Agent 不必",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Hope2023Dcr/dsh-gallery",
+  "repositoryUrl": "https://github.com/Hope2023Dcr/dsh-gallery",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10932
+}
