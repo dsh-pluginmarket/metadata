@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-private-payment-sorter",
+  "kind": "plugin",
+  "name": "dsh-private-payment-sorter",
+  "description": "公私账混用识别与应收归集：导入银行/微信/支付宝流水，分出疑似经营收款、个人往来和待确认清单。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-private-payment-sorter",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-private-payment-sorter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10827
+}
