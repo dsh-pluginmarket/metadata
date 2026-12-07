@@ -1,0 +1,20 @@
+{
+  "id": "github:chenlaoer288/dsh-intent-tree",
+  "kind": "plugin",
+  "name": "dsh-intent-tree",
+  "description": "Intent & Compaction Audit Workflow Tree plugin for DeepSeek Harness (dsh) — screen-wide floating pop-out window, one-click fullscreen, auto mainline/side-branch tree, compaction fidelity audit & Quote recall.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenlaoer288/dsh-intent-tree",
+  "repositoryUrl": "https://github.com/chenlaoer288/dsh-intent-tree",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10902
+}
