@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/hpc-web-copilot",
+  "kind": "plugin",
+  "name": "hpc-web-copilot",
+  "description": "Zero-hardcoding AI Agent copilot for university Web HPC portals (KKVIEW/AC Console/Open OnDemand/Slurm) via CDP + xterm.js kernel bridging",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/hpc-web-copilot",
+  "repositoryUrl": "https://github.com/yangdw2024/hpc-web-copilot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10891
+}
