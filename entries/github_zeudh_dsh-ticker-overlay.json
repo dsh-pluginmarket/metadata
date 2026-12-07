@@ -1,0 +1,20 @@
+{
+  "id": "github:zeudh/dsh-ticker-overlay",
+  "kind": "plugin",
+  "name": "dsh-ticker-overlay",
+  "description": "Always-on-top ticker for DeepSeek Harness: watch a running session, type into it and stop it from anywhere, even when the harness window is buried under a fullscreen game.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zeudh/dsh-ticker-overlay",
+  "repositoryUrl": "https://github.com/zeudh/dsh-ticker-overlay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10777
+}
