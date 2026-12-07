@@ -1,0 +1,20 @@
+{
+  "id": "github:geluoruixilan444-jpg/dsh-skilldex",
+  "kind": "plugin",
+  "name": "dsh-skilldex",
+  "description": "DeepSeek Harness ? Skill ??:?????? skill(??? + ????),????????????",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "geluoruixilan444-jpg/dsh-skilldex",
+  "repositoryUrl": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10657
+}
