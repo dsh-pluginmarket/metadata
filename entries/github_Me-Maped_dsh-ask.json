@@ -1,0 +1,20 @@
+{
+  "id": "github:Me-Maped/dsh-ask",
+  "kind": "plugin",
+  "name": "dsh-ask",
+  "description": "面向 DeepSeek Harness 的终端直接问答模式：支持持久会话、流式输出，以及可选的 Fish、Bash、Zsh 和实验性 PowerShell   集成。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Me-Maped/dsh-ask",
+  "repositoryUrl": "https://github.com/Me-Maped/dsh-ask",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11157
+}
