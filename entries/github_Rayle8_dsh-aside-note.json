@@ -1,0 +1,20 @@
+{
+  "id": "github:Rayle8/dsh-aside-note",
+  "kind": "plugin",
+  "name": "dsh-aside-note",
+  "description": "旁边记（AsideNote）：给 DeepSeek Harness 增加一个随手便笺",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Rayle8/dsh-aside-note",
+  "repositoryUrl": "https://github.com/Rayle8/dsh-aside-note",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10819
+}
