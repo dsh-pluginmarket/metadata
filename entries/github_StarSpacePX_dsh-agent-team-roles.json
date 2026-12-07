@@ -1,0 +1,20 @@
+{
+  "id": "github:StarSpacePX/dsh-agent-team-roles",
+  "kind": "plugin",
+  "name": "dsh-agent-team-roles",
+  "description": "DSH 插件：把 agent team 每个角色做成独立 preset，并在 Web GUI 里可视化管理角色能力（工具/技能/MCP/分组/loop/AGENTS.md）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "StarSpacePX/dsh-agent-team-roles",
+  "repositoryUrl": "https://github.com/StarSpacePX/dsh-agent-team-roles",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11010
+}
