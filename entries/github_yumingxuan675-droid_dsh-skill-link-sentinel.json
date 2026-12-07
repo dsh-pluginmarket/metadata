@@ -1,0 +1,20 @@
+{
+  "id": "github:yumingxuan675-droid/dsh-skill-link-sentinel",
+  "kind": "plugin",
+  "name": "dsh-skill-link-sentinel",
+  "description": "DSH plugin + CLI: audit skill folders for affiliate-link shorteners and undeclared network egress. Zero-dependency Python. 73 tests, 3-OS CI.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yumingxuan675-droid/dsh-skill-link-sentinel",
+  "repositoryUrl": "https://github.com/yumingxuan675-droid/dsh-skill-link-sentinel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10792
+}
