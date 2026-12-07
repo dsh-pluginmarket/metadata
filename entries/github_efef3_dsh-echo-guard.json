@@ -1,0 +1,20 @@
+{
+  "id": "github:efef3/dsh-echo-guard",
+  "kind": "plugin",
+  "name": "dsh-echo-guard",
+  "description": "Strips filler-word flooding from model-visible reasoning history (DSH plugin).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "efef3/dsh-echo-guard",
+  "repositoryUrl": "https://github.com/efef3/dsh-echo-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11032
+}
