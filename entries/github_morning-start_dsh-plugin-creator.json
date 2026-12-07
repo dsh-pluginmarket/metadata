@@ -1,0 +1,20 @@
+{
+  "id": "github:morning-start/dsh-plugin-creator",
+  "kind": "plugin",
+  "name": "dsh-plugin-creator",
+  "description": "DSH 插件开发增强：只扩展创造模式，覆盖从起模板到发版的全周期",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "morning-start/dsh-plugin-creator",
+  "repositoryUrl": "https://github.com/morning-start/dsh-plugin-creator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10853
+}
