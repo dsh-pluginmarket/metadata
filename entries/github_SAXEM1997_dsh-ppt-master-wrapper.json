@@ -1,0 +1,20 @@
+{
+  "id": "github:SAXEM1997/dsh-ppt-master-wrapper",
+  "kind": "plugin",
+  "name": "dsh-ppt-master-wrapper",
+  "description": "DeepSeek Harness plugin wrapping the upstream ppt-master skill set: byte-for-byte vendored skills, three lifecycle tools, optional venv interpreter isolation and a Plugins-page configuration card.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SAXEM1997/dsh-ppt-master-wrapper",
+  "repositoryUrl": "https://github.com/SAXEM1997/dsh-ppt-master-wrapper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10992
+}
