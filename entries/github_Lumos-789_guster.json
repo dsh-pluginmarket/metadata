@@ -1,0 +1,20 @@
+{
+  "id": "github:Lumos-789/guster",
+  "kind": "plugin",
+  "name": "guster",
+  "description": "Guster — audit and evolve agent context across one project, a group of repos, a hub, or a whole machine.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lumos-789/guster",
+  "repositoryUrl": "https://github.com/Lumos-789/guster",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10935
+}
