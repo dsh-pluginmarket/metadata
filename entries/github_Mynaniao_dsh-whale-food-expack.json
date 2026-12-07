@@ -1,0 +1,20 @@
+{
+  "id": "github:Mynaniao/dsh-whale-food-expack",
+  "kind": "plugin",
+  "name": "dsh-whale-food-expack",
+  "description": "DSH「小鲸鱼记账挂件」的附加包：喂白米饭、饱食度、干活敲键盘与工具提示，每个功能都能在右键菜单里单独开关。不改本体，纯本机运行。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mynaniao/dsh-whale-food-expack",
+  "repositoryUrl": "https://github.com/Mynaniao/dsh-whale-food-expack",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10747
+}
