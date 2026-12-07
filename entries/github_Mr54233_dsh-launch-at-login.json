@@ -1,0 +1,20 @@
+{
+  "id": "github:Mr54233/dsh-launch-at-login",
+  "kind": "plugin",
+  "name": "dsh-launch-at-login",
+  "description": "DeepSeek Harness Desktop: Windows launch-at-login toggle in Settings (registry Run key) + autostart_manage agent tool",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mr54233/dsh-launch-at-login",
+  "repositoryUrl": "https://github.com/Mr54233/dsh-launch-at-login",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11016
+}
