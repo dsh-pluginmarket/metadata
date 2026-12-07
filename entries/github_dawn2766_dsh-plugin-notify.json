@@ -1,0 +1,20 @@
+{
+  "id": "github:dawn2766/dsh-plugin-notify",
+  "kind": "plugin",
+  "name": "dsh-plugin-notify",
+  "description": "DeepSeek Harness（DSH）轻量级系统通知与提示音插件 | Lightweight desktop notifications and sound alerts for DeepSeek Harness (DSH)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dawn2766/dsh-plugin-notify",
+  "repositoryUrl": "https://github.com/dawn2766/dsh-plugin-notify",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10921
+}
