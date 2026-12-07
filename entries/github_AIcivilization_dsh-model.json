@@ -1,0 +1,20 @@
+{
+  "id": "github:AIcivilization/dsh-model",
+  "kind": "plugin",
+  "name": "dsh-model",
+  "description": "Daily check-in credits claimed for you (Trae, Qoder, WorkBuddy China) · one OpenAI-compatible address relaying every model · free and subscription model sources. 每天自动签到领积分 · 一个地址中转所有模型 · 免费和订阅模型随你接。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AIcivilization/dsh-model",
+  "repositoryUrl": "https://github.com/AIcivilization/dsh-model",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10918
+}
