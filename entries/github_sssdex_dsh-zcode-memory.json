@@ -1,0 +1,20 @@
+{
+  "id": "github:sssdex/dsh-zcode-memory",
+  "kind": "plugin",
+  "name": "dsh-zcode-memory",
+  "description": "ZCode/WorkBuddy file-memory bridge for DeepSeek Harness: index injection, memory_read/recall, save/update/delete, reindex (zero-dependency DSH plugin)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sssdex/dsh-zcode-memory",
+  "repositoryUrl": "https://github.com/sssdex/dsh-zcode-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11007
+}
