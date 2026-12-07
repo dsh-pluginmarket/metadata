@@ -1,0 +1,20 @@
+{
+  "id": "github:HeIIoAgain/dsh-csmar-api",
+  "kind": "plugin",
+  "name": "dsh-csmar-api",
+  "description": "DeepSeek Harness 插件与技能：用国泰安 CSMAR 官方 Python SDK 取数，20 万条自动分页、30 分钟缓存（CSMAR data client）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HeIIoAgain/dsh-csmar-api",
+  "repositoryUrl": "https://github.com/HeIIoAgain/dsh-csmar-api",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10850
+}
