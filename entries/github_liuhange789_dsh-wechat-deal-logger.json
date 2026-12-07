@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-wechat-deal-logger",
+  "kind": "plugin",
+  "name": "dsh-wechat-deal-logger",
+  "description": "微信熟人交易留痕整理：粘贴聊天片段，提取对方、事项、金额与约定时间，存本地 SQLite，可关键词检索。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-wechat-deal-logger",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-wechat-deal-logger",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10821
+}
