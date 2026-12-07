@@ -1,0 +1,20 @@
+{
+  "id": "github:uni-medical/Sage-Med-Harness",
+  "kind": "plugin",
+  "name": "Sage-Med-Harness",
+  "description": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "uni-medical/Sage-Med-Harness",
+  "repositoryUrl": "https://github.com/uni-medical/Sage-Med-Harness",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10764
+}
