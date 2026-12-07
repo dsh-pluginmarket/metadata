@@ -1,0 +1,20 @@
+{
+  "id": "github:feiyu-whale-05/fusion-companion",
+  "kind": "plugin",
+  "name": "fusion-companion",
+  "description": "共栖 · Fusion Companion：同一个她，在五个世界里醒来。One her, waking across five worlds. 跨 DSH / AstrBot / NapCat / SnowLuma / iOS 的陪伴内核。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "feiyu-whale-05/fusion-companion",
+  "repositoryUrl": "https://github.com/feiyu-whale-05/fusion-companion",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10744
+}
