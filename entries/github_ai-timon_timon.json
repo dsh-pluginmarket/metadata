@@ -1,0 +1,20 @@
+{
+  "id": "github:ai-timon/timon",
+  "kind": "plugin",
+  "name": "timon",
+  "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ai-timon/timon",
+  "repositoryUrl": "https://github.com/ai-timon/timon",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11187
+}
