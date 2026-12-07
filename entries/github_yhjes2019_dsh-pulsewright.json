@@ -1,0 +1,20 @@
+{
+  "id": "github:yhjes2019/dsh-pulsewright",
+  "kind": "plugin",
+  "name": "dsh-pulsewright",
+  "description": "Pulsewright for DeepSeek Harness - read-only writing-pulse panel for your Obsidian vault: 11 tabs of stats, heatmaps, strata, moon calendar, year portrait and review. Zero deps, never writes your notes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yhjes2019/dsh-pulsewright",
+  "repositoryUrl": "https://github.com/yhjes2019/dsh-pulsewright",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10998
+}
