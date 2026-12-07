@@ -1,0 +1,20 @@
+{
+  "id": "github:Thomas114-xi/dsh-mood",
+  "kind": "plugin",
+  "name": "dsh-mood",
+  "description": "给回复带上心情的 DSH 插件：九根心情轴跨轮累积、按时间回落，判断标准靠示例教。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Thomas114-xi/dsh-mood",
+  "repositoryUrl": "https://github.com/Thomas114-xi/dsh-mood",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11223
+}
