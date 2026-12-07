@@ -1,0 +1,20 @@
+{
+  "id": "github:Dushiqi1987/dsh-sweeper",
+  "kind": "plugin",
+  "name": "dsh-sweeper",
+  "description": "DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Dushiqi1987/dsh-sweeper",
+  "repositoryUrl": "https://github.com/Dushiqi1987/dsh-sweeper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10660
+}
