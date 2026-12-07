@@ -1,0 +1,20 @@
+{
+  "id": "github:Aampidy/dsh-mcmp",
+  "kind": "plugin",
+  "name": "dsh-mcmp",
+  "description": "Deepseek-Harness数学建模竞赛论文全自动撰写流水线插件。Deepseek-Harness fully automatic pipeline plugin for writing mathematical modeling competition papers.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Aampidy/dsh-mcmp",
+  "repositoryUrl": "https://github.com/Aampidy/dsh-mcmp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11073
+}
