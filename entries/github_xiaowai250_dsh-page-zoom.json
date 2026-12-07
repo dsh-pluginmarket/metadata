@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaowai250/dsh-page-zoom",
+  "kind": "plugin",
+  "name": "dsh-page-zoom",
+  "description": "Page zoom for the DeepSeek Harness web interface: Ctrl+Alt+= zooms in, Ctrl+Alt+- zooms out, Ctrl+Alt+0 resets.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaowai250/dsh-page-zoom",
+  "repositoryUrl": "https://github.com/xiaowai250/dsh-page-zoom",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10702
+}
