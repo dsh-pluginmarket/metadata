@@ -1,0 +1,20 @@
+{
+  "id": "github:raj601822-debug/dsh-consult-advisor",
+  "kind": "plugin",
+  "name": "dsh-consult-advisor",
+  "description": "DeepSeek Harness advisor plugin: independent second-model review with a one-switch UI, /advisor command, full-conversation forwarding, redaction, and route contract enforcement.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "raj601822-debug/dsh-consult-advisor",
+  "repositoryUrl": "https://github.com/raj601822-debug/dsh-consult-advisor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11102
+}
