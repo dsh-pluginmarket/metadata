@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-customer-margin",
+  "kind": "plugin",
+  "name": "dsh-customer-margin",
+  "description": "单客户/单订单真实毛利计算：导入订单、材料成本、人工工时，输出客户毛利排行榜、订单红黑榜和亏损来源拆解。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-customer-margin",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-customer-margin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10836
+}
