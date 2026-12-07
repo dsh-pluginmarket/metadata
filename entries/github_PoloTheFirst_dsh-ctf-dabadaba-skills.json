@@ -1,0 +1,20 @@
+{
+  "id": "github:PoloTheFirst/dsh-ctf-dabadaba-skills",
+  "kind": "plugin",
+  "name": "dsh-ctf-dabadaba-skills",
+  "description": "23 curated AAIF CTF analysis skills (400+ tools) packaged as a DeepSeek Harness (DSH) Cordis plugin bundle.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PoloTheFirst/dsh-ctf-dabadaba-skills",
+  "repositoryUrl": "https://github.com/PoloTheFirst/dsh-ctf-dabadaba-skills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10912
+}
