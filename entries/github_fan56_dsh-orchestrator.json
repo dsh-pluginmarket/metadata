@@ -1,0 +1,20 @@
+{
+  "id": "github:fan56/dsh-orchestrator",
+  "kind": "plugin",
+  "name": "dsh-orchestrator",
+  "description": "DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong model plans and reviews, cheap model executes; badge stays Orchestrator.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fan56/dsh-orchestrator",
+  "repositoryUrl": "https://github.com/fan56/dsh-orchestrator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10756
+}
