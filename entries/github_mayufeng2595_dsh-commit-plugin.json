@@ -1,0 +1,20 @@
+{
+  "id": "github:mayufeng2595/dsh-commit-plugin",
+  "kind": "plugin",
+  "name": "dsh-commit-plugin",
+  "description": "DeepSeek Harness 的 IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull / push / fetch / merge / rebase、分支切换，以及带凭据校验的远程管理。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mayufeng2595/dsh-commit-plugin",
+  "repositoryUrl": "https://github.com/mayufeng2595/dsh-commit-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10778
+}
