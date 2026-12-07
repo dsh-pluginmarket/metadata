@@ -1,0 +1,20 @@
+{
+  "id": "github:tonbiattack/dsh-workspace-project-labels",
+  "kind": "plugin",
+  "name": "dsh-workspace-project-labels",
+  "description": "Shows each session's project name, with a stable color per project, on its sidebar row in the DeepSeek Harness Web GUI.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tonbiattack/dsh-workspace-project-labels",
+  "repositoryUrl": "https://github.com/tonbiattack/dsh-workspace-project-labels",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10962
+}
