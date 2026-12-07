@@ -1,0 +1,20 @@
+{
+  "id": "github:Dvva/dsh-stash",
+  "kind": "plugin",
+  "name": "dsh-stash",
+  "description": "积压篮：输入框旁一键压住零散文本，按会话分别积攒，之后合并发送",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Dvva/dsh-stash",
+  "repositoryUrl": "https://github.com/Dvva/dsh-stash",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11041
+}
