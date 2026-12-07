@@ -1,0 +1,20 @@
+{
+  "id": "github:Jinliyun-Hub/dsh-zh-server",
+  "kind": "plugin",
+  "name": "dsh-zh-server",
+  "description": "Minecraft modpack → server: detects version and loader, classifies mods, manages a removal library, installs the server core and writes launch scripts, server configuration and a report. Pure Node.js, no executable.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Jinliyun-Hub/dsh-zh-server",
+  "repositoryUrl": "https://github.com/Jinliyun-Hub/dsh-zh-server",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11064
+}
