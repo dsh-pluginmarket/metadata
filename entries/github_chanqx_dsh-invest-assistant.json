@@ -1,0 +1,20 @@
+{
+  "id": "github:chanqx/dsh-invest-assistant",
+  "kind": "plugin",
+  "name": "dsh-invest-assistant",
+  "description": "Related DeepSeek Harness project: chanqx/dsh-invest-assistant",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chanqx/dsh-invest-assistant",
+  "repositoryUrl": "https://github.com/chanqx/dsh-invest-assistant",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11200
+}
