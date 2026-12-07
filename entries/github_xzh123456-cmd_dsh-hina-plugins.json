@@ -1,0 +1,20 @@
+{
+  "id": "github:xzh123456-cmd/dsh-hina-plugins",
+  "kind": "plugin",
+  "name": "dsh-hina-plugins",
+  "description": "空崎日奈主题与桌宠插件 · Hina theme & desk pet for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xzh123456-cmd/dsh-hina-plugins",
+  "repositoryUrl": "https://github.com/xzh123456-cmd/dsh-hina-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10985
+}
