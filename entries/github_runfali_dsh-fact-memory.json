@@ -1,0 +1,20 @@
+{
+  "id": "github:runfali/dsh-fact-memory",
+  "kind": "plugin",
+  "name": "dsh-fact-memory",
+  "description": "Cross-session fact memory for DeepSeek Harness: structured claims (subject · property · value) in one SQLite store, with evidence levels, visible conflicts, tombstones, and a token-budgeted directory injected into every request.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "runfali/dsh-fact-memory",
+  "repositoryUrl": "https://github.com/runfali/dsh-fact-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11183
+}
