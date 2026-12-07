@@ -1,0 +1,20 @@
+{
+  "id": "github:leolee9086/dsh-plugin-siyuan",
+  "kind": "plugin",
+  "name": "dsh-plugin-siyuan",
+  "description": "SiYuan integration for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "leolee9086/dsh-plugin-siyuan",
+  "repositoryUrl": "https://github.com/leolee9086/dsh-plugin-siyuan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11061
+}
