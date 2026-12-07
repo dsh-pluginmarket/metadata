@@ -1,0 +1,20 @@
+{
+  "id": "github:bit0620/dsh-bilingual-reader",
+  "kind": "plugin",
+  "name": "dsh-bilingual-reader",
+  "description": "面向 DeepSeek Harness 的双语阅读工作台：网页/文档 → 结构保留的双语对照，术语表与翻译缓存。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bit0620/dsh-bilingual-reader",
+  "repositoryUrl": "https://github.com/bit0620/dsh-bilingual-reader",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10967
+}
