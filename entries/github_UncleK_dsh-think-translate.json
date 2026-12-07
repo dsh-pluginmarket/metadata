@@ -1,0 +1,20 @@
+{
+  "id": "github:UncleK/dsh-think-translate",
+  "kind": "plugin",
+  "name": "dsh-think-translate",
+  "description": "Translate the reasoning / thinking chain (chain-of-thought), task cards and answers of the DeepSeek Harness Web UI into one of 8 target languages",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "UncleK/dsh-think-translate",
+  "repositoryUrl": "https://github.com/UncleK/dsh-think-translate",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10717
+}
