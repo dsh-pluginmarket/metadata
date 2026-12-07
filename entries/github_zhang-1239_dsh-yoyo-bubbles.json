@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-yoyo-bubbles",
+  "kind": "plugin",
+  "name": "dsh-yoyo-bubbles",
+  "description": "Related DeepSeek Harness project: zhang-1239/dsh-yoyo-bubbles",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-yoyo-bubbles",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-yoyo-bubbles",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11052
+}
