@@ -1,0 +1,20 @@
+{
+  "id": "github:yxl826/dsh-tokenrs",
+  "kind": "plugin",
+  "name": "dsh-tokenrs",
+  "description": "DSH 插件：tokenrs 用量统计 + 每日 1 亿 tokens 自动领取 + 模型提供商 + QQ 内查询",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yxl826/dsh-tokenrs",
+  "repositoryUrl": "https://github.com/yxl826/dsh-tokenrs",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10758
+}
