@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/hpc-quantchem-workflow",
+  "kind": "plugin",
+  "name": "hpc-quantchem-workflow",
+  "description": "Zero-hardcoding AI Agent skill & CLI toolkit for SSH HPC clusters (SGE/Slurm/PBS), Gaussian 16, Multiwfn, and Marcus charge-transfer kinetics.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/hpc-quantchem-workflow",
+  "repositoryUrl": "https://github.com/yangdw2024/hpc-quantchem-workflow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10894
+}
