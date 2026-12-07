@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/stellar-shelf",
+  "kind": "plugin",
+  "name": "stellar-shelf",
+  "description": "Related DeepSeek Harness project: zhang-1239/stellar-shelf",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/stellar-shelf",
+  "repositoryUrl": "https://github.com/zhang-1239/stellar-shelf",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11059
+}
