@@ -1,0 +1,20 @@
+{
+  "id": "github:Seramys/dshq",
+  "kind": "plugin",
+  "name": "dshq",
+  "description": "为 DeepSeek Harness (DSH) 插件生态打造的插件质量与治理平台。每个插件，都该先体检，再上生产。| Plugin quality & governance for the DeepSeek Harness (DSH) ecosystem. Every plugin gets a checkup before production.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Seramys/dshq",
+  "repositoryUrl": "https://github.com/Seramys/dshq",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10689
+}
