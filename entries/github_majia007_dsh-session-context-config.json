@@ -1,0 +1,20 @@
+{
+  "id": "github:majia007/dsh-session-context-config",
+  "kind": "plugin",
+  "name": "dsh-session-context-config",
+  "description": "Context profiles for DSH (deepseek-harness): pick which tools and which system prompt each new conversation receives.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "majia007/dsh-session-context-config",
+  "repositoryUrl": "https://github.com/majia007/dsh-session-context-config",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11045
+}
