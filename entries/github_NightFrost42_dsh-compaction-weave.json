@@ -1,0 +1,20 @@
+{
+  "id": "github:NightFrost42/dsh-compaction-weave",
+  "kind": "plugin",
+  "name": "dsh-compaction-weave",
+  "description": "Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continuity, history retrieval, and retries.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NightFrost42/dsh-compaction-weave",
+  "repositoryUrl": "https://github.com/NightFrost42/dsh-compaction-weave",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10668
+}
