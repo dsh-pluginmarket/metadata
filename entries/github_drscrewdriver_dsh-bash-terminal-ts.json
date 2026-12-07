@@ -1,0 +1,20 @@
+{
+  "id": "github:drscrewdriver/dsh-bash-terminal-ts",
+  "kind": "plugin",
+  "name": "dsh-bash-terminal-ts",
+  "description": "Related DeepSeek Harness project: drscrewdriver/dsh-bash-terminal-ts",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "drscrewdriver/dsh-bash-terminal-ts",
+  "repositoryUrl": "https://github.com/drscrewdriver/dsh-bash-terminal-ts",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11151
+}
