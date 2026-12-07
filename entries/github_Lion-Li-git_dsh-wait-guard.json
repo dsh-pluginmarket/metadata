@@ -1,0 +1,20 @@
+{
+  "id": "github:Lion-Li-git/dsh-wait-guard",
+  "kind": "plugin",
+  "name": "dsh-wait-guard",
+  "description": "Bounded waiting and no-progress polling breaker for DeepSeek Harness: caps job_output waits, stops status-polling loops, and explains run_code deadlines and parse errors. 让「等」和「轮询」都有预算。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lion-Li-git/dsh-wait-guard",
+  "repositoryUrl": "https://github.com/Lion-Li-git/dsh-wait-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10927
+}
