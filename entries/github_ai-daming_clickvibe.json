@@ -1,0 +1,20 @@
+{
+  "id": "github:ai-daming/clickvibe",
+  "kind": "plugin",
+  "name": "clickvibe",
+  "description": "Related DeepSeek Harness project: ai-daming/clickvibe",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ai-daming/clickvibe",
+  "repositoryUrl": "https://github.com/ai-daming/clickvibe",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11097
+}
