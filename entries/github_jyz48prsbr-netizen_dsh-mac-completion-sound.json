@@ -1,0 +1,20 @@
+{
+  "id": "github:jyz48prsbr-netizen/dsh-mac-completion-sound",
+  "kind": "plugin",
+  "name": "dsh-mac-completion-sound",
+  "description": "macOS 任务完成提示音：DSH 插件，Agent 一轮任务结束时用系统自带音效播放提示声，可在 Hero/Glass/Tink/Purr 等 8 种中挑选。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jyz48prsbr-netizen/dsh-mac-completion-sound",
+  "repositoryUrl": "https://github.com/jyz48prsbr-netizen/dsh-mac-completion-sound",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10706
+}
