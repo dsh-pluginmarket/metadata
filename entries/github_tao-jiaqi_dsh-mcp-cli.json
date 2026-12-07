@@ -1,0 +1,20 @@
+{
+  "id": "github:tao-jiaqi/dsh-mcp-cli",
+  "kind": "plugin",
+  "name": "dsh-mcp-cli",
+  "description": "Related DeepSeek Harness project: tao-jiaqi/dsh-mcp-cli",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tao-jiaqi/dsh-mcp-cli",
+  "repositoryUrl": "https://github.com/tao-jiaqi/dsh-mcp-cli",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10786
+}
