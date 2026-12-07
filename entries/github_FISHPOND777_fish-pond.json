@@ -1,0 +1,20 @@
+{
+  "id": "github:FISHPOND777/fish-pond",
+  "kind": "plugin",
+  "name": "fish-pond",
+  "description": "Fish Pond — a DeepSeek Harness plugin that turns DSH chat windows into a team: task board, identity cards, meetings, command panel. Plain files only, no external network.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "FISHPOND777/fish-pond",
+  "repositoryUrl": "https://github.com/FISHPOND777/fish-pond",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10651
+}
