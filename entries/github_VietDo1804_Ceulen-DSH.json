@@ -1,0 +1,20 @@
+{
+  "id": "github:VietDo1804/Ceulen-DSH",
+  "kind": "plugin",
+  "name": "Ceulen-DSH",
+  "description": "The only one plugin for your Deepseek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "VietDo1804/Ceulen-DSH",
+  "repositoryUrl": "https://github.com/VietDo1804/Ceulen-DSH",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11215
+}
