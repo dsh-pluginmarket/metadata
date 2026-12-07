@@ -1,0 +1,20 @@
+{
+  "id": "github:991206772-debug/dsh-agentrix",
+  "kind": "plugin",
+  "name": "dsh-agentrix",
+  "description": "DSH Agentrix: multi-agent planning, role-based execution and review, task progress, and evidence-based acceptance.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "991206772-debug/dsh-agentrix",
+  "repositoryUrl": "https://github.com/991206772-debug/dsh-agentrix",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10670
+}
