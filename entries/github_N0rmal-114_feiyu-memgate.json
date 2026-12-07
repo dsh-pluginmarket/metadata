@@ -1,0 +1,20 @@
+{
+  "id": "github:N0rmal-114/feiyu-memgate",
+  "kind": "plugin",
+  "name": "feiyu-memgate",
+  "description": "A memory gateway for chat agents: access policy, recall pipeline, write guards, forgetting curve. 给聊天机器人和智能体的记忆网关",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "N0rmal-114/feiyu-memgate",
+  "repositoryUrl": "https://github.com/N0rmal-114/feiyu-memgate",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10700
+}
