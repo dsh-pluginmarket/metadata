@@ -1,0 +1,20 @@
+{
+  "id": "github:Aside486/Fish-plugin",
+  "kind": "plugin",
+  "name": "Fish-plugin",
+  "description": "让你的鱼可以在【鱼的世界】里开店，谈恋爱",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Aside486/Fish-plugin",
+  "repositoryUrl": "https://github.com/Aside486/Fish-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11134
+}
