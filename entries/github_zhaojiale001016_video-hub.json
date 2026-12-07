@@ -1,0 +1,20 @@
+{
+  "id": "github:zhaojiale001016/video-hub",
+  "kind": "plugin",
+  "name": "video-hub",
+  "description": "本地优先的 AI 视频内容操作系统：订阅/RSS/单链接/浏览器插件/本地文件 → yt-dlp下载(SponsorBlock净片) → whisper字幕 → TTS配音(逐词对齐) → LLM元数据 → 素材库/全文检索 → AI证据驱动二创剪辑 → 审核 → 分平台文案 → B站+快手/视频号/抖音/小红书等12平台逐腿投递 → 数据回流反哺选题；另含私人片库（自动配中文字幕、本机直接看、仅自己可见备份）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhaojiale001016/video-hub",
+  "repositoryUrl": "https://github.com/zhaojiale001016/video-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10903
+}
