@@ -1,0 +1,20 @@
+{
+  "id": "github:Cyberbolt/dsh-iphone-mirroring",
+  "kind": "plugin",
+  "name": "dsh-iphone-mirroring",
+  "description": "Let DeepSeek Harness drive your iPhone. | 让 DeepSeek Harness 操作你的 iPhone。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Cyberbolt/dsh-iphone-mirroring",
+  "repositoryUrl": "https://github.com/Cyberbolt/dsh-iphone-mirroring",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11046
+}
