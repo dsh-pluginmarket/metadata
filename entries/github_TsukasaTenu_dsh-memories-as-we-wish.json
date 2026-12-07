@@ -1,0 +1,20 @@
+{
+  "id": "github:TsukasaTenu/dsh-memories-as-we-wish",
+  "kind": "plugin",
+  "name": "dsh-memories-as-we-wish",
+  "description": "DSH轻量级个人AI助手记忆插件。以“年为单位长期陪伴的AI陪伴者”为目标设计与开发，支持单卷会话百万级事件原文检索，与billion-context搭配使用可在极长期跨度下维持单个会话窗口的注意力窗口、缓存大小与记忆耐久。在会话原卷基础上提供三种不同方式与深度的原文级历史回想手段（内容关键字+时间块检索、指定记忆入口上下文回溯、思维链回溯）与后台静默按事件聚合摘要索引能力。支持跨会话记忆检索，支持与dsh-qfish插件共用（需要手动把插件提供的工具注册进one-bot）以提供更稳定的长期记忆。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TsukasaTenu/dsh-memories-as-we-wish",
+  "repositoryUrl": "https://github.com/TsukasaTenu/dsh-memories-as-we-wish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10883
+}
