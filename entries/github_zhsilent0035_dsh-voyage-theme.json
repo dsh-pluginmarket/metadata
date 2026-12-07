@@ -1,0 +1,20 @@
+{
+  "id": "github:zhsilent0035/dsh-voyage-theme",
+  "kind": "plugin",
+  "name": "dsh-voyage-theme",
+  "description": "Space voyage theme for DeepSeek Harness — reasoning effort as orbital altitude (远航太空主题插件)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhsilent0035/dsh-voyage-theme",
+  "repositoryUrl": "https://github.com/zhsilent0035/dsh-voyage-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10745
+}
