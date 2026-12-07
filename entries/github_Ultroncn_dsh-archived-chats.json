@@ -1,0 +1,20 @@
+{
+  "id": "github:Ultroncn/dsh-archived-chats",
+  "kind": "plugin",
+  "name": "dsh-archived-chats",
+  "description": "Search archived and unarchived chats within separate scopes, preview conversations, manage tags and notes, archive by workspace, import and export ZIP backups, explore conversation lineage, confirm permanent deletions with retry, and check for updates.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ultroncn/dsh-archived-chats",
+  "repositoryUrl": "https://github.com/Ultroncn/dsh-archived-chats",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10650
+}
