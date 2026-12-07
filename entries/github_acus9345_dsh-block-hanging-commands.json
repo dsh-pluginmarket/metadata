@@ -1,0 +1,20 @@
+{
+  "id": "github:acus9345/dsh-block-hanging-commands",
+  "kind": "plugin",
+  "name": "dsh-block-hanging-commands",
+  "description": "DeepSeek Harness plugin that stops agents from running shell commands that wait for input or never exit.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "acus9345/dsh-block-hanging-commands",
+  "repositoryUrl": "https://github.com/acus9345/dsh-block-hanging-commands",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10805
+}
