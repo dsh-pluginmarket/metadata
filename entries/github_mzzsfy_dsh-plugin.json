@@ -1,0 +1,20 @@
+{
+  "id": "github:mzzsfy/dsh-plugin",
+  "kind": "plugin",
+  "name": "dsh-plugin",
+  "description": "deepseek harness 插件维护仓库, 个人开发的所有dsh插件都在这",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mzzsfy/dsh-plugin",
+  "repositoryUrl": "https://github.com/mzzsfy/dsh-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10922
+}
