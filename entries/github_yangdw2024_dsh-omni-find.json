@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/dsh-omni-find",
+  "kind": "plugin",
+  "name": "dsh-omni-find",
+  "description": "Omni-platform, non-destructive Ctrl+F Spotlight search plugin for DeepSeek Harness (plus userscript & Chrome/Edge MV3 extension)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/dsh-omni-find",
+  "repositoryUrl": "https://github.com/yangdw2024/dsh-omni-find",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10876
+}
