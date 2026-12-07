@@ -1,0 +1,20 @@
+{
+  "id": "github:fongap-labs/delta",
+  "kind": "plugin",
+  "name": "delta",
+  "description": "Local-first personal AI agent for work, research, analysis, and creation that improves with use.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fongap-labs/delta",
+  "repositoryUrl": "https://github.com/fongap-labs/delta",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11022
+}
