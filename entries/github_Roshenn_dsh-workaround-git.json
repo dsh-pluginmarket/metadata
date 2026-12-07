@@ -1,0 +1,20 @@
+{
+  "id": "github:Roshenn/dsh-workaround-git",
+  "kind": "plugin",
+  "name": "dsh-workaround-git",
+  "description": "DSH plugin: batch git across every repo in a workspace — one status table, one sync, one commit per repo's own diff, one push.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Roshenn/dsh-workaround-git",
+  "repositoryUrl": "https://github.com/Roshenn/dsh-workaround-git",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10885
+}
