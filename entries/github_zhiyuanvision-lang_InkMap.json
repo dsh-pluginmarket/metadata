@@ -1,0 +1,20 @@
+{
+  "id": "github:zhiyuanvision-lang/InkMap",
+  "kind": "plugin",
+  "name": "InkMap",
+  "description": "Markdown Mindmap · Inkmap (墨图): Turn long, messy AI Markdown into a clear, two-way editable mind map (Markmap alternative), visual Mermaid flowchart & clipboard paste-image (.assets/) workspace for VS Code, Cursor, Desktop, DeepSeek Harness, Claude & Codex — Markdown 双向思维导图 / 脑图 / 流程图 / 剪贴板贴图",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhiyuanvision-lang/InkMap",
+  "repositoryUrl": "https://github.com/zhiyuanvision-lang/InkMap",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10948
+}
