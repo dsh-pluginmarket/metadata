@@ -1,0 +1,20 @@
+{
+  "id": "github:jinyanjadeword/dsh-prompt-panel",
+  "kind": "plugin",
+  "name": "dsh-prompt-panel",
+  "description": "Read and edit a conversation's system prompt for DeepSeek Harness, section by section.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jinyanjadeword/dsh-prompt-panel",
+  "repositoryUrl": "https://github.com/jinyanjadeword/dsh-prompt-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10662
+}
