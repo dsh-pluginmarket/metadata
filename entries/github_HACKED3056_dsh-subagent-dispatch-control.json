@@ -1,0 +1,20 @@
+{
+  "id": "github:HACKED3056/dsh-subagent-dispatch-control",
+  "kind": "plugin",
+  "name": "dsh-subagent-dispatch-control",
+  "description": "DSH 子代理派发的决策与控制平面：模型可选、并发可控、进度可见、随时可停、台账可查",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HACKED3056/dsh-subagent-dispatch-control",
+  "repositoryUrl": "https://github.com/HACKED3056/dsh-subagent-dispatch-control",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11066
+}
