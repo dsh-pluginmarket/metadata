@@ -1,0 +1,20 @@
+{
+  "id": "github:dieWehmut/dsh-xhs-curator",
+  "kind": "plugin",
+  "name": "dsh-xhs-curator",
+  "description": "Xiaohongshu note selection and opt-in OneBot delivery for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dieWehmut/dsh-xhs-curator",
+  "repositoryUrl": "https://github.com/dieWehmut/dsh-xhs-curator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11173
+}
