@@ -1,0 +1,20 @@
+{
+  "id": "github:thefreedoomdoor/evolution-computer-use-win",
+  "kind": "plugin",
+  "name": "evolution-computer-use-win",
+  "description": "面向 DeepSeek Harness（DSH）的自进化电脑操作：自带浏览器、带思考与步骤浮窗的 Windows 桌面控制，以及会重放并自我修复的操作流程。融合 evolution-computer-use 与 dsh-computer-use-win。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "thefreedoomdoor/evolution-computer-use-win",
+  "repositoryUrl": "https://github.com/thefreedoomdoor/evolution-computer-use-win",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10766
+}
