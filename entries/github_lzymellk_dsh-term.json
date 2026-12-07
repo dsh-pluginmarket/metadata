@@ -1,0 +1,20 @@
+{
+  "id": "github:lzymellk/dsh-term",
+  "kind": "plugin",
+  "name": "dsh-term",
+  "description": "DeepSeek Harness 插件 —— 多标签 SSH 终端（WindTerm 风格），支持多连接、分组、私钥/密码、编码切换",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lzymellk/dsh-term",
+  "repositoryUrl": "https://github.com/lzymellk/dsh-term",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10825
+}
