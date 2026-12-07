@@ -1,0 +1,20 @@
+{
+  "id": "github:vb2250158/dsh-rabiroute-agent",
+  "kind": "plugin",
+  "name": "dsh-rabiroute-agent",
+  "description": "Open-source DSH plugin: dsh-rabiroute-agent",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vb2250158/dsh-rabiroute-agent",
+  "repositoryUrl": "https://github.com/vb2250158/dsh-rabiroute-agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11094
+}
