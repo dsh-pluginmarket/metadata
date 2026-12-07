@@ -1,0 +1,20 @@
+{
+  "id": "github:123cxk312/dsh-map",
+  "kind": "plugin",
+  "name": "dsh-map",
+  "description": "2D map database for DSH: BASE + VAR + DYN, append-only LOG, map/nav tools and mapforge CLI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "123cxk312/dsh-map",
+  "repositoryUrl": "https://github.com/123cxk312/dsh-map",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11205
+}
