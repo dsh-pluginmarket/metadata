@@ -1,0 +1,20 @@
+{
+  "id": "github:MuShan-bit/dsh-plugin-no-workspace",
+  "kind": "plugin",
+  "name": "dsh-plugin-no-workspace",
+  "description": "DeepSeek Harness plugin: new sessions default to no workspace and run in their own dated, auto-numbered scratch directory.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MuShan-bit/dsh-plugin-no-workspace",
+  "repositoryUrl": "https://github.com/MuShan-bit/dsh-plugin-no-workspace",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10755
+}
