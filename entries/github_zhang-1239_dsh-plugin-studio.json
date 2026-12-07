@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-plugin-studio",
+  "kind": "plugin",
+  "name": "dsh-plugin-studio",
+  "description": "Related DeepSeek Harness project: zhang-1239/dsh-plugin-studio",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-plugin-studio",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-plugin-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11057
+}
