@@ -1,0 +1,20 @@
+{
+  "id": "github:huawolf/news-agent",
+  "kind": "plugin",
+  "name": "news-agent",
+  "description": "AI-powered personal news aggregator for investment signals: 400+ sources, LLM scoring, Web console, and push notifications to Feishu/Discord. https://vaneworker.com/news",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "huawolf/news-agent",
+  "repositoryUrl": "https://github.com/huawolf/news-agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10658
+}
