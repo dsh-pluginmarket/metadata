@@ -1,0 +1,20 @@
+{
+  "id": "github:killher1/dsh-claude-preset",
+  "kind": "plugin",
+  "name": "dsh-claude-preset",
+  "description": "Related DeepSeek Harness project: killher1/dsh-claude-preset",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "killher1/dsh-claude-preset",
+  "repositoryUrl": "https://github.com/killher1/dsh-claude-preset",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10908
+}
