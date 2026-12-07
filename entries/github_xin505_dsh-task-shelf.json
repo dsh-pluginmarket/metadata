@@ -1,0 +1,20 @@
+{
+  "id": "github:xin505/dsh-task-shelf",
+  "kind": "plugin",
+  "name": "dsh-task-shelf",
+  "description": "DSH Task Shelf 1 — 跨工作区、跨会话整理与压缩交接",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xin505/dsh-task-shelf",
+  "repositoryUrl": "https://github.com/xin505/dsh-task-shelf",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10949
+}
