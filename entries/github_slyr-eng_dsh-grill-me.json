@@ -1,0 +1,20 @@
+{
+  "id": "github:slyr-eng/dsh-grill-me",
+  "kind": "plugin",
+  "name": "dsh-grill-me",
+  "description": "DSH bundle that packages the grill-me plan/design interview as a batched-question skill. No code, no dependencies.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "slyr-eng/dsh-grill-me",
+  "repositoryUrl": "https://github.com/slyr-eng/dsh-grill-me",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11194
+}
