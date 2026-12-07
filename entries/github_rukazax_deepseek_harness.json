@@ -1,0 +1,20 @@
+{
+  "id": "github:rukazax/deepseek_harness",
+  "kind": "plugin",
+  "name": "deepseek_harness",
+  "description": "DeepSeek Harness plugins: MCP client + Sarex and Yandex Mail MCP servers. Bilingual RU/EN docs, diagrams, DSH-compatible packaging.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rukazax/deepseek_harness",
+  "repositoryUrl": "https://github.com/rukazax/deepseek_harness",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10812
+}
