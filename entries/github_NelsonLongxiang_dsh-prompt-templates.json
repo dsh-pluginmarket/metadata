@@ -1,0 +1,20 @@
+{
+  "id": "github:NelsonLongxiang/dsh-prompt-templates",
+  "kind": "plugin",
+  "name": "dsh-prompt-templates",
+  "description": "Quick prompt templates for DeepSeek Harness (DSH): global and per-session templates, floating panel + right-sidebar tab, scheduled auto-injection (silent or chat-visible), SQLite persistence, sync CLI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NelsonLongxiang/dsh-prompt-templates",
+  "repositoryUrl": "https://github.com/NelsonLongxiang/dsh-prompt-templates",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11160
+}
