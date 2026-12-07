@@ -1,0 +1,20 @@
+{
+  "id": "github:pengtang1024/dsh-smart-provider",
+  "kind": "plugin",
+  "name": "dsh-smart-provider",
+  "description": "DSH 智能模型路由：在已配置的供应商路由间按序故障转移，提供多账号池、账号择优、三层健康自管理与离线成本统计。虚拟目录只暴露一个 smart 模型。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pengtang1024/dsh-smart-provider",
+  "repositoryUrl": "https://github.com/pengtang1024/dsh-smart-provider",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10677
+}
