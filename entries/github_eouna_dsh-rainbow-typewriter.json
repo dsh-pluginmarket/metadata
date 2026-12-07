@@ -1,0 +1,20 @@
+{
+  "id": "github:eouna/dsh-rainbow-typewriter",
+  "kind": "plugin",
+  "name": "dsh-rainbow-typewriter",
+  "description": "DeepSeek Harness（DSH）的客户端插件 bundle：把 AI 的回复变成逐字出现的打字机效果，并在每个新字符出现的位置喷出五颜六色的粒子。可选与桌面宠物 [`dsh-pet`] 联动，把文字从宠物所在位置「传送」到正在输出的字上。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "eouna/dsh-rainbow-typewriter",
+  "repositoryUrl": "https://github.com/eouna/dsh-rainbow-typewriter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10686
+}
