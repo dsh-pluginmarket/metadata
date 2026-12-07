@@ -1,0 +1,20 @@
+{
+  "id": "github:zuoyunlai/dsh-zhuoer-theme",
+  "kind": "plugin",
+  "name": "dsh-zhuoer-theme",
+  "description": "在聊天框里一句话生成整套 DSH 配色：12 套内置主题 + 12 套风格预设 + 自定义编辑器（取色 / AI 生成），纯本地 token 注入，界面支持 8 种语言",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zuoyunlai/dsh-zhuoer-theme",
+  "repositoryUrl": "https://github.com/zuoyunlai/dsh-zhuoer-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10719
+}
