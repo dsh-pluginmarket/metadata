@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/dsh-net-hub",
+  "kind": "plugin",
+  "name": "dsh-net-hub",
+  "description": "Cross-platform network X-Ray, live port radar, multi-line local port sharer, AI TTFT lab, dev-tool proxy sync, and live Mihomo/Clash cockpit for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/dsh-net-hub",
+  "repositoryUrl": "https://github.com/yangdw2024/dsh-net-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10880
+}
