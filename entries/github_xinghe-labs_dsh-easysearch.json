@@ -1,0 +1,20 @@
+{
+  "id": "github:xinghe-labs/dsh-easysearch",
+  "kind": "plugin",
+  "name": "dsh-easysearch",
+  "description": "Native DeepSeek Harness (DSH) plugin powered by easy-websearch — zero-key multi-engine RRF web search, code-preserving web fetch, and deep research",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xinghe-labs/dsh-easysearch",
+  "repositoryUrl": "https://github.com/xinghe-labs/dsh-easysearch",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10783
+}
