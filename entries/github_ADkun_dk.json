@@ -1,0 +1,20 @@
+{
+  "id": "github:ADkun/dk",
+  "kind": "plugin",
+  "name": "dk",
+  "description": "轻量级仓库索引：Rust 核心 + MCP + DSH 插件。一个仓库一份 .dk/map.txt ，一行一个文件，写清职责 / 关系 / 契约 / 约束。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ADkun/dk",
+  "repositoryUrl": "https://github.com/ADkun/dk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10652
+}
