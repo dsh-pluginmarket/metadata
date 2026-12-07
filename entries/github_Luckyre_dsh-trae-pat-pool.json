@@ -1,0 +1,20 @@
+{
+  "id": "github:Luckyre/dsh-trae-pat-pool",
+  "kind": "plugin",
+  "name": "dsh-trae-pat-pool",
+  "description": "DeepSeek Harness plugin: Trae enterprise models with a multi-PAT seat pool (failover/rotate) and per-seat quota",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Luckyre/dsh-trae-pat-pool",
+  "repositoryUrl": "https://github.com/Luckyre/dsh-trae-pat-pool",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11182
+}
