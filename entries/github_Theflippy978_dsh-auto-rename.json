@@ -1,0 +1,20 @@
+{
+  "id": "github:Theflippy978/dsh-auto-rename",
+  "kind": "plugin",
+  "name": "dsh-auto-rename",
+  "description": "Automatic conversation naming plugin for DeepSeek Harness (DSH): names the first prompt and streams AI title suggestions in the rename dialog.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Theflippy978/dsh-auto-rename",
+  "repositoryUrl": "https://github.com/Theflippy978/dsh-auto-rename",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11081
+}
