@@ -1,0 +1,20 @@
+{
+  "id": "github:DusklitSakura/dsh-vigil",
+  "kind": "plugin",
+  "name": "dsh-vigil",
+  "description": "DSH VIGIL — install-time audit, runtime guard, and recoverable quarantine for DeepSeek Harness (dsh) plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DusklitSakura/dsh-vigil",
+  "repositoryUrl": "https://github.com/DusklitSakura/dsh-vigil",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11055
+}
