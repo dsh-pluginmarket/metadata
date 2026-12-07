@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/dsh-silkline",
+  "kind": "plugin",
+  "name": "dsh-silkline",
+  "description": "DSH Silkline (丝鸢) — Zero-install mobile PWA, concurrent desktop/mobile approval & user-question race, E2EE v2 & IM cards for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/dsh-silkline",
+  "repositoryUrl": "https://github.com/yangdw2024/dsh-silkline",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10860
+}
