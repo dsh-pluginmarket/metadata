@@ -1,0 +1,20 @@
+{
+  "id": "github:Nickszy/dsh-wealth",
+  "kind": "plugin",
+  "name": "dsh-wealth",
+  "description": "资产账本 | Multi-account, multi-asset, multi-currency portfolio & trade ledger plugin for DeepSeek Harness (DSH)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Nickszy/dsh-wealth",
+  "repositoryUrl": "https://github.com/Nickszy/dsh-wealth",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10731
+}
