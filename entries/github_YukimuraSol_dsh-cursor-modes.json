@@ -1,0 +1,20 @@
+{
+  "id": "github:YukimuraSol/dsh-cursor-modes",
+  "kind": "plugin",
+  "name": "dsh-cursor-modes",
+  "description": "a deepseek harness plugin enabling cursor-like mode-switchers",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "YukimuraSol/dsh-cursor-modes",
+  "repositoryUrl": "https://github.com/YukimuraSol/dsh-cursor-modes",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11106
+}
