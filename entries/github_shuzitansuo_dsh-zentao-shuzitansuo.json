@@ -1,0 +1,20 @@
+{
+  "id": "github:shuzitansuo/dsh-zentao-shuzitansuo",
+  "kind": "plugin",
+  "name": "dsh-zentao-shuzitansuo",
+  "description": "DeepSeek Harness plugin X Zentao by Shuzitansuo.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shuzitansuo/dsh-zentao-shuzitansuo",
+  "repositoryUrl": "https://github.com/shuzitansuo/dsh-zentao-shuzitansuo",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11206
+}
