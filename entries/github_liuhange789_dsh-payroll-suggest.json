@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-payroll-suggest",
+  "kind": "plugin",
+  "name": "dsh-payroll-suggest",
+  "description": "调薪建议生成器：按岗位、工龄、绩效和城市/行业分位参考表给出调薪区间，最终调多少由老板拍板。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-payroll-suggest",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-payroll-suggest",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10829
+}
