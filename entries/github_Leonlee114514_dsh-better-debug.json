@@ -1,0 +1,20 @@
+{
+  "id": "github:Leonlee114514/dsh-better-debug",
+  "kind": "plugin",
+  "name": "dsh-better-debug",
+  "description": "把「卡住闸门」从提示词条款变成代码闸门：同一文件反复改 / 同一报错反复吃 / 改完不验证 → 下一步注入一次提醒 | Turn a stuck-gate from prompt text into a code gate for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Leonlee114514/dsh-better-debug",
+  "repositoryUrl": "https://github.com/Leonlee114514/dsh-better-debug",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10680
+}
