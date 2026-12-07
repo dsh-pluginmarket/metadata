@@ -1,0 +1,20 @@
+{
+  "id": "github:ctxcompact/context-compact",
+  "kind": "plugin",
+  "name": "context-compact",
+  "description": "上下文压缩：按需投递章节段，降低长会话上下文占用。只改系统提示词组装、不改历史消息；短会话不建议装。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ctxcompact/context-compact",
+  "repositoryUrl": "https://github.com/ctxcompact/context-compact",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11105
+}
