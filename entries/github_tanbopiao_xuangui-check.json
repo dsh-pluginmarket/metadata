@@ -1,0 +1,20 @@
+{
+  "id": "github:tanbopiao/xuangui-check",
+  "kind": "plugin",
+  "name": "xuangui-check",
+  "description": "DeepSeek Harness plugin: call the Xuangui public demo API — nine-class text classification, entity-relation extraction, and demo-member credit lookup. Read-only, stateless, zero credentials.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tanbopiao/xuangui-check",
+  "repositoryUrl": "https://github.com/tanbopiao/xuangui-check",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11027
+}
