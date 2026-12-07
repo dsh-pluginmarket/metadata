@@ -1,0 +1,20 @@
+{
+  "id": "github:wulei0214/dsh-unified-cleaner",
+  "kind": "plugin",
+  "name": "dsh-unified-cleaner",
+  "description": "DeepSeek Harness 一体化清理插件：会话深度清理、磁盘缓存回收、工作区临时文件卫生。删除默认进回收站。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wulei0214/dsh-unified-cleaner",
+  "repositoryUrl": "https://github.com/wulei0214/dsh-unified-cleaner",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11019
+}
