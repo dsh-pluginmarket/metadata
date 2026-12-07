@@ -1,0 +1,20 @@
+{
+  "id": "github:dan-ai-studio/dshopencodego",
+  "kind": "plugin",
+  "name": "dshopencodego",
+  "description": "OpenCode Go provider for DeepSeek Harness: live gateway catalog and per-conversation session header",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dan-ai-studio/dshopencodego",
+  "repositoryUrl": "https://github.com/dan-ai-studio/dshopencodego",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11201
+}
