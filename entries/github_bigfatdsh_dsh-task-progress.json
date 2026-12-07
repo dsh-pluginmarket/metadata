@@ -1,0 +1,20 @@
+{
+  "id": "github:bigfatdsh/dsh-task-progress",
+  "kind": "plugin",
+  "name": "dsh-task-progress",
+  "description": "在 DeepSeek Harness 网页端显示单次请求的完成度估计（输入框上方的进度条）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bigfatdsh/dsh-task-progress",
+  "repositoryUrl": "https://github.com/bigfatdsh/dsh-task-progress",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10722
+}
