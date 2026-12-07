@@ -1,0 +1,20 @@
+{
+  "id": "github:Yuze-Edward/MAM-plugin",
+  "kind": "plugin",
+  "name": "MAM-plugin",
+  "description": "MAM (Multi-Agent Monitor) — a human-in-the-loop handoff panel for multi-agent DeepSeek Harness. Roles produce content; you decide who receives. Community edition: FSL-1.1-ALv2 source-available, up to 6 monitored roles.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Yuze-Edward/MAM-plugin",
+  "repositoryUrl": "https://github.com/Yuze-Edward/MAM-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11125
+}
