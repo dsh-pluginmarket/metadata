@@ -1,0 +1,20 @@
+{
+  "id": "github:Mooling0602/dsh-bili-danmaku-overlay",
+  "kind": "plugin",
+  "name": "dsh-bili-danmaku-overlay",
+  "description": "Bilibili live danmaku as an always-visible overlay in the DSH Web UI.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mooling0602/dsh-bili-danmaku-overlay",
+  "repositoryUrl": "https://github.com/Mooling0602/dsh-bili-danmaku-overlay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10738
+}
