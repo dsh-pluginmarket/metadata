@@ -1,0 +1,20 @@
+{
+  "id": "github:wicky6666/dsh-move-session",
+  "kind": "plugin",
+  "name": "dsh-move-session",
+  "description": "Related DeepSeek Harness project: wicky6666/dsh-move-session",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wicky6666/dsh-move-session",
+  "repositoryUrl": "https://github.com/wicky6666/dsh-move-session",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10726
+}
