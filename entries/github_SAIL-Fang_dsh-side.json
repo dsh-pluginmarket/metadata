@@ -1,0 +1,20 @@
+{
+  "id": "github:SAIL-Fang/dsh-side",
+  "kind": "plugin",
+  "name": "dsh-side",
+  "description": "dsh-margin: Codex-style sidebar forked chat, inline selection annotations, latest-message editing, and Cmd+F in-session search for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SAIL-Fang/dsh-side",
+  "repositoryUrl": "https://github.com/SAIL-Fang/dsh-side",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11186
+}
