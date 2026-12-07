@@ -1,0 +1,20 @@
+{
+  "id": "github:WmjXiaoJun/dsh-vox",
+  "kind": "plugin",
+  "name": "dsh-vox",
+  "description": "Voice terminal plugin for DeepSeek Harness: turn an ESP32 voice chip into DSH's ears and mouth (push-to-talk, wake words, on-device menu, image push).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WmjXiaoJun/dsh-vox",
+  "repositoryUrl": "https://github.com/WmjXiaoJun/dsh-vox",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10833
+}
