@@ -1,0 +1,20 @@
+{
+  "id": "github:Xiao-53/dsh-mindmap",
+  "kind": "plugin",
+  "name": "dsh-mindmap",
+  "description": "DSH 原生侧栏思维导图插件，富文本节点与多层子节点和离线 HTML 导出。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Xiao-53/dsh-mindmap",
+  "repositoryUrl": "https://github.com/Xiao-53/dsh-mindmap",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10973
+}
