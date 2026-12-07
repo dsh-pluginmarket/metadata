@@ -1,0 +1,20 @@
+{
+  "id": "github:yb-zhai/agent-memory",
+  "kind": "plugin",
+  "name": "agent-memory",
+  "description": "Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yb-zhai/agent-memory",
+  "repositoryUrl": "https://github.com/yb-zhai/agent-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10683
+}
