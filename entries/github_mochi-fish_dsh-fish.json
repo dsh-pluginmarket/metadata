@@ -1,0 +1,20 @@
+{
+  "id": "github:mochi-fish/dsh-fish",
+  "kind": "plugin",
+  "name": "dsh-fish",
+  "description": "DSH插件：养一个会自己刷b站会成长的agent：不通过面板配置，通过学习诞生人格。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mochi-fish/dsh-fish",
+  "repositoryUrl": "https://github.com/mochi-fish/dsh-fish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11148
+}
