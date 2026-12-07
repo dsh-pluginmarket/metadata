@@ -1,0 +1,20 @@
+{
+  "id": "github:qcy-good/turn-cost-footer",
+  "kind": "plugin",
+  "name": "turn-cost-footer",
+  "description": "Real per-turn CNY cost in the DeepSeek Harness completed-turn footer, folded from the session log with a local price table.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qcy-good/turn-cost-footer",
+  "repositoryUrl": "https://github.com/qcy-good/turn-cost-footer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11115
+}
