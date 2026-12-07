@@ -1,0 +1,20 @@
+{
+  "id": "github:dieWehmut/dsh-market-automation",
+  "kind": "plugin",
+  "name": "dsh-market-automation",
+  "description": "Immediate dshmarket operations and scheduled compatible updates for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dieWehmut/dsh-market-automation",
+  "repositoryUrl": "https://github.com/dieWehmut/dsh-market-automation",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11169
+}
