@@ -1,0 +1,20 @@
+{
+  "id": "github:l246804/dsh-pstack",
+  "kind": "plugin",
+  "name": "dsh-pstack",
+  "description": "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "l246804/dsh-pstack",
+  "repositoryUrl": "https://github.com/l246804/dsh-pstack",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11216
+}
