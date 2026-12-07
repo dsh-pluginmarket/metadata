@@ -1,0 +1,20 @@
+{
+  "id": "github:zkforge/dsh-claude-desktop-theme",
+  "kind": "plugin",
+  "name": "dsh-claude-desktop-theme",
+  "description": "DSH 桌面端 Claude 风格主题插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zkforge/dsh-claude-desktop-theme",
+  "repositoryUrl": "https://github.com/zkforge/dsh-claude-desktop-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10905
+}
