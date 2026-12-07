@@ -1,0 +1,20 @@
+{
+  "id": "github:Greatbeing/Aesthetics-OS",
+  "kind": "plugin",
+  "name": "Aesthetics-OS",
+  "description": "会拒绝的审美操作系统：三条红线 + 端到端生成→审判→迭代闭环 + 欧拉五透镜（色相相位/傅里叶相位/PC/Gabor/黄金螺线）。Agent Skill，不看实际成品不许说好看。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Greatbeing/Aesthetics-OS",
+  "repositoryUrl": "https://github.com/Greatbeing/Aesthetics-OS",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10773
+}
