@@ -1,0 +1,20 @@
+{
+  "id": "github:ErEbusE/dsh-termux",
+  "kind": "plugin",
+  "name": "dsh-termux",
+  "description": "Run DeepSeek Harness (dsh) on Android Termux (arm64) via glibc — no root, no proot, no native rebuilds.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ErEbusE/dsh-termux",
+  "repositoryUrl": "https://github.com/ErEbusE/dsh-termux",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10946
+}
