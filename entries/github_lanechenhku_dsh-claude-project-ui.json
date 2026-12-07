@@ -1,0 +1,20 @@
+{
+  "id": "github:lanechenhku/dsh-claude-project-ui",
+  "kind": "plugin",
+  "name": "dsh-claude-project-ui",
+  "description": "Claude Projects 做到的它都有，做不到的它也补上了：一屏项目看板、按讨论串的 token 账单、回报自动变任务、闲置讨论串自动收尾、一个项目多个文件夹、中英双语。给 DeepSeek Harness 的项目界面，一个包装好，比A社原生的更好用。 Better-than-Claude-Projects UI for DeepSeek Harness: project board, per-thread token usage, auto-resolve, multi-folder projects. One install.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lanechenhku/dsh-claude-project-ui",
+  "repositoryUrl": "https://github.com/lanechenhku/dsh-claude-project-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11131
+}
