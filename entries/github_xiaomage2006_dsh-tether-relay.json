@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaomage2006/dsh-tether-relay",
+  "kind": "plugin",
+  "name": "dsh-tether-relay",
+  "description": "Tether a phone to DSH desktop sessions over HTTP: read and write the real session instead of mirroring it. Only text crosses the public network.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaomage2006/dsh-tether-relay",
+  "repositoryUrl": "https://github.com/xiaomage2006/dsh-tether-relay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10900
+}
