@@ -1,0 +1,20 @@
+{
+  "id": "github:mark-qtech/dsh-pixel-world",
+  "kind": "plugin",
+  "name": "dsh-pixel-world",
+  "description": "像素世界 (Pixel World) — Live 16-bit pixel-art world visualization of DeepSeek Harness sessions & subagents",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mark-qtech/dsh-pixel-world",
+  "repositoryUrl": "https://github.com/mark-qtech/dsh-pixel-world",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11208
+}
