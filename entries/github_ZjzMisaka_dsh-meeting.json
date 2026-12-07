@@ -1,0 +1,20 @@
+{
+  "id": "github:ZjzMisaka/dsh-meeting",
+  "kind": "plugin",
+  "name": "dsh-meeting",
+  "description": "线下会议插件：屏幕浮窗实时转写与多语字幕、声纹区分并标注说话人、生成带时间锚点可点回原文的会议纪要。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ZjzMisaka/dsh-meeting",
+  "repositoryUrl": "https://github.com/ZjzMisaka/dsh-meeting",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11145
+}
