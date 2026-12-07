@@ -1,0 +1,20 @@
+{
+  "id": "github:codogi/dsh-vault",
+  "kind": "plugin",
+  "name": "dsh-vault",
+  "description": "DeepSeek Harness (DSH) 配置与魔改备份：profile 快照、插件清单、一键恢复脚本，以及顶栏会话指标插件 dsh-session-hud",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "codogi/dsh-vault",
+  "repositoryUrl": "https://github.com/codogi/dsh-vault",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10769
+}
