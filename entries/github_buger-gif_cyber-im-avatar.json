@@ -1,0 +1,20 @@
+{
+  "id": "github:buger-gif/cyber-im-avatar",
+  "kind": "plugin",
+  "name": "cyber-im-avatar",
+  "description": "IM stand-in skill + DSH plugin: watch Feishu / WeCom / DingTalk and reply as you only when needed — silent by default, never commits you to meetings or signatures; @-ing yourself starts duty with a configurable reply; local-first, no listening ports.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "buger-gif/cyber-im-avatar",
+  "repositoryUrl": "https://github.com/buger-gif/cyber-im-avatar",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11093
+}
