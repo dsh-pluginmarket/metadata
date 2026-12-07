@@ -1,0 +1,20 @@
+{
+  "id": "github:kroxchan/dsh-mobile",
+  "kind": "plugin",
+  "name": "dsh-mobile",
+  "description": "Mobile web frontend + gateway for DeepSeek Harness (DSH)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kroxchan/dsh-mobile",
+  "repositoryUrl": "https://github.com/kroxchan/dsh-mobile",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11158
+}
