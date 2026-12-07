@@ -1,0 +1,20 @@
+{
+  "id": "github:liuhange789/dsh-ar-chaser",
+  "kind": "plugin",
+  "name": "dsh-ar-chaser",
+  "description": "导入应收明细，每天早上告诉你今天该催谁、怎么催。账龄自动分级，话术自动生成。不替代你的财务系统，只补上「没人好意思开口催」的那一环。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liuhange789/dsh-ar-chaser",
+  "repositoryUrl": "https://github.com/liuhange789/dsh-ar-chaser",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10840
+}
