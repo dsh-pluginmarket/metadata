@@ -1,0 +1,20 @@
+{
+  "id": "github:Herdeny/dsh-quickfind",
+  "kind": "plugin",
+  "name": "dsh-quickfind",
+  "description": "DeepSeek Harness 聊天历史记录搜索：支持会话内查找、全局搜索、拼音/首字母搜索、模糊搜索、离线 BGE 语义不占用 API 额度。 | Local chat search for DeepSeek Harness: in-chat Find, global title/message search, pinyin & initials, fuzzy matching, and offline BGE semantic search.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Herdeny/dsh-quickfind",
+  "repositoryUrl": "https://github.com/Herdeny/dsh-quickfind",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10690
+}
