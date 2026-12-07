@@ -1,0 +1,20 @@
+{
+  "id": "github:ltmroberthk915/markpilot",
+  "kind": "plugin",
+  "name": "markpilot",
+  "description": "Free Markdown editor for Windows, VS Code & Trae, plus an IDE-style Markdown × AI workspace in DeepSeek Harness. Edit beside AI, send selected source to chat, resume notes per project, and write with live math, tables & diagrams.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ltmroberthk915/markpilot",
+  "repositoryUrl": "https://github.com/ltmroberthk915/markpilot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11069
+}
