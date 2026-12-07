@@ -1,0 +1,20 @@
+{
+  "id": "github:minedalang/dsh-dafeiyu-life",
+  "kind": "plugin",
+  "name": "dsh-dafeiyu-life",
+  "description": "让大肥鱼在 DSH 中长期生活：在B站社交（多平台规划中）、生活，具有长期记忆、可塑造人格、自然好友关系、可视化桌宠（规划中）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "minedalang/dsh-dafeiyu-life",
+  "repositoryUrl": "https://github.com/minedalang/dsh-dafeiyu-life",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11074
+}
