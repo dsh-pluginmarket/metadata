@@ -1,0 +1,20 @@
+{
+  "id": "github:tony92921/dsh-compact-manager",
+  "kind": "plugin",
+  "name": "dsh-compact-manager",
+  "description": "接管上下文压缩：手动与自动压缩均支持模型压缩和机械折页压缩。模型压缩支持备用模型兜底或直接使用备用模型；机械折页压缩速度快、不消耗 token、可溯洄，算法取自 dsh-ledger-compact。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tony92921/dsh-compact-manager",
+  "repositoryUrl": "https://github.com/tony92921/dsh-compact-manager",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10955
+}
