@@ -1,0 +1,20 @@
+{
+  "id": "github:t4ngk1ng-droid/dsh-write-guard",
+  "kind": "plugin",
+  "name": "dsh-write-guard",
+  "description": "dsh防护（dsh-write-guard）：面向 DeepSeek Harness 的 Agent 文件写入防护，写前检查内容与 Shell 写入，写后读回校验并保留哈希链审计记录。Content-aware file write protection for DSH agents: pre-write scanning, post-write verification, hash-chained audit log.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "t4ngk1ng-droid/dsh-write-guard",
+  "repositoryUrl": "https://github.com/t4ngk1ng-droid/dsh-write-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10848
+}
