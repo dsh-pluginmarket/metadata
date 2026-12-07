@@ -1,0 +1,20 @@
+{
+  "id": "github:dieWehmut/dsh-summary-relay",
+  "kind": "plugin",
+  "name": "dsh-summary-relay",
+  "description": "Explicit, immutable summary sharing between DeepSeek Harness hosts over LAN",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dieWehmut/dsh-summary-relay",
+  "repositoryUrl": "https://github.com/dieWehmut/dsh-summary-relay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11170
+}
