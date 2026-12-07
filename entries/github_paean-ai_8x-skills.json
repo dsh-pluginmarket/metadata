@@ -1,0 +1,20 @@
+{
+  "id": "github:paean-ai/8x-skills",
+  "kind": "plugin",
+  "name": "8x-skills",
+  "description": "Related DeepSeek Harness project: paean-ai/8x-skills",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "paean-ai/8x-skills",
+  "repositoryUrl": "https://github.com/paean-ai/8x-skills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11128
+}
