@@ -1,0 +1,20 @@
+{
+  "id": "github:oceanbase/powercontext",
+  "kind": "plugin",
+  "name": "powercontext",
+  "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "oceanbase/powercontext",
+  "repositoryUrl": "https://github.com/oceanbase/powercontext",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10734
+}
