@@ -1,0 +1,20 @@
+{
+  "id": "github:HarmlessFunny/dsh-background-by-model",
+  "kind": "plugin",
+  "name": "dsh-background-by-model",
+  "description": "DeepSeek Harness 背景随当前模型而切换",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HarmlessFunny/dsh-background-by-model",
+  "repositoryUrl": "https://github.com/HarmlessFunny/dsh-background-by-model",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10784
+}
