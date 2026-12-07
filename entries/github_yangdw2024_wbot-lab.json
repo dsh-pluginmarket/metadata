@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/wbot-lab",
+  "kind": "plugin",
+  "name": "wbot-lab",
+  "description": "Local-first Windows WeChat group analytics, calendar reports and MCP",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/wbot-lab",
+  "repositoryUrl": "https://github.com/yangdw2024/wbot-lab",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10882
+}
