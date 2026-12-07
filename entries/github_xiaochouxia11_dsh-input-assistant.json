@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaochouxia11/dsh-input-assistant",
+  "kind": "plugin",
+  "name": "dsh-input-assistant",
+  "description": "输入助手 · Input Assistant for DeepSeek Harness: native references, input history, and local completion",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaochouxia11/dsh-input-assistant",
+  "repositoryUrl": "https://github.com/xiaochouxia11/dsh-input-assistant",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10733
+}
