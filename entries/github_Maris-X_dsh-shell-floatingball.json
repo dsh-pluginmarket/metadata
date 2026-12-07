@@ -1,0 +1,20 @@
+{
+  "id": "github:Maris-X/dsh-shell-floatingball",
+  "kind": "plugin",
+  "name": "dsh-shell-floatingball",
+  "description": "DSH 珍珠贝悬浮球插件：把 DeepSeek Harness 的会话状态变成一颗浮在桌面上的珍珠贝（开合动画 + 辉光 + 进度环 + 提示音）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Maris-X/dsh-shell-floatingball",
+  "repositoryUrl": "https://github.com/Maris-X/dsh-shell-floatingball",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11001
+}
