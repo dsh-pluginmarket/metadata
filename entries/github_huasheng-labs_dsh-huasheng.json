@@ -1,0 +1,20 @@
+{
+  "id": "github:huasheng-labs/dsh-huasheng",
+  "kind": "plugin",
+  "name": "dsh-huasheng",
+  "description": "在 DeepSeek Harness 里用花生做视频：和 agent 一起定选题、写稿，侧边面板看规划、报价和成片 · Huasheng video creation in DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "huasheng-labs/dsh-huasheng",
+  "repositoryUrl": "https://github.com/huasheng-labs/dsh-huasheng",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10807
+}
