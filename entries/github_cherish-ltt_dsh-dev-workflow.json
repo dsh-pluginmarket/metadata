@@ -1,0 +1,20 @@
+{
+  "id": "github:cherish-ltt/dsh-dev-workflow",
+  "kind": "plugin",
+  "name": "dsh-dev-workflow",
+  "description": "/dev-pre-check 、 /dev-feat 、 /dev-fix 、 /dev-refactor 、 /dev-test 与 dev_ask 结构化提问工具。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cherish-ltt/dsh-dev-workflow",
+  "repositoryUrl": "https://github.com/cherish-ltt/dsh-dev-workflow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10859
+}
