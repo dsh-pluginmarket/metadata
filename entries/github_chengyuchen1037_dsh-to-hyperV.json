@@ -1,0 +1,20 @@
+{
+  "id": "github:chengyuchen1037/dsh-to-hyperV",
+  "kind": "plugin",
+  "name": "dsh-to-hyperV",
+  "description": "Isolated Hyper-V Gen2 Linux sandbox, per-session capability gateway, and egress audit workbench for DeepSeek Harness (dsh) | 面向 DeepSeek Harness 的 Windows Hyper-V 隔离沙箱、智能能力网关与出网拦截审计插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chengyuchen1037/dsh-to-hyperV",
+  "repositoryUrl": "https://github.com/chengyuchen1037/dsh-to-hyperV",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10672
+}
