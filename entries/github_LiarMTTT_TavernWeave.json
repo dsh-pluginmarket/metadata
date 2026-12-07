@@ -1,0 +1,20 @@
+{
+  "id": "github:LiarMTTT/TavernWeave",
+  "kind": "plugin",
+  "name": "TavernWeave",
+  "description": "Noncommercial Agent Skills for SillyTavern rolecard engineering.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LiarMTTT/TavernWeave",
+  "repositoryUrl": "https://github.com/LiarMTTT/TavernWeave",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11121
+}
