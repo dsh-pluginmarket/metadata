@@ -1,0 +1,20 @@
+{
+  "id": "github:zemyao7/dsh-totonai",
+  "kind": "plugin",
+  "name": "dsh-totonai",
+  "description": "中转站接入 WorkBuddy / DeepSeek Harness，一键调用gpt、claude、gemini",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zemyao7/dsh-totonai",
+  "repositoryUrl": "https://github.com/zemyao7/dsh-totonai",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11161
+}
