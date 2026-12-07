@@ -1,0 +1,20 @@
+{
+  "id": "github:OakcoderX/solopup-memory",
+  "kind": "plugin",
+  "name": "solopup-memory",
+  "description": "Source-linked project text memory for DeepSeek Harness. 保留原话来源、项目边界和修订记录的文字记忆。MIT.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "OakcoderX/solopup-memory",
+  "repositoryUrl": "https://github.com/OakcoderX/solopup-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10864
+}
