@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/dsh-plugin-marginalia",
+  "kind": "plugin",
+  "name": "dsh-plugin-marginalia",
+  "description": "Marginalia: Right-sidebar side-channel Q&A plugin for DeepSeek Harness (DSH)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/dsh-plugin-marginalia",
+  "repositoryUrl": "https://github.com/yangdw2024/dsh-plugin-marginalia",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10875
+}
