@@ -1,0 +1,20 @@
+{
+  "id": "github:Daaaaavid-zhou/dsh-Mac-island",
+  "kind": "plugin",
+  "name": "dsh-Mac-island",
+  "description": "macOS dynamic island as a DSH plugin: music control, scrolling lyrics, drag-to-AirDrop, calendar, weather, and live DSH task progress in the notch.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Daaaaavid-zhou/dsh-Mac-island",
+  "repositoryUrl": "https://github.com/Daaaaavid-zhou/dsh-Mac-island",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11211
+}
