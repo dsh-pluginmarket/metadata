@@ -1,0 +1,20 @@
+{
+  "id": "github:ggyqjm/dsh-mech-workbench-pro",
+  "kind": "plugin",
+  "name": "dsh-mech-workbench-pro",
+  "description": "DSH 工科题解工作台 Pro v3.1.1 —— 16 个学科工具 / 308 个内核 op / 5 个技能；读题·求解·出图·验算全链路确定性工具",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ggyqjm/dsh-mech-workbench-pro",
+  "repositoryUrl": "https://github.com/ggyqjm/dsh-mech-workbench-pro",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10861
+}
