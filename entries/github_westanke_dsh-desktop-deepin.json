@@ -1,0 +1,20 @@
+{
+  "id": "github:westanke/dsh-desktop-deepin",
+  "kind": "plugin",
+  "name": "dsh-desktop-deepin",
+  "description": "Deepin/UOS Linux build of the DeepSeek Harness desktop shell — community fork with Linux packaging (deb/AppImage)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "westanke/dsh-desktop-deepin",
+  "repositoryUrl": "https://github.com/westanke/dsh-desktop-deepin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10989
+}
