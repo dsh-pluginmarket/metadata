@@ -1,0 +1,20 @@
+{
+  "id": "github:food211/chubby-fish-studio",
+  "kind": "plugin",
+  "name": "chubby-fish-studio",
+  "description": "🐟 肥鱼画室 — a pigment-mixing painting canvas plugin for DeepSeek Harness; the agent can see the canvas, paint on it, and read exact pixels.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "food211/chubby-fish-studio",
+  "repositoryUrl": "https://github.com/food211/chubby-fish-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10816
+}
