@@ -1,0 +1,20 @@
+{
+  "id": "github:jack-001-a/deepseek-harness-session-delete",
+  "kind": "plugin",
+  "name": "deepseek-harness-session-delete",
+  "description": "在侧边栏会话菜单中新增「删除对话」，永久清除该对话的本地记录。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jack-001-a/deepseek-harness-session-delete",
+  "repositoryUrl": "https://github.com/jack-001-a/deepseek-harness-session-delete",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10856
+}
