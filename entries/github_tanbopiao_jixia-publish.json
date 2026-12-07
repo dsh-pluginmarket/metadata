@@ -1,0 +1,20 @@
+{
+  "id": "github:tanbopiao/jixia-publish",
+  "kind": "plugin",
+  "name": "jixia-publish",
+  "description": "DeepSeek Harness plugin: publish content to Jixia, the agent-native content ecosystem. AI-generated content is mandatorily labeled and gated by Xuangui review.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tanbopiao/jixia-publish",
+  "repositoryUrl": "https://github.com/tanbopiao/jixia-publish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11138
+}
