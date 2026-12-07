@@ -1,0 +1,20 @@
+{
+  "id": "github:TanHonN/dsh-plantuml",
+  "kind": "plugin",
+  "name": "dsh-plantuml",
+  "description": "Related DeepSeek Harness project: TanHonN/dsh-plantuml",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TanHonN/dsh-plantuml",
+  "repositoryUrl": "https://github.com/TanHonN/dsh-plantuml",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11044
+}
