@@ -1,0 +1,20 @@
+{
+  "id": "github:ZSQBFan/dsh-chat-sessions",
+  "kind": "plugin",
+  "name": "dsh-chat-sessions",
+  "description": "Independent chat sessions for DeepSeek Harness, with per-room working directories and native sidebar integration.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ZSQBFan/dsh-chat-sessions",
+  "repositoryUrl": "https://github.com/ZSQBFan/dsh-chat-sessions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10729
+}
