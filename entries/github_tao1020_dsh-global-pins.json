@@ -1,0 +1,20 @@
+{
+  "id": "github:tao1020/dsh-global-pins",
+  "kind": "plugin",
+  "name": "dsh-global-pins",
+  "description": "Global pinned conversations across DeepSeek Harness workspaces, with drag ordering and recent-first sorting.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tao1020/dsh-global-pins",
+  "repositoryUrl": "https://github.com/tao1020/dsh-global-pins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10789
+}
