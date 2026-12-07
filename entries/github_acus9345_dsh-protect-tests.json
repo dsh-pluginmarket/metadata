@@ -1,0 +1,20 @@
+{
+  "id": "github:acus9345/dsh-protect-tests",
+  "kind": "plugin",
+  "name": "dsh-protect-tests",
+  "description": "DeepSeek Harness plugin that blocks agent edits that weaken tests, such as .skip, deleted or watered-down assertions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "acus9345/dsh-protect-tests",
+  "repositoryUrl": "https://github.com/acus9345/dsh-protect-tests",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10806
+}
