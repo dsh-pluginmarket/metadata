@@ -1,0 +1,20 @@
+{
+  "id": "github:Lee2277-t/awesome-lee2277",
+  "kind": "plugin",
+  "name": "awesome-lee2277",
+  "description": "一套自用的工具：DeepSeek Harness 插件 + 审计/文档/媒体离线工具。全部本机运行。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lee2277-t/awesome-lee2277",
+  "repositoryUrl": "https://github.com/Lee2277-t/awesome-lee2277",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10832
+}
