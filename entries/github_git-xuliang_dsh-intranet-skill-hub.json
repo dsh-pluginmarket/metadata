@@ -1,0 +1,20 @@
+{
+  "id": "github:git-xuliang/dsh-intranet-skill-hub",
+  "kind": "plugin",
+  "name": "dsh-intranet-skill-hub",
+  "description": "DSH plugin: manage intranet skills from a skill-dist-server (list/install/update/uninstall/download), with an in-app settings page.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "git-xuliang/dsh-intranet-skill-hub",
+  "repositoryUrl": "https://github.com/git-xuliang/dsh-intranet-skill-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11197
+}
