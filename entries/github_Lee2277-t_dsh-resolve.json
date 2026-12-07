@@ -1,0 +1,20 @@
+{
+  "id": "github:Lee2277-t/dsh-resolve",
+  "kind": "plugin",
+  "name": "dsh-resolve",
+  "description": "DaVinci Resolve timeline authoring for DeepSeek Harness: one declarative edit spec in, an importable .fcpxml out (and a live Studio scripting backend when available).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lee2277-t/dsh-resolve",
+  "repositoryUrl": "https://github.com/Lee2277-t/dsh-resolve",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10793
+}
