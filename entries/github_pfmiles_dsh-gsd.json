@@ -1,0 +1,20 @@
+{
+  "id": "github:pfmiles/dsh-gsd",
+  "kind": "plugin",
+  "name": "dsh-gsd",
+  "description": "GSD, the spec-driven AI coding workflow (72 skills + engine + guard hooks), installed into DeepSeek Harness (DSH) as a native plugin bundle with a single command.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pfmiles/dsh-gsd",
+  "repositoryUrl": "https://github.com/pfmiles/dsh-gsd",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10725
+}
