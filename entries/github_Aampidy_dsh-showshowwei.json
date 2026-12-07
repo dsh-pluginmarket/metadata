@@ -1,0 +1,20 @@
+{
+  "id": "github:Aampidy/dsh-showshowwei",
+  "kind": "plugin",
+  "name": "dsh-showshowwei",
+  "description": "去除对话中的“鱼八股”，让你的大肥鱼收收鱼味。该插件能让你已安装的去除AI味skills能应用于对话中。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Aampidy/dsh-showshowwei",
+  "repositoryUrl": "https://github.com/Aampidy/dsh-showshowwei",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11108
+}
