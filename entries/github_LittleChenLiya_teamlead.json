@@ -1,0 +1,20 @@
+{
+  "id": "github:LittleChenLiya/teamlead",
+  "kind": "plugin",
+  "name": "teamlead",
+  "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LittleChenLiya/teamlead",
+  "repositoryUrl": "https://github.com/LittleChenLiya/teamlead",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11110
+}
