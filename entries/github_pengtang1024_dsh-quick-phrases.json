@@ -1,0 +1,20 @@
+{
+  "id": "github:pengtang1024/dsh-quick-phrases",
+  "kind": "plugin",
+  "name": "dsh-quick-phrases",
+  "description": "DSH 快捷短语：输入框旁一排短语按钮，点按直接发送（可改成只填入），带管理页——增删改排序、显示名称与发送内容分离、位置可选",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pengtang1024/dsh-quick-phrases",
+  "repositoryUrl": "https://github.com/pengtang1024/dsh-quick-phrases",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10844
+}
