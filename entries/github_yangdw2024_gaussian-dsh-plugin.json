@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/gaussian-dsh-plugin",
+  "kind": "plugin",
+  "name": "gaussian-dsh-plugin",
+  "description": "DeepSeek Harness (DSH) plugin for Gaussian 16: SMILES-to-3D, input generation, serial job management, output parsing, and Multiwfn/VMD post-processing.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/gaussian-dsh-plugin",
+  "repositoryUrl": "https://github.com/yangdw2024/gaussian-dsh-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10895
+}
