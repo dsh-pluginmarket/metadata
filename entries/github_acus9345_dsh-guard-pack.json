@@ -1,0 +1,20 @@
+{
+  "id": "github:acus9345/dsh-guard-pack",
+  "kind": "plugin",
+  "name": "dsh-guard-pack",
+  "description": "Nine DeepSeek Harness guard plugins in one installable set: secret-leak blocking, a per-session cost cap, auto-formatting after edits, and more.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "acus9345/dsh-guard-pack",
+  "repositoryUrl": "https://github.com/acus9345/dsh-guard-pack",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10800
+}
