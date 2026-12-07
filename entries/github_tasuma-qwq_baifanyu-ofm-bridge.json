@@ -1,0 +1,20 @@
+{
+  "id": "github:tasuma-qwq/baifanyu-ofm-bridge",
+  "kind": "plugin",
+  "name": "baifanyu-ofm-bridge",
+  "description": "DSH Web / qq-bridge 的 OFM 接入：默认 DeepSeek 免费池，保留思考档位与手动选模，支持自有账号和轮换回执。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tasuma-qwq/baifanyu-ofm-bridge",
+  "repositoryUrl": "https://github.com/tasuma-qwq/baifanyu-ofm-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10708
+}
