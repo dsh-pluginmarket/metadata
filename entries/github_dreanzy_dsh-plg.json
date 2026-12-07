@@ -1,0 +1,20 @@
+{
+  "id": "github:dreanzy/dsh-plg",
+  "kind": "plugin",
+  "name": "dsh-plg",
+  "description": "Related DeepSeek Harness project: dreanzy/dsh-plg",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dreanzy/dsh-plg",
+  "repositoryUrl": "https://github.com/dreanzy/dsh-plg",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10980
+}
