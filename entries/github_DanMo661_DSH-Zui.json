@@ -1,0 +1,20 @@
+{
+  "id": "github:DanMo661/DSH-Zui",
+  "kind": "plugin",
+  "name": "DSH-Zui",
+  "description": "DSH-Zui — ZCode-style UI pack for DeepSeek Harness: two-pane model picker with thought-effort slider (ported from zai-org/ZCode), agent-team switch, status capsules with live subagent cards",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DanMo661/DSH-Zui",
+  "repositoryUrl": "https://github.com/DanMo661/DSH-Zui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10673
+}
