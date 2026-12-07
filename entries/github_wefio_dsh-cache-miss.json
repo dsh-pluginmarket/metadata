@@ -1,0 +1,20 @@
+{
+  "id": "github:wefio/dsh-cache-miss",
+  "kind": "plugin",
+  "name": "dsh-cache-miss",
+  "description": "在cache miss的时候提示 尽量保持兼容性",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wefio/dsh-cache-miss",
+  "repositoryUrl": "https://github.com/wefio/dsh-cache-miss",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10685
+}
