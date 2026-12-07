@@ -1,0 +1,20 @@
+{
+  "id": "github:laraveladmin-cn/dsh-stay-awake",
+  "kind": "plugin",
+  "name": "dsh-stay-awake",
+  "description": "DeepSeek Harness plugin that keeps your machine awake only while unattended work is still running — agent turns, background jobs, manual compaction — then releases automatically and plays a completion sound. macOS, Windows, Linux. Zero runtime dependencies, MIT.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "laraveladmin-cn/dsh-stay-awake",
+  "repositoryUrl": "https://github.com/laraveladmin-cn/dsh-stay-awake",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10743
+}
