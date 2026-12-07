@@ -1,0 +1,20 @@
+{
+  "id": "github:zhiyuanvision-lang/ClaimDiff",
+  "kind": "plugin",
+  "name": "ClaimDiff",
+  "description": "Code review built for AI coding agents: group massive multi-file git diffs by optimization point to multiply review speed & catch unimplemented claims or silent edits (100% local).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhiyuanvision-lang/ClaimDiff",
+  "repositoryUrl": "https://github.com/zhiyuanvision-lang/ClaimDiff",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10954
+}
