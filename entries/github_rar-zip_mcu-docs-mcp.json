@@ -1,0 +1,20 @@
+{
+  "id": "github:rar-zip/mcu-docs-mcp",
+  "kind": "plugin",
+  "name": "mcu-docs-mcp",
+  "description": "Zero-hallucination STM32/MCU hardware engine & line-level PDF manual viewer (Ctrl+Wheel zoom, drag-to-pan, SVD/HardFault decoder, timing math, CubeMX .ioc / Keil .uvprojx auditor) — DeepSeek Harness, VS Code, Antigravity, Claude & Codex CLI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rar-zip/mcu-docs-mcp",
+  "repositoryUrl": "https://github.com/rar-zip/mcu-docs-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10841
+}
