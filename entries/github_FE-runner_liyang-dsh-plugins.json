@@ -1,0 +1,20 @@
+{
+  "id": "github:FE-runner/liyang-dsh-plugins",
+  "kind": "plugin",
+  "name": "liyang-dsh-plugins",
+  "description": "Related DeepSeek Harness project: FE-runner/liyang-dsh-plugins",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "FE-runner/liyang-dsh-plugins",
+  "repositoryUrl": "https://github.com/FE-runner/liyang-dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10929
+}
