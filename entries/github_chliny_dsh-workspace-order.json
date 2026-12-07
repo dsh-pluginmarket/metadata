@@ -1,0 +1,20 @@
+{
+  "id": "github:chliny/dsh-workspace-order",
+  "kind": "plugin",
+  "name": "dsh-workspace-order",
+  "description": "支持DSH工作区排序",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chliny/dsh-workspace-order",
+  "repositoryUrl": "https://github.com/chliny/dsh-workspace-order",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11085
+}
