@@ -1,0 +1,20 @@
+{
+  "id": "github:yangdw2024/local-browser-mcp",
+  "kind": "plugin",
+  "name": "local-browser-mcp",
+  "description": "Least-privilege MCP server & DSH bundle connecting AI agents (DSH, Codex, Antigravity, Doubao/Trae, Claude, Cursor) to an isolated Research Profile or your local Chrome/Edge/Brave over CDP — with domain allowlists, write guards, and prompt-injection defense",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yangdw2024/local-browser-mcp",
+  "repositoryUrl": "https://github.com/yangdw2024/local-browser-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 10890
+}
