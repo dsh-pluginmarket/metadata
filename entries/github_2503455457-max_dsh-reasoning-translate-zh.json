@@ -1,0 +1,20 @@
+{
+  "id": "github:2503455457-max/dsh-reasoning-translate-zh",
+  "kind": "plugin",
+  "name": "dsh-reasoning-translate-zh",
+  "description": "把模型思考过程（reasoning）在显示层翻译成中文：折叠显示中文摘要，展开显示中文正文 + 英文原文。不注入提示词、不改变模型行为；可完全用本地 Ollama，零成本。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "2503455457-max/dsh-reasoning-translate-zh",
+  "repositoryUrl": "https://github.com/2503455457-max/dsh-reasoning-translate-zh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11626
+}
