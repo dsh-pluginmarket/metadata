@@ -1,0 +1,20 @@
+{
+  "id": "github:lakersoul/dsh-session-archive",
+  "kind": "plugin",
+  "name": "dsh-session-archive",
+  "description": "DSH web plugin: session archive management with a recoverable trash",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lakersoul/dsh-session-archive",
+  "repositoryUrl": "https://github.com/lakersoul/dsh-session-archive",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11679
+}
