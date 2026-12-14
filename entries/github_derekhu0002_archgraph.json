@@ -1,0 +1,20 @@
+{
+  "id": "github:derekhu0002/archgraph",
+  "kind": "plugin",
+  "name": "archgraph",
+  "description": "ArchGraph — an architecture-graph driven framework for Agentic Engineering. A long-term memory for coding agents, built on one ArchiMate 3.2 intent graph read/written through a single MCP interface.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "derekhu0002/archgraph",
+  "repositoryUrl": "https://github.com/derekhu0002/archgraph",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11807
+}
