@@ -1,0 +1,20 @@
+{
+  "id": "github:Wizard-Aox/dsh-preset-tuning",
+  "kind": "plugin",
+  "name": "dsh-preset-tuning",
+  "description": "Per-preset tool filtering and skill hiding for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Wizard-Aox/dsh-preset-tuning",
+  "repositoryUrl": "https://github.com/Wizard-Aox/dsh-preset-tuning",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11742
+}
