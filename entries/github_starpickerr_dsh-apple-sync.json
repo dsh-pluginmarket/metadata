@@ -1,0 +1,20 @@
+{
+  "id": "github:starpickerr/dsh-apple-sync",
+  "kind": "plugin",
+  "name": "dsh-apple-sync",
+  "description": "Related DeepSeek Harness project: starpickerr/dsh-apple-sync",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "starpickerr/dsh-apple-sync",
+  "repositoryUrl": "https://github.com/starpickerr/dsh-apple-sync",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11763
+}
