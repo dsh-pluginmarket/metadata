@@ -1,0 +1,20 @@
+{
+  "id": "github:Anmulzhao/DSH-AGINT",
+  "kind": "plugin",
+  "name": "DSH-AGINT",
+  "description": "Self-evolving agent framework on DeepSeek Harness (dsh): 40 Cordis plugins, 4 presets, memory · reflection · gates · metrics · an auditable evolution loop.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Anmulzhao/DSH-AGINT",
+  "repositoryUrl": "https://github.com/Anmulzhao/DSH-AGINT",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11683
+}
