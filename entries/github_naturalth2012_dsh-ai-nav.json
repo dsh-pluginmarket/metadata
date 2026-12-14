@@ -1,0 +1,20 @@
+{
+  "id": "github:naturalth2012/dsh-ai-nav",
+  "kind": "plugin",
+  "name": "dsh-ai-nav",
+  "description": "Hao123-style AI navigation page for DeepSeek Harness: 95 verified AI sites and knowledge bases across 8 categories.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "naturalth2012/dsh-ai-nav",
+  "repositoryUrl": "https://github.com/naturalth2012/dsh-ai-nav",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11603
+}
