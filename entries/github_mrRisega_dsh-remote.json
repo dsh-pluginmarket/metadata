@@ -1,0 +1,20 @@
+{
+  "id": "github:mrRisega/dsh-remote",
+  "kind": "plugin",
+  "name": "dsh-remote",
+  "description": "公网远程控制 DeepSeek Harness（dsh web）：安装即得专属加密地址，人在外面也能用手机远程访问，无需同一局域网/WiFi、无内网穿透，可选自建服务。Remote control DeepSeek Harness (dsh web) from anywhere — encrypted public URL, no LAN required.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mrRisega/dsh-remote",
+  "repositoryUrl": "https://github.com/mrRisega/dsh-remote",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11734
+}
