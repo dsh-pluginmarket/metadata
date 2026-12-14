@@ -1,0 +1,20 @@
+{
+  "id": "github:Luisarg03/dsh-memory-vault",
+  "kind": "plugin",
+  "name": "dsh-memory-vault",
+  "description": "Memoria OKF persistente para DeepSeek Harness: MCP server (SQLite FTS5 + markdown) + plugins memory-mcp / memory-auto",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Luisarg03/dsh-memory-vault",
+  "repositoryUrl": "https://github.com/Luisarg03/dsh-memory-vault",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11345
+}
