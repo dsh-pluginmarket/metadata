@@ -1,0 +1,20 @@
+{
+  "id": "github:hstar-7/dsh-tool-manage",
+  "kind": "plugin",
+  "name": "dsh-tool-manage",
+  "description": "DeepSeek Harness tool manager: MCP servers, Agent Skills, variables, and visibility policy in one panel.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hstar-7/dsh-tool-manage",
+  "repositoryUrl": "https://github.com/hstar-7/dsh-tool-manage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11655
+}
