@@ -1,0 +1,20 @@
+{
+  "id": "github:anheon/dsh-connect-codearts",
+  "kind": "plugin",
+  "name": "dsh-connect-codearts",
+  "description": "Related DeepSeek Harness project: anheon/dsh-connect-codearts",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "anheon/dsh-connect-codearts",
+  "repositoryUrl": "https://github.com/anheon/dsh-connect-codearts",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11820
+}
