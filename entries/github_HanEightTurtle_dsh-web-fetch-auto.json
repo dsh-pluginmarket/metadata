@@ -1,0 +1,20 @@
+{
+  "id": "github:HanEightTurtle/dsh-web-fetch-auto",
+  "kind": "plugin",
+  "name": "dsh-web-fetch-auto",
+  "description": "Related DeepSeek Harness project: HanEightTurtle/dsh-web-fetch-auto",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HanEightTurtle/dsh-web-fetch-auto",
+  "repositoryUrl": "https://github.com/HanEightTurtle/dsh-web-fetch-auto",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11623
+}
