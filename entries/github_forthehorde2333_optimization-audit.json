@@ -1,0 +1,20 @@
+{
+  "id": "github:forthehorde2333/optimization-audit",
+  "kind": "plugin",
+  "name": "optimization-audit",
+  "description": "An agent skill that audits a codebase through five extreme lenses and reports only findings that survive measurement.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "forthehorde2333/optimization-audit",
+  "repositoryUrl": "https://github.com/forthehorde2333/optimization-audit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11585
+}
