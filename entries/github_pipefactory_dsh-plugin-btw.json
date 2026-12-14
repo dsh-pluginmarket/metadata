@@ -1,0 +1,20 @@
+{
+  "id": "github:pipefactory/dsh-plugin-btw",
+  "kind": "plugin",
+  "name": "dsh-plugin-btw",
+  "description": "在 DSH 的输入框里旁问一句，答案进浮层卡片——不打断主 Agent，也不进对话和会话日志。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pipefactory/dsh-plugin-btw",
+  "repositoryUrl": "https://github.com/pipefactory/dsh-plugin-btw",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11793
+}
