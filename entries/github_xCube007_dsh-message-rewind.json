@@ -1,0 +1,20 @@
+{
+  "id": "github:xCube007/dsh-message-rewind",
+  "kind": "plugin",
+  "name": "dsh-message-rewind",
+  "description": "DSH plugin (DeepSeek Harness): edit sent messages and roll back the following turns, optionally restoring recorded file changes. 消息编辑与回滚插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xCube007/dsh-message-rewind",
+  "repositoryUrl": "https://github.com/xCube007/dsh-message-rewind",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11290
+}
