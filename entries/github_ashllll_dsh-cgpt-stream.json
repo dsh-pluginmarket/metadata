@@ -1,0 +1,20 @@
+{
+  "id": "github:ashllll/dsh-cgpt-stream",
+  "kind": "plugin",
+  "name": "dsh-cgpt-stream",
+  "description": "Related DeepSeek Harness project: ashllll/dsh-cgpt-stream",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ashllll/dsh-cgpt-stream",
+  "repositoryUrl": "https://github.com/ashllll/dsh-cgpt-stream",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11788
+}
