@@ -1,0 +1,20 @@
+{
+  "id": "github:SenmuuuuW/dsh-diagnostic-tutor",
+  "kind": "plugin",
+  "name": "dsh-diagnostic-tutor",
+  "description": "Diagnosis-first AI learning runtime for DeepSeek Harness — map what you need, learn interactively, and move to the next best step.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SenmuuuuW/dsh-diagnostic-tutor",
+  "repositoryUrl": "https://github.com/SenmuuuuW/dsh-diagnostic-tutor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11678
+}
