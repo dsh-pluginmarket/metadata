@@ -1,0 +1,20 @@
+{
+  "id": "github:aureth-labs/dsh-aurabot",
+  "kind": "plugin",
+  "name": "dsh-aurabot",
+  "description": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "aureth-labs/dsh-aurabot",
+  "repositoryUrl": "https://github.com/aureth-labs/dsh-aurabot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11674
+}
