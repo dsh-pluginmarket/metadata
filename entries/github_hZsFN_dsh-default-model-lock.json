@@ -1,0 +1,20 @@
+{
+  "id": "github:hZsFN/dsh-default-model-lock",
+  "kind": "plugin",
+  "name": "dsh-default-model-lock",
+  "description": "Pin the shared default model in DeepSeek Harness: switching the model in chat no longer rewrites the global default (which also silently dropped reasoningEffort).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hZsFN/dsh-default-model-lock",
+  "repositoryUrl": "https://github.com/hZsFN/dsh-default-model-lock",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11675
+}
