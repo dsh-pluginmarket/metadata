@@ -1,0 +1,20 @@
+{
+  "id": "github:erkanguven/dsh-urnetwork-proxy",
+  "kind": "plugin",
+  "name": "dsh-urnetwork-proxy",
+  "description": "DSH 0.3+ plugin: URnetwork proxy controller with live country switching and fail-closed local bridge",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "erkanguven/dsh-urnetwork-proxy",
+  "repositoryUrl": "https://github.com/erkanguven/dsh-urnetwork-proxy",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11586
+}
