@@ -1,0 +1,20 @@
+{
+  "id": "github:hongxin/dsh-tvision",
+  "kind": "plugin",
+  "name": "dsh-tvision",
+  "description": "An old-style (Turbo C) TUI plug-in for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hongxin/dsh-tvision",
+  "repositoryUrl": "https://github.com/hongxin/dsh-tvision",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11591
+}
