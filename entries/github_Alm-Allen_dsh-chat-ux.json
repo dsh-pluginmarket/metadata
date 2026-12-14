@@ -1,0 +1,20 @@
+{
+  "id": "github:Alm-Allen/dsh-chat-ux",
+  "kind": "plugin",
+  "name": "dsh-chat-ux",
+  "description": "优化DeepSeek Harness的聊天区交互体验 | Chat-area UX plugin for the DeepSeek Harness (dsh) web GUI.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Alm-Allen/dsh-chat-ux",
+  "repositoryUrl": "https://github.com/Alm-Allen/dsh-chat-ux",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11636
+}
