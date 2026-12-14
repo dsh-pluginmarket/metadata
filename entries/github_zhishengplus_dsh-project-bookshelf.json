@@ -1,0 +1,20 @@
+{
+  "id": "github:zhishengplus/dsh-project-bookshelf",
+  "kind": "plugin",
+  "name": "dsh-project-bookshelf",
+  "description": "项目书架 📚｜把 DSH 工作区变成书架，自动接入已有项目与会话。封面认项目，转圈看进度，按章节继续聊，一键切回原版。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhishengplus/dsh-project-bookshelf",
+  "repositoryUrl": "https://github.com/zhishengplus/dsh-project-bookshelf",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11659
+}
