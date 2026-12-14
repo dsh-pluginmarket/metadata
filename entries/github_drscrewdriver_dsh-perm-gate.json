@@ -1,0 +1,20 @@
+{
+  "id": "github:drscrewdriver/dsh-perm-gate",
+  "kind": "plugin",
+  "name": "dsh-perm-gate",
+  "description": "Related DeepSeek Harness project: drscrewdriver/dsh-perm-gate",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "drscrewdriver/dsh-perm-gate",
+  "repositoryUrl": "https://github.com/drscrewdriver/dsh-perm-gate",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11506
+}
