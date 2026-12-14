@@ -1,0 +1,20 @@
+{
+  "id": "github:MadeSpark/dsh-codex-preset",
+  "kind": "plugin",
+  "name": "dsh-codex-preset",
+  "description": "DSH 的两个 PTC 预设：Codex PTC 与 WorkBuddy，附带限定作用域的提示词删段修复。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MadeSpark/dsh-codex-preset",
+  "repositoryUrl": "https://github.com/MadeSpark/dsh-codex-preset",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11620
+}
