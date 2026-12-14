@@ -1,0 +1,20 @@
+{
+  "id": "github:Mrio233/dsh-channel-balance",
+  "kind": "plugin",
+  "name": "dsh-channel-balance",
+  "description": "Unified DeepSeek Harness balance/quota plugin for OpenCode Go, DeepSeek, and auto-detected Sub2API channels, with model-picker hints and preferred high reasoning effort.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mrio233/dsh-channel-balance",
+  "repositoryUrl": "https://github.com/Mrio233/dsh-channel-balance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11423
+}
