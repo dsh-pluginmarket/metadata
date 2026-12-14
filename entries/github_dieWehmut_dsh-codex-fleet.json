@@ -1,0 +1,20 @@
+{
+  "id": "github:dieWehmut/dsh-codex-fleet",
+  "kind": "plugin",
+  "name": "dsh-codex-fleet",
+  "description": "Batch-dispatch Codex CLI subagents from DeepSeek Harness: parallel runs, status, follow-up messages, thread records, cancellation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dieWehmut/dsh-codex-fleet",
+  "repositoryUrl": "https://github.com/dieWehmut/dsh-codex-fleet",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11771
+}
