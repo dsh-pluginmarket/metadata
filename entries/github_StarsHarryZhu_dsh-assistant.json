@@ -1,0 +1,20 @@
+{
+  "id": "github:StarsHarryZhu/dsh-assistant",
+  "kind": "plugin",
+  "name": "dsh-assistant",
+  "description": "Related DeepSeek Harness project: StarsHarryZhu/dsh-assistant",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "StarsHarryZhu/dsh-assistant",
+  "repositoryUrl": "https://github.com/StarsHarryZhu/dsh-assistant",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11544
+}
