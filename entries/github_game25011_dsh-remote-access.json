@@ -1,0 +1,20 @@
+{
+  "id": "github:game25011/dsh-remote-access",
+  "kind": "plugin",
+  "name": "dsh-remote-access",
+  "description": "Related DeepSeek Harness project: game25011/dsh-remote-access",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "game25011/dsh-remote-access",
+  "repositoryUrl": "https://github.com/game25011/dsh-remote-access",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11724
+}
