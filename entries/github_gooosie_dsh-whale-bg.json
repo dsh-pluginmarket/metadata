@@ -1,0 +1,20 @@
+{
+  "id": "github:gooosie/dsh-whale-bg",
+  "kind": "plugin",
+  "name": "dsh-whale-bg",
+  "description": "Unofficial DeepSeek Harness particle-whale background plugin with cursor lighting and theme support.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "gooosie/dsh-whale-bg",
+  "repositoryUrl": "https://github.com/gooosie/dsh-whale-bg",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11470
+}
