@@ -1,0 +1,20 @@
+{
+  "id": "github:tachec/dsh-skills-manage",
+  "kind": "plugin",
+  "name": "dsh-skills-manage",
+  "description": "Related DeepSeek Harness project: tachec/dsh-skills-manage",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tachec/dsh-skills-manage",
+  "repositoryUrl": "https://github.com/tachec/dsh-skills-manage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11575
+}
