@@ -1,0 +1,20 @@
+{
+  "id": "github:frameless-lab/tokilife",
+  "kind": "plugin",
+  "name": "tokilife",
+  "description": "TokiLife (朝夕见) — a local-first visual photo album plugin for DeepSeek Harness. Shares AI-character photos matched by scene, time of day and outfit; persona, memory and life state stay with the host or upstream plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "frameless-lab/tokilife",
+  "repositoryUrl": "https://github.com/frameless-lab/tokilife",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11645
+}
