@@ -1,0 +1,20 @@
+{
+  "id": "github:zuosus/dsh-pocket-kit",
+  "kind": "plugin",
+  "name": "dsh-pocket-kit",
+  "description": "Pocket Kit (口袋工具箱) — a small collection of independent DeepSeek Harness features: pin the workspace directory picker to the in-app browser, and recover a prompt a failed turn swallowed.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zuosus/dsh-pocket-kit",
+  "repositoryUrl": "https://github.com/zuosus/dsh-pocket-kit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11705
+}
