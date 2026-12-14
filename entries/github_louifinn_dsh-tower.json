@@ -1,0 +1,20 @@
+{
+  "id": "github:louifinn/dsh-tower",
+  "kind": "plugin",
+  "name": "dsh-tower",
+  "description": "Tower plugin for DeepSeek Harness: multi-agent missions, worktree isolation, review-gated merges, human-owned Tower mode. Inspired by Kimi Code's Tower mode.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "louifinn/dsh-tower",
+  "repositoryUrl": "https://github.com/louifinn/dsh-tower",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11339
+}
