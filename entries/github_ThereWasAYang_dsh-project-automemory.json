@@ -1,0 +1,20 @@
+{
+  "id": "github:ThereWasAYang/dsh-project-automemory",
+  "kind": "plugin",
+  "name": "dsh-project-automemory",
+  "description": "Per-project automatic memory for DeepSeek Harness: private memory directories under the DSH home, auto-loaded every conversation, maintained through a memory tool. MIT.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ThereWasAYang/dsh-project-automemory",
+  "repositoryUrl": "https://github.com/ThereWasAYang/dsh-project-automemory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11805
+}
