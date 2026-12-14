@@ -1,0 +1,20 @@
+{
+  "id": "github:acryldev/acryl",
+  "kind": "plugin",
+  "name": "acryl",
+  "description": "ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "acryldev/acryl",
+  "repositoryUrl": "https://github.com/acryldev/acryl",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11283
+}
