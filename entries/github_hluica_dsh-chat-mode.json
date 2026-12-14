@@ -1,0 +1,20 @@
+{
+  "id": "github:hluica/dsh-chat-mode",
+  "kind": "plugin",
+  "name": "dsh-chat-mode",
+  "description": "Conversation-first Agent preset: reads files only on request, keeps shell and web search opt-in, and locks permission to read-only or workspace-write.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hluica/dsh-chat-mode",
+  "repositoryUrl": "https://github.com/hluica/dsh-chat-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11721
+}
