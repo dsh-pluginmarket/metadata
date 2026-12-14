@@ -1,0 +1,20 @@
+{
+  "id": "github:kanghelyu/dsh-deepseek-flow",
+  "kind": "plugin",
+  "name": "dsh-deepseek-flow",
+  "description": "Related DeepSeek Harness project: kanghelyu/dsh-deepseek-flow",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kanghelyu/dsh-deepseek-flow",
+  "repositoryUrl": "https://github.com/kanghelyu/dsh-deepseek-flow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11480
+}
