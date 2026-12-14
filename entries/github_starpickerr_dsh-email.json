@@ -1,0 +1,20 @@
+{
+  "id": "github:starpickerr/dsh-email",
+  "kind": "plugin",
+  "name": "dsh-email",
+  "description": "Related DeepSeek Harness project: starpickerr/dsh-email",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "starpickerr/dsh-email",
+  "repositoryUrl": "https://github.com/starpickerr/dsh-email",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11760
+}
