@@ -1,0 +1,20 @@
+{
+  "id": "github:Missher12/Missher-MSE-Learning",
+  "kind": "plugin",
+  "name": "Missher-MSE-Learning",
+  "description": "Missher MSE Learning: standalone learning product for DSH and other agents; no personal learning data.；桌面入口与其他插件见主页链接。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Missher12/Missher-MSE-Learning",
+  "repositoryUrl": "https://github.com/Missher12/Missher-MSE-Learning",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11350
+}
