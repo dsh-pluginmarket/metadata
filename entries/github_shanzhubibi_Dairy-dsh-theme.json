@@ -1,0 +1,20 @@
+{
+  "id": "github:shanzhubibi/Dairy-dsh-theme",
+  "kind": "plugin",
+  "name": "Dairy-dsh-theme",
+  "description": "一本有小狗陪伴的 DeepSeek Harness 手绘本主题，右侧三枚书签可查找会话、挑贴纸和写便签。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shanzhubibi/Dairy-dsh-theme",
+  "repositoryUrl": "https://github.com/shanzhubibi/Dairy-dsh-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11299
+}
