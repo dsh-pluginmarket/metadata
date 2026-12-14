@@ -1,0 +1,20 @@
+{
+  "id": "github:reiaaaaa/dsh-3-features-screenshot",
+  "kind": "plugin",
+  "name": "dsh-3-features-screenshot",
+  "description": "Screenshot plugin for DeepSeek Harness: pick any region of any monitor and it lands in the composer, ready to read, translate, or describe.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "reiaaaaa/dsh-3-features-screenshot",
+  "repositoryUrl": "https://github.com/reiaaaaa/dsh-3-features-screenshot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11754
+}
