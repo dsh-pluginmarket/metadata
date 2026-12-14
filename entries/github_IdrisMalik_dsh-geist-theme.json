@@ -1,0 +1,20 @@
+{
+  "id": "github:IdrisMalik/dsh-geist-theme",
+  "kind": "plugin",
+  "name": "dsh-geist-theme",
+  "description": "Geist Theme for DSH: Vercel's Geist design system as a native DeepSeek Harness theme.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "IdrisMalik/dsh-geist-theme",
+  "repositoryUrl": "https://github.com/IdrisMalik/dsh-geist-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11285
+}
