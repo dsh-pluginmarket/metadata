@@ -1,0 +1,20 @@
+{
+  "id": "github:Azhu9701/dsh-caileme",
+  "kind": "plugin",
+  "name": "dsh-caileme",
+  "description": "采了么 · CaiLeMe — AI 福利雷达 for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Azhu9701/dsh-caileme",
+  "repositoryUrl": "https://github.com/Azhu9701/dsh-caileme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11503
+}
