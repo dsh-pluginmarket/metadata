@@ -1,0 +1,20 @@
+{
+  "id": "github:automagik-si/automagik",
+  "kind": "plugin",
+  "name": "automagik",
+  "description": "Automagik's plugins for DeepSeek Harness (the Bot team, the welcome) and the Automagik desktop app",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "automagik-si/automagik",
+  "repositoryUrl": "https://github.com/automagik-si/automagik",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11459
+}
