@@ -1,0 +1,20 @@
+{
+  "id": "github:shaot92-del/dsh-job-board",
+  "kind": "plugin",
+  "name": "dsh-job-board",
+  "description": "把「团队 · 作业板」接进 DSH 的插件：12 个 board_* 工具 + 4 个 sh_* 工具 + 侧栏面板与 /api/board/ui/* 路由",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shaot92-del/dsh-job-board",
+  "repositoryUrl": "https://github.com/shaot92-del/dsh-job-board",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11827
+}
