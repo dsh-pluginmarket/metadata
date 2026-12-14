@@ -1,0 +1,20 @@
+{
+  "id": "github:yy367125cn/dsh-umem-one",
+  "kind": "plugin",
+  "name": "dsh-umem-one",
+  "description": "DSH memory plugin: context-memory integration with self-learning, 3-tier retrieval (92% keyword / 38% real), zero-dependency (pure JS + node:sqlite).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yy367125cn/dsh-umem-one",
+  "repositoryUrl": "https://github.com/yy367125cn/dsh-umem-one",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11355
+}
