@@ -1,0 +1,20 @@
+{
+  "id": "github:Missher12/Missher-DSH-Reasoning-Effort",
+  "kind": "plugin",
+  "name": "Missher-DSH-Reasoning-Effort",
+  "description": "Independent Missher plugin: current source, installable bundle and documentation.；桌面入口与其他插件见主页链接。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Missher12/Missher-DSH-Reasoning-Effort",
+  "repositoryUrl": "https://github.com/Missher12/Missher-DSH-Reasoning-Effort",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11352
+}
