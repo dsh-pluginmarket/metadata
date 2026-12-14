@@ -1,0 +1,20 @@
+{
+  "id": "github:NanQing233/dsh-winui3-refresh",
+  "kind": "plugin",
+  "name": "dsh-winui3-refresh",
+  "description": "按 WinUI 3 与 Fluent 2 规范重绘 DeepSeek Harness 页面。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NanQing233/dsh-winui3-refresh",
+  "repositoryUrl": "https://github.com/NanQing233/dsh-winui3-refresh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11324
+}
