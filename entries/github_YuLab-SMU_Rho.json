@@ -1,0 +1,20 @@
+{
+  "id": "github:YuLab-SMU/Rho",
+  "kind": "plugin",
+  "name": "Rho",
+  "description": "🔬 The workspace for you and agents. Discover questions in the data; test explanations against the results.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "YuLab-SMU/Rho",
+  "repositoryUrl": "https://github.com/YuLab-SMU/Rho",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11559
+}
