@@ -1,0 +1,20 @@
+{
+  "id": "github:sol5766/dshm",
+  "kind": "plugin",
+  "name": "dshm",
+  "description": "deepseek harnes HarmonyOS PC client",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sol5766/dshm",
+  "repositoryUrl": "https://github.com/sol5766/dshm",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11501
+}
