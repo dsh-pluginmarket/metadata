@@ -1,0 +1,20 @@
+{
+  "id": "github:roost-qq/dsh-roost",
+  "kind": "plugin",
+  "name": "dsh-roost",
+  "description": "DSH 插件：让 AI 通过 Roost 住进 QQ —— 官方接口，不用 hook 客户端",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "roost-qq/dsh-roost",
+  "repositoryUrl": "https://github.com/roost-qq/dsh-roost",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11475
+}
