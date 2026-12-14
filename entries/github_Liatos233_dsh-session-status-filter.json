@@ -1,0 +1,20 @@
+{
+  "id": "github:Liatos233/dsh-session-status-filter",
+  "kind": "plugin",
+  "name": "dsh-session-status-filter",
+  "description": "Related DeepSeek Harness project: Liatos233/dsh-session-status-filter",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Liatos233/dsh-session-status-filter",
+  "repositoryUrl": "https://github.com/Liatos233/dsh-session-status-filter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11806
+}
