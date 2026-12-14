@@ -1,0 +1,20 @@
+{
+  "id": "github:L1daye/dsh-unslop",
+  "kind": "plugin",
+  "name": "dsh-unslop",
+  "description": "unslop for DeepSeek Harness — a standalone MCP server plus a thin dsh plugin that turns vibecoded, obviously-AI UI into a designed one: nine-pass audit, offline slop scoring, Material 3 Expressive, and a per-session design tier.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "L1daye/dsh-unslop",
+  "repositoryUrl": "https://github.com/L1daye/dsh-unslop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11330
+}
