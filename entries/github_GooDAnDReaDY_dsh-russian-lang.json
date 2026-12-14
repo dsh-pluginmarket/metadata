@@ -1,0 +1,20 @@
+{
+  "id": "github:GooDAnDReaDY/dsh-russian-lang",
+  "kind": "plugin",
+  "name": "dsh-russian-lang",
+  "description": "100% русская локализация и Smart UX для DeepSeek Harness (DSH v0.1.7+): 7574 ключа (ядро + 59 плагинов), живые оверрайды, инспектор переводов, типографика, исправление раскладки.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "GooDAnDReaDY/dsh-russian-lang",
+  "repositoryUrl": "https://github.com/GooDAnDReaDY/dsh-russian-lang",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11362
+}
