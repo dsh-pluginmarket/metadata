@@ -1,0 +1,20 @@
+{
+  "id": "github:Shuifa0422/dsh-todo-guard",
+  "kind": "plugin",
+  "name": "dsh-todo-guard",
+  "description": "Keeps an agent's DSH todo list truthful in real time: compaction-surviving rule, stale-list reminders, and turn-stop reconciliation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Shuifa0422/dsh-todo-guard",
+  "repositoryUrl": "https://github.com/Shuifa0422/dsh-todo-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11568
+}
