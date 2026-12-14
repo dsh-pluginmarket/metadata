@@ -1,0 +1,20 @@
+{
+  "id": "github:juhe291/dsh-token-panel",
+  "kind": "plugin",
+  "name": "dsh-token-panel",
+  "description": "A corner HUD for DeepSeek Harness that shows your session's token pressure, per-model cost, and daily/monthly usage at a glance, with an editable budget and balance that tracks spending for you. 右下角常驻的 Token 仪表盘：实时看会话压力、按模型估算花费。预算和余额点一下就能改，每天每月用了多少都有记录。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "juhe291/dsh-token-panel",
+  "repositoryUrl": "https://github.com/juhe291/dsh-token-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11860
+}
