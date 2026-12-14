@@ -1,0 +1,20 @@
+{
+  "id": "github:xutongxin1/dsh-mrs-ide",
+  "kind": "plugin",
+  "name": "dsh-mrs-ide",
+  "description": "DeepSeek Harness plugin + skill for MounRiver Studio 3: local stdio <-> legacy-SSE MCP bridge, without bringing MRS to the foreground. AI agents: read AGENTS.md.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xutongxin1/dsh-mrs-ide",
+  "repositoryUrl": "https://github.com/xutongxin1/dsh-mrs-ide",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11437
+}
