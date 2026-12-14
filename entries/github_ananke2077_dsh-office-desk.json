@@ -1,0 +1,20 @@
+{
+  "id": "github:ananke2077/dsh-office-desk",
+  "kind": "plugin",
+  "name": "dsh-office-desk",
+  "description": "右侧栏悬浮 Office 工具栏：缩放、查找、剪贴板、词典与 Word/PDF 工具，全部作用在已打开的预览上。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ananke2077/dsh-office-desk",
+  "repositoryUrl": "https://github.com/ananke2077/dsh-office-desk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11523
+}
