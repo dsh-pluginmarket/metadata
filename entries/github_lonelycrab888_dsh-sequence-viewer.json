@@ -1,0 +1,20 @@
+{
+  "id": "github:lonelycrab888/dsh-sequence-viewer",
+  "kind": "plugin",
+  "name": "dsh-sequence-viewer",
+  "description": "Related DeepSeek Harness project: lonelycrab888/dsh-sequence-viewer",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lonelycrab888/dsh-sequence-viewer",
+  "repositoryUrl": "https://github.com/lonelycrab888/dsh-sequence-viewer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11687
+}
