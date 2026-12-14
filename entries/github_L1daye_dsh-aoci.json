@@ -1,0 +1,20 @@
+{
+  "id": "github:L1daye/dsh-aoci",
+  "kind": "plugin",
+  "name": "dsh-aoci",
+  "description": "AOCI for DeepSeek Harness: one hot switch per repository. Owns its own MCP clients, adds a cognition panel, index-file editor, prompt generator, local FRAS validation, drift keeper and compaction receipts. No restart.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "L1daye/dsh-aoci",
+  "repositoryUrl": "https://github.com/L1daye/dsh-aoci",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11318
+}
