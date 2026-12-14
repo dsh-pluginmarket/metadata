@@ -1,0 +1,20 @@
+{
+  "id": "github:Duskriver/dsh-opencode-go",
+  "kind": "plugin",
+  "name": "dsh-opencode-go",
+  "description": "opencode-go订阅用户最佳DSH插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Duskriver/dsh-opencode-go",
+  "repositoryUrl": "https://github.com/Duskriver/dsh-opencode-go",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11647
+}
