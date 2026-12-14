@@ -1,0 +1,20 @@
+{
+  "id": "github:deepnoseedown/dsh-ai-world",
+  "kind": "plugin",
+  "name": "dsh-ai-world",
+  "description": "一片会自己变天气的世界。太阳升落，云飘云散，风从真实的气压差吹来，整片草跟着一道波伏下去。下雨、下雪、积水、融雪全自动循环",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "deepnoseedown/dsh-ai-world",
+  "repositoryUrl": "https://github.com/deepnoseedown/dsh-ai-world",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11458
+}
