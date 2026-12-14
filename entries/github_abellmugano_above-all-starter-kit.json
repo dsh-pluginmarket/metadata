@@ -1,0 +1,20 @@
+{
+  "id": "github:abellmugano/above-all-starter-kit",
+  "kind": "plugin",
+  "name": "above-all-starter-kit",
+  "description": "Poupe 80% em custos de API e bloqueie injeções de prompt. O kit essencial para Agentes de IA seguros.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "abellmugano/above-all-starter-kit",
+  "repositoryUrl": "https://github.com/abellmugano/above-all-starter-kit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11745
+}
