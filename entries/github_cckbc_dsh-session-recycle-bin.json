@@ -1,0 +1,20 @@
+{
+  "id": "github:cckbc/dsh-session-recycle-bin",
+  "kind": "plugin",
+  "name": "dsh-session-recycle-bin",
+  "description": "DSH plugin for DeepSeek Harness: delete a session into a recycle bin (15 days by default, adjustable to 7/15/30), restorable or permanently deletable, with bulk delete. DSH 插件：把删掉的会话收进回收站（默认保留 15 天，可改 7/15/30），随时还原或彻底删除，支持批量删除。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cckbc/dsh-session-recycle-bin",
+  "repositoryUrl": "https://github.com/cckbc/dsh-session-recycle-bin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11686
+}
