@@ -1,0 +1,20 @@
+{
+  "id": "github:yancanny/dsh-plugin-melete",
+  "kind": "plugin",
+  "name": "dsh-plugin-melete",
+  "description": "Melete for DSH — A DeepSeek Harness plugin to debrief and reflect on your AI collaboration literacy. ｜ DSH 插件：复盘你与 AI 的协作习惯与协作素养。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yancanny/dsh-plugin-melete",
+  "repositoryUrl": "https://github.com/yancanny/dsh-plugin-melete",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11570
+}
