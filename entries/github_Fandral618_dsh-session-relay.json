@@ -1,0 +1,20 @@
+{
+  "id": "github:Fandral618/dsh-session-relay",
+  "kind": "plugin",
+  "name": "dsh-session-relay",
+  "description": "DeepSeek Harness 插件：把两个互相独立的会话配成一对，在开发与评审之间来回投递消息（排队到下一回合、唤醒空闲对端、或一次性投递）。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Fandral618/dsh-session-relay",
+  "repositoryUrl": "https://github.com/Fandral618/dsh-session-relay",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11581
+}
