@@ -1,0 +1,20 @@
+{
+  "id": "github:chunnim1/dsh-lora-dataset-expand",
+  "kind": "plugin",
+  "name": "dsh-lora-dataset-expand",
+  "description": "DSH bundle plugin that ships the lora-dataset-expand skill: augment an existing LoRA/SFT dialogue dataset with AI-written variants, dedupe, group-aware train/val split and validation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chunnim1/dsh-lora-dataset-expand",
+  "repositoryUrl": "https://github.com/chunnim1/dsh-lora-dataset-expand",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11697
+}
