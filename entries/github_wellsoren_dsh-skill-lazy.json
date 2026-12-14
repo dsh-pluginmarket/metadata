@@ -1,0 +1,20 @@
+{
+  "id": "github:wellsoren/dsh-skill-lazy",
+  "kind": "plugin",
+  "name": "dsh-skill-lazy",
+  "description": "让 skill 按需加载，而不是在会话启动时注入目录，减少上下文消耗",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wellsoren/dsh-skill-lazy",
+  "repositoryUrl": "https://github.com/wellsoren/dsh-skill-lazy",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11774
+}
