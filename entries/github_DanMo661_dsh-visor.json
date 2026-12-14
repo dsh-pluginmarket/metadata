@@ -1,0 +1,20 @@
+{
+  "id": "github:DanMo661/dsh-visor",
+  "kind": "plugin",
+  "name": "dsh-visor",
+  "description": "DSH Visor — DeepSeek Harness 输入区界面与状态增强：极光 TPS/缓存/会话花费/上下文告警、双栏模型面板与思考滑杆、子智能体状态胶囊与卡片、GLM 额度双环、权限模式配色 | Composer controls & live telemetry HUD for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DanMo661/dsh-visor",
+  "repositoryUrl": "https://github.com/DanMo661/dsh-visor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11726
+}
