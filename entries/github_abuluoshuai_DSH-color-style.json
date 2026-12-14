@@ -1,0 +1,20 @@
+{
+  "id": "github:abuluoshuai/DSH-color-style",
+  "kind": "plugin",
+  "name": "DSH-color-style",
+  "description": "DSH的Markdown的渲染颜色方案",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "abuluoshuai/DSH-color-style",
+  "repositoryUrl": "https://github.com/abuluoshuai/DSH-color-style",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11851
+}
