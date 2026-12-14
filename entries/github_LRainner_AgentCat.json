@@ -1,0 +1,20 @@
+{
+  "id": "github:LRainner/AgentCat",
+  "kind": "plugin",
+  "name": "AgentCat",
+  "description": "A lightweight desktop companion that brings AI agent activity to life through animated pets and real-time status updates / 一款轻量的桌面伴侣，用动画宠物实时呈现 AI Agent 的工作状态",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LRainner/AgentCat",
+  "repositoryUrl": "https://github.com/LRainner/AgentCat",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11856
+}
