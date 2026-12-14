@@ -1,0 +1,20 @@
+{
+  "id": "github:zaki-zeyi/dsh-follow",
+  "kind": "plugin",
+  "name": "dsh-follow",
+  "description": "你关注的，才是重要的！一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化沉淀情报库。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zaki-zeyi/dsh-follow",
+  "repositoryUrl": "https://github.com/zaki-zeyi/dsh-follow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11415
+}
