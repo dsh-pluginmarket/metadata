@@ -1,0 +1,20 @@
+{
+  "id": "github:7nian173/dsh-session-orchestrator",
+  "kind": "plugin",
+  "name": "dsh-session-orchestrator",
+  "description": "让 DeepSeek Harness 里的多个会话可以互相创建、互相跳转、互相写信。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "7nian173/dsh-session-orchestrator",
+  "repositoryUrl": "https://github.com/7nian173/dsh-session-orchestrator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11351
+}
