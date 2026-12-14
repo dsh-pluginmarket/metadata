@@ -1,0 +1,20 @@
+{
+  "id": "github:Xingmakesense/dsh-gomoku",
+  "kind": "plugin",
+  "name": "dsh-gomoku",
+  "description": "Gomoku (five-in-a-row) for DeepSeek Harness: a Better Sidebar page where your configured models play",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Xingmakesense/dsh-gomoku",
+  "repositoryUrl": "https://github.com/Xingmakesense/dsh-gomoku",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11565
+}
