@@ -1,0 +1,20 @@
+{
+  "id": "github:XXX95-del/audit-dsh-1x",
+  "kind": "plugin",
+  "name": "audit-dsh-1x",
+  "description": "Related DeepSeek Harness project: XXX95-del/audit-dsh-1x",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "XXX95-del/audit-dsh-1x",
+  "repositoryUrl": "https://github.com/XXX95-del/audit-dsh-1x",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11829
+}
