@@ -1,0 +1,20 @@
+{
+  "id": "github:wjw1-Evan/dsh-provider-usage",
+  "kind": "plugin",
+  "name": "dsh-provider-usage",
+  "description": "Related DeepSeek Harness project: wjw1-Evan/dsh-provider-usage",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wjw1-Evan/dsh-provider-usage",
+  "repositoryUrl": "https://github.com/wjw1-Evan/dsh-provider-usage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11797
+}
