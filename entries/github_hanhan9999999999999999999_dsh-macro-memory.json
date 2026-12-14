@@ -1,0 +1,20 @@
+{
+  "id": "github:hanhan9999999999999999999/dsh-macro-memory",
+  "kind": "plugin",
+  "name": "dsh-macro-memory",
+  "description": "dsh-macro-memory：DSH 与任意 MCP agent 共用的本地长期记忆系统。七层 SQLite 主库、按需召回、项目画像、星图与蓝图面板；9 个 memory_* 工具 + 一段最小常驻注入。npm: dsh-macro-memory",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hanhan9999999999999999999/dsh-macro-memory",
+  "repositoryUrl": "https://github.com/hanhan9999999999999999999/dsh-macro-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11287
+}
