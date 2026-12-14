@@ -1,0 +1,20 @@
+{
+  "id": "github:WaterDJiang/wtt-dsh-plugin",
+  "kind": "plugin",
+  "name": "wtt-dsh-plugin",
+  "description": "DeepSeek Harness 的开源创作画布。把 PPT、图片、视频和项目文件放进可编辑的工作流，由 WTT 项目助手跨画布协作。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WaterDJiang/wtt-dsh-plugin",
+  "repositoryUrl": "https://github.com/WaterDJiang/wtt-dsh-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11784
+}
