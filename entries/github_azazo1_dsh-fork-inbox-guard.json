@@ -1,0 +1,20 @@
+{
+  "id": "github:azazo1/dsh-fork-inbox-guard",
+  "kind": "plugin",
+  "name": "dsh-fork-inbox-guard",
+  "description": "DSH host plugin: drop the pending prompts a fork inherits, so a fork child answers the prompt you send it instead of the source session's queue.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "azazo1/dsh-fork-inbox-guard",
+  "repositoryUrl": "https://github.com/azazo1/dsh-fork-inbox-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11703
+}
