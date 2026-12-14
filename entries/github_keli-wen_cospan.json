@@ -1,0 +1,20 @@
+{
+  "id": "github:keli-wen/cospan",
+  "kind": "plugin",
+  "name": "cospan",
+  "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "keli-wen/cospan",
+  "repositoryUrl": "https://github.com/keli-wen/cospan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11419
+}
