@@ -1,0 +1,20 @@
+{
+  "id": "github:chunnim1/dsh-x-archiver",
+  "kind": "plugin",
+  "name": "dsh-x-archiver",
+  "description": "DSH skill + plugin: download all tweets (text + original images/videos) from an X/Twitter blogger into G:\\推特",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chunnim1/dsh-x-archiver",
+  "repositoryUrl": "https://github.com/chunnim1/dsh-x-archiver",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11815
+}
