@@ -1,0 +1,20 @@
+{
+  "id": "github:54dsb1/dsh-stream-agent",
+  "kind": "plugin",
+  "name": "dsh-stream-agent",
+  "description": "DeepSeek Harness single-stream agent plugin: streaming tool calls, context compaction, token budgets, prefix-cache-aware requests, and PTC-compatible code execution.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "54dsb1/dsh-stream-agent",
+  "repositoryUrl": "https://github.com/54dsb1/dsh-stream-agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11467
+}
