@@ -1,0 +1,20 @@
+{
+  "id": "github:shellexy/dsh-webviewgtk",
+  "kind": "plugin",
+  "name": "dsh-webviewgtk",
+  "description": "A GTK4 + WebKitGTK 6.0 based web launcher for dsh",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shellexy/dsh-webviewgtk",
+  "repositoryUrl": "https://github.com/shellexy/dsh-webviewgtk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11822
+}
