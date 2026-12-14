@@ -1,0 +1,20 @@
+{
+  "id": "github:jclikegoodtea/dsh-agent-preset-codex",
+  "kind": "plugin",
+  "name": "dsh-agent-preset-codex",
+  "description": "给 DeepSeek Harness 增加「Codex 行为版」Agent 预设，选择它以使用codex中的模式进行工作，提示词使用了精简描述，去除了部分codex的专属段落，并非完全相同。Added  \"Codex Behavior Edition\" Agent preset to DeepSeek Harness, selecting it to work with patterns within codex. The prompts use streamlined descriptions, removing some codex-specific paragraphs.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jclikegoodtea/dsh-agent-preset-codex",
+  "repositoryUrl": "https://github.com/jclikegoodtea/dsh-agent-preset-codex",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11493
+}
