@@ -1,0 +1,20 @@
+{
+  "id": "github:NoelJudeNoel/dshost-plugin",
+  "kind": "plugin",
+  "name": "dshost-plugin",
+  "description": "Official remote cloud relay plugin for DSHost (dshost.me): securely access your dsh Web UI from anywhere",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NoelJudeNoel/dshost-plugin",
+  "repositoryUrl": "https://github.com/NoelJudeNoel/dshost-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11607
+}
