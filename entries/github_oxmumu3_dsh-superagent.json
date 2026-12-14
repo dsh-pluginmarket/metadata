@@ -1,0 +1,20 @@
+{
+  "id": "github:oxmumu3/dsh-superagent",
+  "kind": "plugin",
+  "name": "dsh-superagent",
+  "description": "Independent native task coordination across DeepSeek Harness sessions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "oxmumu3/dsh-superagent",
+  "repositoryUrl": "https://github.com/oxmumu3/dsh-superagent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11333
+}
