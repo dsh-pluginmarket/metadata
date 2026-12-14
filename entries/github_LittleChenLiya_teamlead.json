@@ -1,0 +1,20 @@
+{
+  "id": "github:LittleChenLiya/teamlead",
+  "kind": "plugin",
+  "name": "teamlead",
+  "description": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LittleChenLiya/teamlead",
+  "repositoryUrl": "https://github.com/LittleChenLiya/teamlead",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11454
+}
