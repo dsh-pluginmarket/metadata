@@ -1,0 +1,20 @@
+{
+  "id": "github:WyankinzZ/dsh-plugin-abap-diff",
+  "kind": "plugin",
+  "name": "dsh-plugin-abap-diff",
+  "description": "DeepSeek Harness (DSH) plugin: Git-style read-only ABAP change tracker and embedded Diff workbench for abap-adt MCP servers.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WyankinzZ/dsh-plugin-abap-diff",
+  "repositoryUrl": "https://github.com/WyankinzZ/dsh-plugin-abap-diff",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11658
+}
