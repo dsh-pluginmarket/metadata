@@ -1,0 +1,20 @@
+{
+  "id": "github:FJCPC-EDU/dsh-magpie-connector",
+  "kind": "plugin",
+  "name": "dsh-magpie-connector",
+  "description": "DeepSeek Harness Magpie connector plugin",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "FJCPC-EDU/dsh-magpie-connector",
+  "repositoryUrl": "https://github.com/FJCPC-EDU/dsh-magpie-connector",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11443
+}
