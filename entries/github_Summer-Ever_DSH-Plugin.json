@@ -1,0 +1,20 @@
+{
+  "id": "github:Summer-Ever/DSH-Plugin",
+  "kind": "plugin",
+  "name": "DSH-Plugin",
+  "description": "DeepSeek Harness 的 AI Web 开发桥：本地组件开发、SDK、诊断与原生插件接入",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Summer-Ever/DSH-Plugin",
+  "repositoryUrl": "https://github.com/Summer-Ever/DSH-Plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11498
+}
