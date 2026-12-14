@@ -1,0 +1,20 @@
+{
+  "id": "github:mixyoung/fundev",
+  "kind": "plugin",
+  "name": "fundev",
+  "description": "驾驭 AI 开发，让结果如你所愿｜AI 开发驾驭工具 · AI Coding Harness｜Steer AI development. Build what you envisioned.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mixyoung/fundev",
+  "repositoryUrl": "https://github.com/mixyoung/fundev",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11782
+}
