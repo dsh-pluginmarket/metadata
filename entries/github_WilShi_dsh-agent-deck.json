@@ -1,0 +1,20 @@
+{
+  "id": "github:WilShi/dsh-agent-deck",
+  "kind": "plugin",
+  "name": "dsh-agent-deck",
+  "description": "Related DeepSeek Harness project: WilShi/dsh-agent-deck",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WilShi/dsh-agent-deck",
+  "repositoryUrl": "https://github.com/WilShi/dsh-agent-deck",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11592
+}
