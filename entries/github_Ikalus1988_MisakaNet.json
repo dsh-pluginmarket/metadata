@@ -1,0 +1,20 @@
+{
+  "id": "github:Ikalus1988/MisakaNet",
+  "kind": "plugin",
+  "name": "MisakaNet",
+  "description": "Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ikalus1988/MisakaNet",
+  "repositoryUrl": "https://github.com/Ikalus1988/MisakaNet",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11414
+}
