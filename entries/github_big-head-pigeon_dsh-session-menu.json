@@ -1,0 +1,20 @@
+{
+  "id": "github:big-head-pigeon/dsh-session-menu",
+  "kind": "plugin",
+  "name": "dsh-session-menu",
+  "description": "给 DSH 侧边栏的会话右键菜单补上永久删除、在文件管理器中显示、其他应用打开、悬浮卡，以及项目行管理与未分组会话重链（置顶沿用 DSH 自带）。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "big-head-pigeon/dsh-session-menu",
+  "repositoryUrl": "https://github.com/big-head-pigeon/dsh-session-menu",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11371
+}
