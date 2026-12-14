@@ -1,0 +1,20 @@
+{
+  "id": "github:hunmer/dsh-team-control",
+  "kind": "plugin",
+  "name": "dsh-team-control",
+  "description": "DSH 的 Agent Team 控制平面：成员上限可配、DAG 自动派发、四域强制权限、SSE 实时面板",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hunmer/dsh-team-control",
+  "repositoryUrl": "https://github.com/hunmer/dsh-team-control",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11690
+}
