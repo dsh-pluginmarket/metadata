@@ -1,0 +1,20 @@
+{
+  "id": "github:savormundane/miliastra-wonderland-plugin",
+  "kind": "plugin",
+  "name": "miliastra-wonderland-plugin",
+  "description": "面向原神「千星奇域」创作者的 AI 辅助开发插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "savormundane/miliastra-wonderland-plugin",
+  "repositoryUrl": "https://github.com/savormundane/miliastra-wonderland-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11308
+}
