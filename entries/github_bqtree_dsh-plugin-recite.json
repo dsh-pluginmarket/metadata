@@ -1,0 +1,20 @@
+{
+  "id": "github:bqtree/dsh-plugin-recite",
+  "kind": "plugin",
+  "name": "dsh-plugin-recite",
+  "description": "Recall practice for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bqtree/dsh-plugin-recite",
+  "repositoryUrl": "https://github.com/bqtree/dsh-plugin-recite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11613
+}
