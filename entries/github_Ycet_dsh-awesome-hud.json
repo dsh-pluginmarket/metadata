@@ -1,0 +1,20 @@
+{
+  "id": "github:Ycet/dsh-awesome-hud",
+  "kind": "plugin",
+  "name": "dsh-awesome-hud",
+  "description": "dsh侧边HUD面板，包含多个信息展示模块（可自定义是否展示），集成压缩上下文、查看git graph等功能。DSH side HUD panel, containing multiple information display modules (customizable whether to display), integrating features such as compressed context, viewing git graph, etc.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ycet/dsh-awesome-hud",
+  "repositoryUrl": "https://github.com/Ycet/dsh-awesome-hud",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11640
+}
