@@ -1,0 +1,20 @@
+{
+  "id": "github:openartifactsai/open-artifacts",
+  "kind": "plugin",
+  "name": "open-artifacts",
+  "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "openartifactsai/open-artifacts",
+  "repositoryUrl": "https://github.com/openartifactsai/open-artifacts",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11536
+}
