@@ -1,0 +1,20 @@
+{
+  "id": "github:1234ab484/dsh-question",
+  "kind": "plugin",
+  "name": "dsh-question",
+  "description": "一个能够让DeepSeek Harness对用户进行提问的插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "1234ab484/dsh-question",
+  "repositoryUrl": "https://github.com/1234ab484/dsh-question",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11619
+}
