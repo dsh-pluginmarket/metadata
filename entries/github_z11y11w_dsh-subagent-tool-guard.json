@@ -1,0 +1,20 @@
+{
+  "id": "github:z11y11w/dsh-subagent-tool-guard",
+  "kind": "plugin",
+  "name": "dsh-subagent-tool-guard",
+  "description": "Keeps each DSH subagent limited to the tools its own agent preset declares, and removes every tool it would inherit from the global layer. Main agents are untouched.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "z11y11w/dsh-subagent-tool-guard",
+  "repositoryUrl": "https://github.com/z11y11w/dsh-subagent-tool-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11792
+}
