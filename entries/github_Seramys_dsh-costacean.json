@@ -1,0 +1,20 @@
+{
+  "id": "github:Seramys/dsh-costacean",
+  "kind": "plugin",
+  "name": "dsh-costacean",
+  "description": "DSH 的成本表：按模型计价，把花费切到工作区/预设/模型/工具/来源/会话 6 个维度，缓存与峰谷单独算账，预算临近变琥珀、超支变红。纯本地，不联网。  Cost meter for DeepSeek Harness: per-model pricing, spend across six cuts (workspace/preset/model/tool/source/session), cache and peak/off-peak savings, soft budgets. Local-only.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Seramys/dsh-costacean",
+  "repositoryUrl": "https://github.com/Seramys/dsh-costacean",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11738
+}
