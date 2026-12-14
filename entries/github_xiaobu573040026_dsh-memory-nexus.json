@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaobu573040026/dsh-memory-nexus",
+  "kind": "plugin",
+  "name": "dsh-memory-nexus",
+  "description": "DSH 插件工具箱：5 个子插件一体（记忆宫殿 / 上下文观测 / 中文思考 / 破甲 / 性能体检）。声明台账隔离：9 组开关覆盖注入面 / 工具面 / HTTP 面 / 热开关，关掉即无痕迹；注入预算仲裁 + 权威分层（政策进系统提示、数据带信封）。零运行时依赖。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaobu573040026/dsh-memory-nexus",
+  "repositoryUrl": "https://github.com/xiaobu573040026/dsh-memory-nexus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11729
+}
