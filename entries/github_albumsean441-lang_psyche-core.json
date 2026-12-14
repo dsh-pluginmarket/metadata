@@ -1,0 +1,20 @@
+{
+  "id": "github:albumsean441-lang/psyche-core",
+  "kind": "plugin",
+  "name": "psyche-core",
+  "description": "PsycheCore 是 DeepSeek Harness（DSH）的长期记忆与会话决策插件。普赛珂能在群聊里按发言人接续话题。你可以追溯一条记忆的出处，查看它为什么被召回，以及回复是否送达。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "albumsean441-lang/psyche-core",
+  "repositoryUrl": "https://github.com/albumsean441-lang/psyche-core",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11460
+}
