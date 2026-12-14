@@ -1,0 +1,20 @@
+{
+  "id": "github:793788ppp-create/ai-group-chat-skill",
+  "kind": "plugin",
+  "name": "ai-group-chat-skill",
+  "description": "Ai群聊",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "793788ppp-create/ai-group-chat-skill",
+  "repositoryUrl": "https://github.com/793788ppp-create/ai-group-chat-skill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11294
+}
