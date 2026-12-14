@@ -1,0 +1,20 @@
+{
+  "id": "github:lcy0121/dsh-plugin-compat-check",
+  "kind": "plugin",
+  "name": "dsh-plugin-compat-check",
+  "description": "检查已安装 DSH 插件与静态升级风险，提供源码依据、覆盖限制、多语言界面、agent 工具、依赖视图、人工复核和本地报告历史。Checks installed DSH plugins and static upgrade risks, with source evidence, coverage limits, multilingual UI, agent tool, dependency views, manual reviews and local report history.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lcy0121/dsh-plugin-compat-check",
+  "repositoryUrl": "https://github.com/lcy0121/dsh-plugin-compat-check",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11818
+}
