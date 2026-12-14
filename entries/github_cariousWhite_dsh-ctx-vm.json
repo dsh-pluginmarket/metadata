@@ -1,0 +1,20 @@
+{
+  "id": "github:cariousWhite/dsh-ctx-vm",
+  "kind": "plugin",
+  "name": "dsh-ctx-vm",
+  "description": "DeepSeek Harness (DSH) 上下文管理插件：无损归档、前缀稳定的四区投影、缓存经济学门控的折页，让长会话不再全价重读。 | Virtual context memory for DSH: lossless CAS archive, prefix-stable 4-zone projection, cache-economy-gated folding.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cariousWhite/dsh-ctx-vm",
+  "repositoryUrl": "https://github.com/cariousWhite/dsh-ctx-vm",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11669
+}
