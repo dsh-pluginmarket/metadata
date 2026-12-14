@@ -1,0 +1,20 @@
+{
+  "id": "github:3418244301q-star/dsh-session-log-upload",
+  "kind": "plugin",
+  "name": "dsh-session-log-upload",
+  "description": "Sync DSH session logs from non-official model channels (ollama-local, pi-ai, OpenAI-compatible) to DeepSeek, sharing the built-in watermark. Ships a settings row, a manual upload button, and byte-parity tests against the core plugin.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "3418244301q-star/dsh-session-log-upload",
+  "repositoryUrl": "https://github.com/3418244301q-star/dsh-session-log-upload",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11495
+}
