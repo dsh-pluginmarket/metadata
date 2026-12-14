@@ -1,0 +1,20 @@
+{
+  "id": "github:tia-forge/dsh-tiaforge",
+  "kind": "plugin",
+  "name": "dsh-tiaforge",
+  "description": "DSH 博途插件：把 DSH 和西门子博途（TIA Portal）连接起来——自带本机网关并注册 48 个工具，读写真实工程、写 SCL 与梯形图（V17–V21），未授权时只读，不用自己编译 Openness server。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tia-forge/dsh-tiaforge",
+  "repositoryUrl": "https://github.com/tia-forge/dsh-tiaforge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11360
+}
