@@ -1,0 +1,20 @@
+{
+  "id": "github:Velestia-star/agent-skill",
+  "kind": "plugin",
+  "name": "agent-skill",
+  "description": "一个自己创建子agent和skill的dsh插件，管理自己的agent团队",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Velestia-star/agent-skill",
+  "repositoryUrl": "https://github.com/Velestia-star/agent-skill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11550
+}
