@@ -1,0 +1,20 @@
+{
+  "id": "github:scarletkc/Hatoba",
+  "kind": "plugin",
+  "name": "Hatoba",
+  "description": "Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "scarletkc/Hatoba",
+  "repositoryUrl": "https://github.com/scarletkc/Hatoba",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11389
+}
