@@ -1,0 +1,20 @@
+{
+  "id": "github:sunclxxx/dsh-scribe",
+  "kind": "plugin",
+  "name": "dsh-scribe",
+  "description": "听译助手 · Live captions, bilingual translation, speaker-aware meeting notes and AI summaries for DeepSeek Harness on Windows.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sunclxxx/dsh-scribe",
+  "repositoryUrl": "https://github.com/sunclxxx/dsh-scribe",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11649
+}
