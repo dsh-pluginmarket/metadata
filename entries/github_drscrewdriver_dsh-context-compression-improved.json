@@ -1,0 +1,20 @@
+{
+  "id": "github:drscrewdriver/dsh-context-compression-improved",
+  "kind": "plugin",
+  "name": "dsh-context-compression-improved",
+  "description": "Improved fork of dsh-context-compression-selector with an orthogonal code-skeleton compression gate",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "drscrewdriver/dsh-context-compression-improved",
+  "repositoryUrl": "https://github.com/drscrewdriver/dsh-context-compression-improved",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11508
+}
