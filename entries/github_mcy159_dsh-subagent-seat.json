@@ -1,0 +1,20 @@
+{
+  "id": "github:mcy159/dsh-subagent-seat",
+  "kind": "plugin",
+  "name": "dsh-subagent-seat",
+  "description": "Per-conversation subagent model + reasoning-effort seat for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mcy159/dsh-subagent-seat",
+  "repositoryUrl": "https://github.com/mcy159/dsh-subagent-seat",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11631
+}
