@@ -1,0 +1,20 @@
+{
+  "id": "github:mashago/dsh-im-cron",
+  "kind": "plugin",
+  "name": "dsh-im-cron",
+  "description": "A DeepSeek Harness (DSH) plugin for dsh-im — adds scheduled notify / script / agent tasks to IM chats",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mashago/dsh-im-cron",
+  "repositoryUrl": "https://github.com/mashago/dsh-im-cron",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11528
+}
