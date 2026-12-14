@@ -1,0 +1,20 @@
+{
+  "id": "github:fengshenx/dsh-leader-agent",
+  "kind": "plugin",
+  "name": "dsh-leader-agent",
+  "description": "一个 Leader 帮你并行开发 10 个 feature：拆卡、派工、盯完成、组织 Review，任务事实落在按项目分组的交付看板。DeepSeek Harness（dsh）的 leader/worker 编排插件。 | Leader/worker orchestration plugin for DeepSeek Harness (dsh): parallel coding agents in isolated worktrees, a delivery board, automatic worker reports and review.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fengshenx/dsh-leader-agent",
+  "repositoryUrl": "https://github.com/fengshenx/dsh-leader-agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11785
+}
