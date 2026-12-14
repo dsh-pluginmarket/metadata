@@ -1,0 +1,20 @@
+{
+  "id": "github:sunclxxx/dsh-select",
+  "kind": "plugin",
+  "name": "dsh-select",
+  "description": "Ultra-lightweight ephemeral Windows global text-selection plugin for DeepSeek Harness (dsh) — translate, explain, and optimize prompts with pixel-art UI, zero history, zero tray/taskbar icons.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sunclxxx/dsh-select",
+  "repositoryUrl": "https://github.com/sunclxxx/dsh-select",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11711
+}
