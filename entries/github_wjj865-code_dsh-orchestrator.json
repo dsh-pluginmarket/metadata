@@ -1,0 +1,20 @@
+{
+  "id": "github:wjj865-code/dsh-orchestrator",
+  "kind": "plugin",
+  "name": "dsh-orchestrator",
+  "description": "DSH 协调插件：主会话拆任务、派子会话、看回报、管台账",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wjj865-code/dsh-orchestrator",
+  "repositoryUrl": "https://github.com/wjj865-code/dsh-orchestrator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11292
+}
