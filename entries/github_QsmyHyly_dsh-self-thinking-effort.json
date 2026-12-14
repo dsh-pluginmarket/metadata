@@ -1,0 +1,20 @@
+{
+  "id": "github:QsmyHyly/dsh-self-thinking-effort",
+  "kind": "plugin",
+  "name": "dsh-self-thinking-effort",
+  "description": "DSH plugin: let the agent set its own thinking effort per conversation, with auto-recovery from missing-thinking errors.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "QsmyHyly/dsh-self-thinking-effort",
+  "repositoryUrl": "https://github.com/QsmyHyly/dsh-self-thinking-effort",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11303
+}
