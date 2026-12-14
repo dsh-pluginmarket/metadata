@@ -1,0 +1,20 @@
+{
+  "id": "github:DarkHummingbird/dsh-plugin-auto-updater",
+  "kind": "plugin",
+  "name": "dsh-plugin-auto-updater",
+  "description": "Low-frequency, release-age-aware automatic updater for third-party DeepSeek Harness plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DarkHummingbird/dsh-plugin-auto-updater",
+  "repositoryUrl": "https://github.com/DarkHummingbird/dsh-plugin-auto-updater",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11386
+}
