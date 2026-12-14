@@ -1,0 +1,20 @@
+{
+  "id": "github:Mrmydon/dsh-guess",
+  "kind": "plugin",
+  "name": "dsh-guess",
+  "description": "Next-message prediction for DeepSeek Harness, inspired by Codex's conversation prediction: a model reads your writing profile and recent context, then shows your likely next message as ghost text. Press Tab to accept.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mrmydon/dsh-guess",
+  "repositoryUrl": "https://github.com/Mrmydon/dsh-guess",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11610
+}
