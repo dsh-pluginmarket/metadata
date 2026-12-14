@@ -1,0 +1,20 @@
+{
+  "id": "github:bardhi-z/dsh-saved-answers",
+  "kind": "plugin",
+  "name": "dsh-saved-answers",
+  "description": "DeepSeek Harness 收藏板插件：划选收藏回复片段 + Markdown 导出",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bardhi-z/dsh-saved-answers",
+  "repositoryUrl": "https://github.com/bardhi-z/dsh-saved-answers",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11775
+}
