@@ -1,0 +1,20 @@
+{
+  "id": "github:TwinJades/dsh-ustc-campus",
+  "kind": "plugin",
+  "name": "dsh-ustc-campus",
+  "description": "不用再在学校各个页面东翻西找了，有了这个插件，对 AI 说句话就行。DSH/词元工坊插件给你自动记录的时间表帮你做报名二课、交作业、预约图书馆、查往期资料等各种事情",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TwinJades/dsh-ustc-campus",
+  "repositoryUrl": "https://github.com/TwinJades/dsh-ustc-campus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11681
+}
