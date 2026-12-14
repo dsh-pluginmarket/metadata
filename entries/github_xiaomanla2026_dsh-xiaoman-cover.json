@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaomanla2026/dsh-xiaoman-cover",
+  "kind": "plugin",
+  "name": "dsh-xiaoman-cover",
+  "description": "小满的歌：DSH 唱歌插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaomanla2026/dsh-xiaoman-cover",
+  "repositoryUrl": "https://github.com/xiaomanla2026/dsh-xiaoman-cover",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11812
+}
