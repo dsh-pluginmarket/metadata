@@ -1,0 +1,20 @@
+{
+  "id": "github:kolezka/self-improvement-loop",
+  "kind": "plugin",
+  "name": "self-improvement-loop",
+  "description": "Turn recurring Claude Code mistakes into reusable skills, hooks, rules and agents. Background learning, human-reviewed changes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kolezka/self-improvement-loop",
+  "repositoryUrl": "https://github.com/kolezka/self-improvement-loop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11853
+}
