@@ -1,0 +1,20 @@
+{
+  "id": "github:omdsh-dev/dsh-supermesh",
+  "kind": "plugin",
+  "name": "dsh-supermesh",
+  "description": "Related DeepSeek Harness project: omdsh-dev/dsh-supermesh",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "omdsh-dev/dsh-supermesh",
+  "repositoryUrl": "https://github.com/omdsh-dev/dsh-supermesh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11663
+}
