@@ -1,0 +1,20 @@
+{
+  "id": "github:agi-fans/oh-my-dsh",
+  "kind": "plugin",
+  "name": "oh-my-dsh",
+  "description": "oh-my-dsh aims to be the best TUI companion for DeepSeek Harness. It brings Harness to the terminal with familiar behavior and interactions, careful visual design, and a focus on making everyday coding feel clear and fluid. Built on the published Harness plugin runtime, it runs as omdsh.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "agi-fans/oh-my-dsh",
+  "repositoryUrl": "https://github.com/agi-fans/oh-my-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11828
+}
