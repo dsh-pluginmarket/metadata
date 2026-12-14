@@ -1,0 +1,20 @@
+{
+  "id": "github:mznxbcvsdc/dsh-quick-screenshot",
+  "kind": "plugin",
+  "name": "dsh-quick-screenshot",
+  "description": "DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mznxbcvsdc/dsh-quick-screenshot",
+  "repositoryUrl": "https://github.com/mznxbcvsdc/dsh-quick-screenshot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11596
+}
