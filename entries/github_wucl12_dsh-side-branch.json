@@ -1,0 +1,20 @@
+{
+  "id": "github:wucl12/dsh-side-branch",
+  "kind": "plugin",
+  "name": "dsh-side-branch",
+  "description": "Related DeepSeek Harness project: wucl12/dsh-side-branch",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wucl12/dsh-side-branch",
+  "repositoryUrl": "https://github.com/wucl12/dsh-side-branch",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11755
+}
