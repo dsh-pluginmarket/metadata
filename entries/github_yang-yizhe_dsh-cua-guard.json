@@ -1,0 +1,20 @@
+{
+  "id": "github:yang-yizhe/dsh-cua-guard",
+  "kind": "plugin",
+  "name": "dsh-cua-guard",
+  "description": "Safety middleware for DeepSeek Harness Computer Use: policy gates, tiered desktop mutex, held-input watchdog, and redacted audit reports.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yang-yizhe/dsh-cua-guard",
+  "repositoryUrl": "https://github.com/yang-yizhe/dsh-cua-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11451
+}
