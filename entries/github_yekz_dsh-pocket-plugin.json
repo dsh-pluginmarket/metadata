@@ -1,0 +1,20 @@
+{
+  "id": "github:yekz/dsh-pocket-plugin",
+  "kind": "plugin",
+  "name": "dsh-pocket-plugin",
+  "description": "DSH Pocket: DSH host plugin, settings page and local proxy. 给手机访问开一道本机入口：密码与限速、局域网与公网入口、移动端样式适配。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yekz/dsh-pocket-plugin",
+  "repositoryUrl": "https://github.com/yekz/dsh-pocket-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11833
+}
