@@ -1,0 +1,20 @@
+{
+  "id": "github:iasiv5/dsh-skip-browser-auth",
+  "kind": "plugin",
+  "name": "dsh-skip-browser-auth",
+  "description": "DSH 插件：（Web Profile 专用）自动跳过 BrowserAuth，访问 Web 地址即可直接使用，无需每次复制启动 URL 中的随机 Token 到浏览器 · @iasiv5/dsh-skip-browser-auth",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "iasiv5/dsh-skip-browser-auth",
+  "repositoryUrl": "https://github.com/iasiv5/dsh-skip-browser-auth",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11749
+}
