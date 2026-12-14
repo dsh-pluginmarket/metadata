@@ -1,0 +1,20 @@
+{
+  "id": "github:woniuniuniu/dsh-media-desk",
+  "kind": "plugin",
+  "name": "dsh-media-desk",
+  "description": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "woniuniuniu/dsh-media-desk",
+  "repositoryUrl": "https://github.com/woniuniuniu/dsh-media-desk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11553
+}
