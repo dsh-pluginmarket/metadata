@@ -1,0 +1,20 @@
+{
+  "id": "github:orangeofcarl0-sys/dsh-win-computer-use",
+  "kind": "plugin",
+  "name": "dsh-win-computer-use",
+  "description": "Windows-first Computer Use for DeepSeek Harness：深度 Win32/WinUI/UIA 工程 + 零审批投递升级；默认 2 个稳定工具，20 个桌面工具经 dispatcher 路由。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "orangeofcarl0-sys/dsh-win-computer-use",
+  "repositoryUrl": "https://github.com/orangeofcarl0-sys/dsh-win-computer-use",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11372
+}
