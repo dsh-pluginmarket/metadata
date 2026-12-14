@@ -1,0 +1,20 @@
+{
+  "id": "github:spartawhy117/dsh-token-dash",
+  "kind": "plugin",
+  "name": "dsh-token-dash",
+  "description": "DSH Token 与费用看板：8 家供应商开箱即用，按供应商查看预算、订阅配额（GLM / Kimi / OpenCode Go / Command Code）与账户余额；Pill、浮层、整页三处呈现费用与真实 Tokens、缓存命中率与用量趋势，成本趋势双币种双轴；可导出 / 导入本地 JSON 备份。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "spartawhy117/dsh-token-dash",
+  "repositoryUrl": "https://github.com/spartawhy117/dsh-token-dash",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11624
+}
