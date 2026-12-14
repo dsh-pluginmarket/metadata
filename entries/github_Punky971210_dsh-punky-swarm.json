@@ -1,0 +1,20 @@
+{
+  "id": "github:Punky971210/dsh-punky-swarm",
+  "kind": "plugin",
+  "name": "dsh-punky-swarm",
+  "description": "Engine-enforced guardrails for DeepSeek Harness agent swarms: quality gates reject half-done work, crash-safe checkpoints resume in place — keeps AI teams from breaking, not just running.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Punky971210/dsh-punky-swarm",
+  "repositoryUrl": "https://github.com/Punky971210/dsh-punky-swarm",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11781
+}
