@@ -1,0 +1,20 @@
+{
+  "id": "github:HakureiMonika/dsh-better-tips",
+  "kind": "plugin",
+  "name": "dsh-better-tips",
+  "description": "更好的DSH报错提示与自动重试 | Better DSH error messages and automatic retries",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HakureiMonika/dsh-better-tips",
+  "repositoryUrl": "https://github.com/HakureiMonika/dsh-better-tips",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11394
+}
