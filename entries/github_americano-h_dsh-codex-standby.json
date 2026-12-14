@@ -1,0 +1,20 @@
+{
+  "id": "github:americano-h/dsh-codex-standby",
+  "kind": "plugin",
+  "name": "dsh-codex-standby",
+  "description": "Delegate with context; Continuable Codex Subagents; DSH original interaction",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "americano-h/dsh-codex-standby",
+  "repositoryUrl": "https://github.com/americano-h/dsh-codex-standby",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11412
+}
