@@ -1,0 +1,20 @@
+{
+  "id": "github:ffyfox/dsh-desktop-linux",
+  "kind": "plugin",
+  "name": "dsh-desktop-linux",
+  "description": "将官方 DeepSeek Harness 桌面端打包移植到 Linux：AppImage、deb、rpm 和 Arch PKGBUILD，并通过一套补丁系列从上游源码构建。Ports the official DeepSeek Harness desktop packaging to Linux: AppImage, deb, rpm and an Arch PKGBUILD, built from upstream sources through a patch series.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ffyfox/dsh-desktop-linux",
+  "repositoryUrl": "https://github.com/ffyfox/dsh-desktop-linux",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11384
+}
