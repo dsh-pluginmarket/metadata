@@ -1,0 +1,20 @@
+{
+  "id": "github:plastic-labs/honcho",
+  "kind": "plugin",
+  "name": "honcho",
+  "description": "Memory library for building stateful agents",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "plastic-labs/honcho",
+  "repositoryUrl": "https://github.com/plastic-labs/honcho",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11651
+}
