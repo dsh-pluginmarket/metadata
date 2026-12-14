@@ -1,0 +1,20 @@
+{
+  "id": "github:Rad-Weed/DSH-UI-Beautify",
+  "kind": "plugin",
+  "name": "DSH-UI-Beautify",
+  "description": "DSH界面美化 · DSH UI Beautify —— 用于 DSH 的桌面壁纸 + 毛玻璃美化插件（零布局侵入、可逐字节回滚、自带诊断面板）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Rad-Weed/DSH-UI-Beautify",
+  "repositoryUrl": "https://github.com/Rad-Weed/DSH-UI-Beautify",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11315
+}
