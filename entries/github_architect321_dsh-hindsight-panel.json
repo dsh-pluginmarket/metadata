@@ -1,0 +1,20 @@
+{
+  "id": "github:architect321/dsh-hindsight-panel",
+  "kind": "plugin",
+  "name": "dsh-hindsight-panel",
+  "description": "DSH 插件：Hindsight 记忆视图（只读查看记忆库/页面/文档，并处理异步整理任务）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "architect321/dsh-hindsight-panel",
+  "repositoryUrl": "https://github.com/architect321/dsh-hindsight-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11382
+}
