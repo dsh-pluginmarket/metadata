@@ -1,0 +1,20 @@
+{
+  "id": "github:linkkokik/dsh-sidebar-lag-fix",
+  "kind": "plugin",
+  "name": "dsh-sidebar-lag-fix",
+  "description": "解决了打开侧边栏略微卡顿的问题",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "linkkokik/dsh-sidebar-lag-fix",
+  "repositoryUrl": "https://github.com/linkkokik/dsh-sidebar-lag-fix",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11836
+}
