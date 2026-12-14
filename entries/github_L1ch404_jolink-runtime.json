@@ -1,0 +1,20 @@
+{
+  "id": "github:L1ch404/jolink-runtime",
+  "kind": "plugin",
+  "name": "jolink-runtime",
+  "description": "Helps AI coding agents start your Java app and rerun tests faster after code changes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "L1ch404/jolink-runtime",
+  "repositoryUrl": "https://github.com/L1ch404/jolink-runtime",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11747
+}
