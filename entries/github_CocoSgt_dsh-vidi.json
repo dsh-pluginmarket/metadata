@@ -1,0 +1,20 @@
+{
+  "id": "github:CocoSgt/dsh-vidi",
+  "kind": "plugin",
+  "name": "dsh-vidi",
+  "description": "Vidi 视频 — a video tool for DeepSeek Harness: live streams, videos and podcasts with real-time subtitles in any language, clips, downloads and restreaming to Chinese and global platforms.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "CocoSgt/dsh-vidi",
+  "repositoryUrl": "https://github.com/CocoSgt/dsh-vidi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11529
+}
