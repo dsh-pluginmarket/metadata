@@ -1,0 +1,20 @@
+{
+  "id": "github:Limbo-137/dsh-typst-preview",
+  "kind": "plugin",
+  "name": "dsh-typst-preview",
+  "description": "Live Typst preview in the DeepSeek Harness Web UI's native right Sidebar, rendered by a per-file tinymist preview server proxied over the app origin.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Limbo-137/dsh-typst-preview",
+  "repositoryUrl": "https://github.com/Limbo-137/dsh-typst-preview",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11311
+}
