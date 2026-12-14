@@ -1,0 +1,20 @@
+{
+  "id": "github:KuaaMU/dsh-swarm-antigravity",
+  "kind": "plugin",
+  "name": "dsh-swarm-antigravity",
+  "description": "Antigravity-parity /swarm for DeepSeek Harness: coordinator, threads & tasks, verifiers, shared message board, and a four-tab Swarm UI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KuaaMU/dsh-swarm-antigravity",
+  "repositoryUrl": "https://github.com/KuaaMU/dsh-swarm-antigravity",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11562
+}
