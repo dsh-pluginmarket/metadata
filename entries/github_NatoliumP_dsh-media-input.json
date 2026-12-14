@@ -1,0 +1,20 @@
+{
+  "id": "github:NatoliumP/dsh-media-input",
+  "kind": "plugin",
+  "name": "dsh-media-input",
+  "description": "Direct audio and video input for DeepSeek Harness multimodal GPT and Gemini routes",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "NatoliumP/dsh-media-input",
+  "repositoryUrl": "https://github.com/NatoliumP/dsh-media-input",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11736
+}
