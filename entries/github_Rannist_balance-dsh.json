@@ -1,0 +1,20 @@
+{
+  "id": "github:Rannist/balance-dsh",
+  "kind": "plugin",
+  "name": "balance-dsh",
+  "description": "DSH 插件：显示 DeepSeek 账户余额 + 会话 token/费用，含高峰/空闲计费",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Rannist/balance-dsh",
+  "repositoryUrl": "https://github.com/Rannist/balance-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11479
+}
