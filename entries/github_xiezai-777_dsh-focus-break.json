@@ -1,0 +1,20 @@
+{
+  "id": "github:xiezai-777/dsh-focus-break",
+  "kind": "plugin",
+  "name": "dsh-focus-break",
+  "description": "帮助你在DSH中vibecoding时及时放松休息的插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiezai-777/dsh-focus-break",
+  "repositoryUrl": "https://github.com/xiezai-777/dsh-focus-break",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11546
+}
