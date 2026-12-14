@@ -1,0 +1,20 @@
+{
+  "id": "github:Johnly1986/AmberFlow",
+  "kind": "plugin",
+  "name": "AmberFlow",
+  "description": "冻结计划的自动化中间件（TypeScript / Node ≥ 22.6）：LLM 只规划一次，执行由本地规则与决策模型逐步完成，演示一次后既可端侧执行。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Johnly1986/AmberFlow",
+  "repositoryUrl": "https://github.com/Johnly1986/AmberFlow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11864
+}
