@@ -1,0 +1,20 @@
+{
+  "id": "github:vb2250158/dsh-subagent-output-sanitizer",
+  "kind": "plugin",
+  "name": "dsh-subagent-output-sanitizer",
+  "description": "Open-source DSH plugin: dsh-subagent-output-sanitizer",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vb2250158/dsh-subagent-output-sanitizer",
+  "repositoryUrl": "https://github.com/vb2250158/dsh-subagent-output-sanitizer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11314
+}
