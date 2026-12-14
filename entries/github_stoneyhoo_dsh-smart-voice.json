@@ -1,0 +1,20 @@
+{
+  "id": "github:stoneyhoo/dsh-smart-voice",
+  "kind": "plugin",
+  "name": "dsh-smart-voice",
+  "description": "DSH 常开语音助手：免唤醒对话、声纹过滤、任务实时播报、语音下令",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "stoneyhoo/dsh-smart-voice",
+  "repositoryUrl": "https://github.com/stoneyhoo/dsh-smart-voice",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11430
+}
