@@ -1,0 +1,20 @@
+{
+  "id": "github:FrozMN/dsh-session-adopt",
+  "kind": "plugin",
+  "name": "dsh-session-adopt",
+  "description": "DeepSeek Harness plugin: adopts sessions created outside the running window and imports sessions from other local agent harnesses (pi) as native DSH sessions in matching or new Workspaces.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "FrozMN/dsh-session-adopt",
+  "repositoryUrl": "https://github.com/FrozMN/dsh-session-adopt",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11434
+}
