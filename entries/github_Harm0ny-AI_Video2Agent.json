@@ -1,0 +1,20 @@
+{
+  "id": "github:Harm0ny-AI/Video2Agent",
+  "kind": "plugin",
+  "name": "Video2Agent",
+  "description": "Local-first video search & frame-verified understanding for any AI agent (MCP, DSH plugin, CLI) — YouTube, Bilibili, Douyin & local recordings (~99% fewer tokens).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Harm0ny-AI/Video2Agent",
+  "repositoryUrl": "https://github.com/Harm0ny-AI/Video2Agent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11671
+}
