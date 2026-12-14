@@ -1,0 +1,20 @@
+{
+  "id": "github:hugefiver/dsmm",
+  "kind": "plugin",
+  "name": "dsmm",
+  "description": "Native Deepwork roles, routing, profiles, and permission controls for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hugefiver/dsmm",
+  "repositoryUrl": "https://github.com/hugefiver/dsmm",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11605
+}
