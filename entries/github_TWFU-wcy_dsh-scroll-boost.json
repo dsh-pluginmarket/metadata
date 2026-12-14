@@ -1,0 +1,20 @@
+{
+  "id": "github:TWFU-wcy/dsh-scroll-boost",
+  "kind": "plugin",
+  "name": "dsh-scroll-boost",
+  "description": "Client-side scroll performance booster for the DeepSeek Harness Web GUI: offscreen row skipping, compositor hints, idle scanning, first-paint fast pass — no visual changes, no plugin removals.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TWFU-wcy/dsh-scroll-boost",
+  "repositoryUrl": "https://github.com/TWFU-wcy/dsh-scroll-boost",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11789
+}
