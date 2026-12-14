@@ -1,0 +1,20 @@
+{
+  "id": "github:BinaryTape/LittlePress",
+  "kind": "plugin",
+  "name": "LittlePress",
+  "description": "Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "BinaryTape/LittlePress",
+  "repositoryUrl": "https://github.com/BinaryTape/LittlePress",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11840
+}
