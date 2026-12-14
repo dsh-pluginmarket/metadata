@@ -1,0 +1,20 @@
+{
+  "id": "github:tachec/dsh-mcp-manage",
+  "kind": "plugin",
+  "name": "dsh-mcp-manage",
+  "description": "在 DeepSeek Harness（dsh）里集中管理所有 MCP 服务器：新增、修改、删除、查看、热启停、探测、重启，一个页面搞定。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tachec/dsh-mcp-manage",
+  "repositoryUrl": "https://github.com/tachec/dsh-mcp-manage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11578
+}
