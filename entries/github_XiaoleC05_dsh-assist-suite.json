@@ -1,0 +1,20 @@
+{
+  "id": "github:XiaoleC05/dsh-assist-suite",
+  "kind": "plugin",
+  "name": "dsh-assist-suite",
+  "description": "DeepSeek Harness 对话助手：长期记忆、输入增强与 15 种表达风格，一个插件一个安装项。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "XiaoleC05/dsh-assist-suite",
+  "repositoryUrl": "https://github.com/XiaoleC05/dsh-assist-suite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11374
+}
