@@ -1,0 +1,20 @@
+{
+  "id": "github:langyo/dsh-mobile-upgrade",
+  "kind": "plugin",
+  "name": "dsh-mobile-upgrade",
+  "description": "Mobile UI fixes for the DeepSeek Harness web profile: composer upload, restart row, narrow drawer and tabs, and a full-width model menu.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "langyo/dsh-mobile-upgrade",
+  "repositoryUrl": "https://github.com/langyo/dsh-mobile-upgrade",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11537
+}
