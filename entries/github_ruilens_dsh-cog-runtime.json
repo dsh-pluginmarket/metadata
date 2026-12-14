@@ -1,0 +1,20 @@
+{
+  "id": "github:ruilens/dsh-cog-runtime",
+  "kind": "plugin",
+  "name": "dsh-cog-runtime",
+  "description": "Cognitive runtime for DSH: task graph, evidence ledger, decision log. Refuses completion without verifiable evidence.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ruilens/dsh-cog-runtime",
+  "repositoryUrl": "https://github.com/ruilens/dsh-cog-runtime",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11398
+}
