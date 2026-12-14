@@ -1,0 +1,20 @@
+{
+  "id": "github:DevTarlow/dsh-background-swapper",
+  "kind": "plugin",
+  "name": "dsh-background-swapper",
+  "description": "A DeepSeek Harness plugin that sets a photo as the harness background.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DevTarlow/dsh-background-swapper",
+  "repositoryUrl": "https://github.com/DevTarlow/dsh-background-swapper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11832
+}
