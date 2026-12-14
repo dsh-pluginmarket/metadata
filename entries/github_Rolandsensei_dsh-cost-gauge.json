@@ -1,0 +1,20 @@
+{
+  "id": "github:Rolandsensei/dsh-cost-gauge",
+  "kind": "plugin",
+  "name": "dsh-cost-gauge",
+  "description": "Live credit spend under the DSH composer: next-request estimate, current turn and session total, priced with DeepSeek peak/off-peak tariffs. No network, no credentials. · 输入框下方的实时花费条",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Rolandsensei/dsh-cost-gauge",
+  "repositoryUrl": "https://github.com/Rolandsensei/dsh-cost-gauge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11630
+}
