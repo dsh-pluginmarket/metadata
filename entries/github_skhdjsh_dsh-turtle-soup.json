@@ -1,0 +1,20 @@
+{
+  "id": "github:skhdjsh/dsh-turtle-soup",
+  "kind": "plugin",
+  "name": "dsh-turtle-soup",
+  "description": "这是一个用于游玩海龟汤的插件，支持上传题目到题库、分类、打分、难度评级等。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "skhdjsh/dsh-turtle-soup",
+  "repositoryUrl": "https://github.com/skhdjsh/dsh-turtle-soup",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11302
+}
