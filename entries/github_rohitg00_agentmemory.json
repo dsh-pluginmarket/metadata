@@ -1,0 +1,20 @@
+{
+  "id": "github:rohitg00/agentmemory",
+  "kind": "plugin",
+  "name": "agentmemory",
+  "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rohitg00/agentmemory",
+  "repositoryUrl": "https://github.com/rohitg00/agentmemory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11357
+}
