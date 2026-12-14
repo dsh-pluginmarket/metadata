@@ -1,0 +1,20 @@
+{
+  "id": "github:chunnim1/dsh-blogger-persona",
+  "kind": "plugin",
+  "name": "dsh-blogger-persona",
+  "description": "DSH bundle plugin that ships the blogger-persona skill: scrape a blogger's posts (X via Firefox/Selenium, other platforms via ego browser), transcribe audio/video, and produce a persona/character card.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chunnim1/dsh-blogger-persona",
+  "repositoryUrl": "https://github.com/chunnim1/dsh-blogger-persona",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11702
+}
