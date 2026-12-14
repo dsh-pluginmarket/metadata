@@ -1,0 +1,20 @@
+{
+  "id": "github:yhPrime/dsh-Engram",
+  "kind": "plugin",
+  "name": "dsh-Engram",
+  "description": "Engram（记忆痕迹）：带时效治理与标签分类的经验/技能引擎 + 经验库控制台，一个标准 DSH 插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yhPrime/dsh-Engram",
+  "repositoryUrl": "https://github.com/yhPrime/dsh-Engram",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11801
+}
