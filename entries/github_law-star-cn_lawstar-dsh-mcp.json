@@ -1,0 +1,20 @@
+{
+  "id": "github:law-star-cn/lawstar-dsh-mcp",
+  "kind": "plugin",
+  "name": "lawstar-dsh-mcp",
+  "description": "DeepSeek Harness plugin for LawStar MCP (legal-data): one-click API Key connect",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "law-star-cn/lawstar-dsh-mcp",
+  "repositoryUrl": "https://github.com/law-star-cn/lawstar-dsh-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11855
+}
