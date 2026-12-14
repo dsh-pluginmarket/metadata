@@ -1,0 +1,20 @@
+{
+  "id": "github:XiaoleC05/dsh-game-sim",
+  "kind": "plugin",
+  "name": "dsh-game-sim",
+  "description": "多角色博弈推演：轮流最优响应 + 可插拔 LLM 通道，离线可用",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "XiaoleC05/dsh-game-sim",
+  "repositoryUrl": "https://github.com/XiaoleC05/dsh-game-sim",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11375
+}
