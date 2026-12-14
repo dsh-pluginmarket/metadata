@@ -1,0 +1,20 @@
+{
+  "id": "github:Seramys/dshq",
+  "kind": "plugin",
+  "name": "dshq",
+  "description": "为 DeepSeek Harness (DSH) 插件打造的质量门禁与认证平台：真实卸载、effect 泄漏、生命周期、HMR、跨版本矩阵、质量分、徽章、CI 门禁与 registry。能启动 ≠ 能卸载。| Quality gates & certification for DeepSeek Harness (DSH) plugins: real unload, effect leaks, lifecycle, HMR, cross-version matrix, score, badge, CI gate and registry. It boots ≠ it unloads cleanly.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Seramys/dshq",
+  "repositoryUrl": "https://github.com/Seramys/dshq",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11552
+}
