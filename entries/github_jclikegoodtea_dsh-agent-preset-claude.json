@@ -1,0 +1,20 @@
+{
+  "id": "github:jclikegoodtea/dsh-agent-preset-claude",
+  "kind": "plugin",
+  "name": "dsh-agent-preset-claude",
+  "description": "Two Claude behaviour presets for DeepSeek Harness: Claude-Std-lite and Claude-PTC-lite",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jclikegoodtea/dsh-agent-preset-claude",
+  "repositoryUrl": "https://github.com/jclikegoodtea/dsh-agent-preset-claude",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11494
+}
