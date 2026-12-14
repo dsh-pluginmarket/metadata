@@ -1,0 +1,20 @@
+{
+  "id": "github:WilShi/dsh-syspulse",
+  "kind": "plugin",
+  "name": "dsh-syspulse",
+  "description": "Argus Windows task manager integration for DeepSeek Harness: in-DSH system panel, agent diagnostics via official Argus MCP, confirmation-gated operations",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WilShi/dsh-syspulse",
+  "repositoryUrl": "https://github.com/WilShi/dsh-syspulse",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11410
+}
