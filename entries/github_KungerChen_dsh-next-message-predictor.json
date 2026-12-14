@@ -1,0 +1,20 @@
+{
+  "id": "github:KungerChen/dsh-next-message-predictor",
+  "kind": "plugin",
+  "name": "dsh-next-message-predictor",
+  "description": "DeepSeek Harness 下一条消息预测插件：启用后默认直接预览，聚焦后按 Tab 填入草稿，支持会话暂停，不自动发送。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KungerChen/dsh-next-message-predictor",
+  "repositoryUrl": "https://github.com/KungerChen/dsh-next-message-predictor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11405
+}
