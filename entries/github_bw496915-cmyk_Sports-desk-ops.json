@@ -1,0 +1,20 @@
+{
+  "id": "github:bw496915-cmyk/Sports-desk-ops",
+  "kind": "plugin",
+  "name": "Sports-desk-ops",
+  "description": "Related DeepSeek Harness project: bw496915-cmyk/Sports-desk-ops",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bw496915-cmyk/Sports-desk-ops",
+  "repositoryUrl": "https://github.com/bw496915-cmyk/Sports-desk-ops",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11449
+}
