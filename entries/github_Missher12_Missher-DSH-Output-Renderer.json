@@ -1,0 +1,20 @@
+{
+  "id": "github:Missher12/Missher-DSH-Output-Renderer",
+  "kind": "plugin",
+  "name": "Missher-DSH-Output-Renderer",
+  "description": "Independent Missher plugin: current source, installable bundle and documentation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Missher12/Missher-DSH-Output-Renderer",
+  "repositoryUrl": "https://github.com/Missher12/Missher-DSH-Output-Renderer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11344
+}
