@@ -1,0 +1,20 @@
+{
+  "id": "github:MUMU-DADA/dsh-cot-translate",
+  "kind": "plugin",
+  "name": "dsh-cot-translate",
+  "description": "DSH 思维链/推理翻译插件：把 reasoning 实时翻译成中文，本地模型优先，原文与上下文不变 | Display-layer reasoning translation for DeepSeek Harness, local-first, 9 UI languages",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MUMU-DADA/dsh-cot-translate",
+  "repositoryUrl": "https://github.com/MUMU-DADA/dsh-cot-translate",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11667
+}
