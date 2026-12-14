@@ -1,0 +1,20 @@
+{
+  "id": "github:Sonder-frmc/dialogue-collaboration",
+  "kind": "plugin",
+  "name": "dialogue-collaboration",
+  "description": "Dialogue Collaboration (work-group): a DSH plugin that turns a workspace into an opt-in group with member DMs, meetings, and shared records",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Sonder-frmc/dialogue-collaboration",
+  "repositoryUrl": "https://github.com/Sonder-frmc/dialogue-collaboration",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11727
+}
