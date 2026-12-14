@@ -1,0 +1,20 @@
+{
+  "id": "github:ATH-IKI/dsh-market-es",
+  "kind": "plugin",
+  "name": "dsh-market-es",
+  "description": "Spanish-language storefront for the DSH community catalog: sidebar entry and Plugins-page tab with machine-translated descriptions, Spanish categories and security warnings, search in Spanish, one-click install.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ATH-IKI/dsh-market-es",
+  "repositoryUrl": "https://github.com/ATH-IKI/dsh-market-es",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11445
+}
