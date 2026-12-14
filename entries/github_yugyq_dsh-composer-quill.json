@@ -1,0 +1,20 @@
+{
+  "id": "github:yugyq/dsh-composer-quill",
+  "kind": "plugin",
+  "name": "dsh-composer-quill",
+  "description": "续笔 · DeepSeek Harness 输入框助手。停顿时用灰字补写，回合结束后给出下一句，也支持草稿改写和历史续写。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yugyq/dsh-composer-quill",
+  "repositoryUrl": "https://github.com/yugyq/dsh-composer-quill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11328
+}
