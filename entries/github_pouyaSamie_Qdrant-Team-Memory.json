@@ -1,0 +1,20 @@
+{
+  "id": "github:pouyaSamie/Qdrant-Team-Memory",
+  "kind": "plugin",
+  "name": "Qdrant-Team-Memory",
+  "description": "Qdrant-backed plugins that give Codex, Antigravity, and DeepSeek Harness shared project memory and semantic code search across sessions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pouyaSamie/Qdrant-Team-Memory",
+  "repositoryUrl": "https://github.com/pouyaSamie/Qdrant-Team-Memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11400
+}
