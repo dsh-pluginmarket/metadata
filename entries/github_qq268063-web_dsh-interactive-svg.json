@@ -1,0 +1,20 @@
+{
+  "id": "github:qq268063-web/dsh-interactive-svg",
+  "kind": "plugin",
+  "name": "dsh-interactive-svg",
+  "description": "Interactive SVG explainers for diagram questions in DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qq268063-web/dsh-interactive-svg",
+  "repositoryUrl": "https://github.com/qq268063-web/dsh-interactive-svg",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11340
+}
