@@ -1,0 +1,20 @@
+{
+  "id": "github:LeeKai233/dsh-whale-picks",
+  "kind": "plugin",
+  "name": "dsh-whale-picks",
+  "description": "🐳 鲸选 dsh-whale-picks — 敢装，值得装：有品味的 DeepSeek Harness 插件精品商店（创始人亲测 + 安全体检 + 四维评分）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LeeKai233/dsh-whale-picks",
+  "repositoryUrl": "https://github.com/LeeKai233/dsh-whale-picks",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11598
+}
