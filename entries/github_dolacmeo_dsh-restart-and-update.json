@@ -1,0 +1,20 @@
+{
+  "id": "github:dolacmeo/dsh-restart-and-update",
+  "kind": "plugin",
+  "name": "dsh-restart-and-update",
+  "description": "Restart DeepSeek Harness and update its plugins from the sidebar: a relaunch that survives the Windows console trap, version-aware plugin updates, and a market entry point.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dolacmeo/dsh-restart-and-update",
+  "repositoryUrl": "https://github.com/dolacmeo/dsh-restart-and-update",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11759
+}
