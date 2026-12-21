@@ -1,0 +1,20 @@
+{
+  "id": "github:sherlockrambo/Wee-DSH-Plugins",
+  "kind": "plugin",
+  "name": "Wee-DSH-Plugins",
+  "description": "Wee · DeepSeek Harness 独立插件集合 | Prompt Refine 提示词优化",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sherlockrambo/Wee-DSH-Plugins",
+  "repositoryUrl": "https://github.com/sherlockrambo/Wee-DSH-Plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12262
+}
