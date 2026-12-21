@@ -1,0 +1,20 @@
+{
+  "id": "github:miorin-chan/dsh-dictation-refine",
+  "kind": "plugin",
+  "name": "dsh-dictation-refine",
+  "description": "Refine dictated drafts with glossary terms; automatic cleanup works only with Qwen, while manual refinement works for any draft.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miorin-chan/dsh-dictation-refine",
+  "repositoryUrl": "https://github.com/miorin-chan/dsh-dictation-refine",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12142
+}
