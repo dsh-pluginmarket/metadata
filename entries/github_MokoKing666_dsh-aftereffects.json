@@ -1,0 +1,20 @@
+{
+  "id": "github:MokoKing666/dsh-aftereffects",
+  "kind": "plugin",
+  "name": "dsh-aftereffects",
+  "description": "Drive Adobe After Effects 25-27 from DeepSeek Harness (24 tools + CLI-Anything): ParametricMesh 3D, IBL lights, variable fonts, masks/track mattes, 55+ effects, plugin inspection, ImageBlock previews, aerender MFR, FFmpeg/FFprobe pipelines & Four-Gate checkpoints.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MokoKing666/dsh-aftereffects",
+  "repositoryUrl": "https://github.com/MokoKing666/dsh-aftereffects",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12420
+}
