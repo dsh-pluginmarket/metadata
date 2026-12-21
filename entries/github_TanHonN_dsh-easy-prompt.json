@@ -1,0 +1,20 @@
+{
+  "id": "github:TanHonN/dsh-easy-prompt",
+  "kind": "plugin",
+  "name": "dsh-easy-prompt",
+  "description": "DSH 提示词增强插件 · An independently maintained prompt improvement plugin for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TanHonN/dsh-easy-prompt",
+  "repositoryUrl": "https://github.com/TanHonN/dsh-easy-prompt",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12285
+}
