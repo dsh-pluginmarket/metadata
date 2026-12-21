@@ -1,0 +1,20 @@
+{
+  "id": "github:alessio-ds/dsh-round-driver",
+  "kind": "plugin",
+  "name": "dsh-round-driver",
+  "description": "Event-driven session round chaining for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "alessio-ds/dsh-round-driver",
+  "repositoryUrl": "https://github.com/alessio-ds/dsh-round-driver",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12205
+}
