@@ -1,0 +1,20 @@
+{
+  "id": "github:ZekaiShi/Orivii",
+  "kind": "plugin",
+  "name": "Orivii",
+  "description": "An expressive personal assistant for DeepSeek Harness: conversations, memory, reminders and background work",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ZekaiShi/Orivii",
+  "repositoryUrl": "https://github.com/ZekaiShi/Orivii",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12118
+}
