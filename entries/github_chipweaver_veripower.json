@@ -1,0 +1,20 @@
+{
+  "id": "github:chipweaver/veripower",
+  "kind": "plugin",
+  "name": "veripower",
+  "description": "Give your coding agent a workflow for chip front-end design and verification.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chipweaver/veripower",
+  "repositoryUrl": "https://github.com/chipweaver/veripower",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12355
+}
