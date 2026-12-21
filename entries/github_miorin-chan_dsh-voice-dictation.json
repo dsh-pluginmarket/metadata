@@ -1,0 +1,20 @@
+{
+  "id": "github:miorin-chan/dsh-voice-dictation",
+  "kind": "plugin",
+  "name": "dsh-voice-dictation",
+  "description": "Shared browser microphone capture, remote.speech runtime bridge, and cursor-aware draft insertion for DeepSeek Harness plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miorin-chan/dsh-voice-dictation",
+  "repositoryUrl": "https://github.com/miorin-chan/dsh-voice-dictation",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12187
+}
