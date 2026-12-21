@@ -1,0 +1,20 @@
+{
+  "id": "github:mwk719/dsh-file-share",
+  "kind": "plugin",
+  "name": "dsh-file-share",
+  "description": "dsh-file-share",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mwk719/dsh-file-share",
+  "repositoryUrl": "https://github.com/mwk719/dsh-file-share",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12145
+}
