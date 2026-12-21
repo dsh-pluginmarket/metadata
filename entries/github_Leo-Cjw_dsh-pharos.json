@@ -1,0 +1,20 @@
+{
+  "id": "github:Leo-Cjw/dsh-pharos",
+  "kind": "plugin",
+  "name": "dsh-pharos",
+  "description": "Related DeepSeek Harness project: Leo-Cjw/dsh-pharos",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Leo-Cjw/dsh-pharos",
+  "repositoryUrl": "https://github.com/Leo-Cjw/dsh-pharos",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12465
+}
