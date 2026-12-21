@@ -1,0 +1,20 @@
+{
+  "id": "github:crazy3water/dsh-agent-brain",
+  "kind": "plugin",
+  "name": "dsh-agent-brain",
+  "description": "A brain you own: identity in a file on your disk, injected into every session bound to it.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "crazy3water/dsh-agent-brain",
+  "repositoryUrl": "https://github.com/crazy3water/dsh-agent-brain",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12227
+}
