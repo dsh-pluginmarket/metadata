@@ -1,0 +1,20 @@
+{
+  "id": "github:LeoGoat2004/dsh-memorax-qq-bridge",
+  "kind": "plugin",
+  "name": "dsh-memorax-qq-bridge",
+  "description": "A DeepSeek Harness plugin that binds each QQ group served by dsh-qqbot to its own MemoraX project through a project-scoped API key.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LeoGoat2004/dsh-memorax-qq-bridge",
+  "repositoryUrl": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12489
+}
