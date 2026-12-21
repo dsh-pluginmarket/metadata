@@ -1,0 +1,20 @@
+{
+  "id": "github:lcestou/dsh-oh-my-claude",
+  "kind": "plugin",
+  "name": "dsh-oh-my-claude",
+  "description": "Claude Code for dsh (DeepSeek Harness): runs your logged-in Claude Code CLI as a model provider, with live models, session resume, approvals, rewind, memory and remote SSH workspaces",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lcestou/dsh-oh-my-claude",
+  "repositoryUrl": "https://github.com/lcestou/dsh-oh-my-claude",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12294
+}
