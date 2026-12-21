@@ -1,0 +1,20 @@
+{
+  "id": "github:wangkang183/dsh-detective-rpg",
+  "kind": "plugin",
+  "name": "dsh-detective-rpg",
+  "description": "Related DeepSeek Harness project: wangkang183/dsh-detective-rpg",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wangkang183/dsh-detective-rpg",
+  "repositoryUrl": "https://github.com/wangkang183/dsh-detective-rpg",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12299
+}
