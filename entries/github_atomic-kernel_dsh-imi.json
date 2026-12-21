@@ -1,0 +1,20 @@
+{
+  "id": "github:atomic-kernel/dsh-imi",
+  "kind": "plugin",
+  "name": "dsh-imi",
+  "description": "Instant Messaging Interface for DeepSeek Harness — QQ / WeChat / Telegram / Feishu / fake-tui.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "atomic-kernel/dsh-imi",
+  "repositoryUrl": "https://github.com/atomic-kernel/dsh-imi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12358
+}
