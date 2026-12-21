@@ -1,0 +1,20 @@
+{
+  "id": "github:kanghelyu/dsh-deepseek-flow",
+  "kind": "plugin",
+  "name": "dsh-deepseek-flow",
+  "description": "Visual Markdown workflow editor for DeepSeek Harness: Markdown-driven live execution, real DSF-* Skills, built-in RSI rewrites with version history, and live step tracking.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kanghelyu/dsh-deepseek-flow",
+  "repositoryUrl": "https://github.com/kanghelyu/dsh-deepseek-flow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11954
+}
