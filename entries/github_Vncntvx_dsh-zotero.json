@@ -1,0 +1,20 @@
+{
+  "id": "github:Vncntvx/dsh-zotero",
+  "kind": "plugin",
+  "name": "dsh-zotero",
+  "description": "DeepSeek Harness plugin for Zotero libraries. AI-native research workflows for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Vncntvx/dsh-zotero",
+  "repositoryUrl": "https://github.com/Vncntvx/dsh-zotero",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12459
+}
