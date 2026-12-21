@@ -1,0 +1,20 @@
+{
+  "id": "github:879745uhjun/dsh-running-sessions",
+  "kind": "plugin",
+  "name": "dsh-running-sessions",
+  "description": "A live status bar in the DeepSeek Harness conversation header naming every session that is working right now.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "879745uhjun/dsh-running-sessions",
+  "repositoryUrl": "https://github.com/879745uhjun/dsh-running-sessions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12376
+}
