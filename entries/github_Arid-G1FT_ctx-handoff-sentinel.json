@@ -1,0 +1,20 @@
+{
+  "id": "github:Arid-G1FT/ctx-handoff-sentinel",
+  "kind": "plugin",
+  "name": "ctx-handoff-sentinel",
+  "description": "Behavioral context self-check before a handoff: DeepSeek Harness plugin + portable Agent Skill for Claude Code / Codex.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Arid-G1FT/ctx-handoff-sentinel",
+  "repositoryUrl": "https://github.com/Arid-G1FT/ctx-handoff-sentinel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12078
+}
