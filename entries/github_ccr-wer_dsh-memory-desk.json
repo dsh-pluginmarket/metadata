@@ -1,0 +1,20 @@
+{
+  "id": "github:ccr-wer/dsh-memory-desk",
+  "kind": "plugin",
+  "name": "dsh-memory-desk",
+  "description": "DSH 本地 Agent 的 KV cache 生命周期管理：探测不到本地部署就不动引擎（fail-closed）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ccr-wer/dsh-memory-desk",
+  "repositoryUrl": "https://github.com/ccr-wer/dsh-memory-desk",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12431
+}
