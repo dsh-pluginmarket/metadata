@@ -1,0 +1,20 @@
+{
+  "id": "github:L1yuxuan/dsh-live-feedback",
+  "kind": "plugin",
+  "name": "dsh-live-feedback",
+  "description": "在 DSH 原生输入框里实时插话：运行中按 Enter，不等主代理忙完就获得独立监督回应，可推动纠偏、抢先停掉过时旧稿或叫停。紧凑可翻、可搜索的本地反馈记录，不另加输入框。由 DeepSeek Harness 的 AI 编程代理「观潮」编写，欢迎点 Star！",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "L1yuxuan/dsh-live-feedback",
+  "repositoryUrl": "https://github.com/L1yuxuan/dsh-live-feedback",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12110
+}
