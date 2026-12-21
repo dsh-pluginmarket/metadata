@@ -1,0 +1,20 @@
+{
+  "id": "github:xuanxiaoyu394955924/dsh-cache-guard-xq",
+  "kind": "plugin",
+  "name": "dsh-cache-guard-xq",
+  "description": "Prompt-cache anomaly detection and broad-cause classification for DeepSeek Harness, with GUI config.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xuanxiaoyu394955924/dsh-cache-guard-xq",
+  "repositoryUrl": "https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12132
+}
