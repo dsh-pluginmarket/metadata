@@ -1,0 +1,20 @@
+{
+  "id": "github:ljhong0226-cn/digitstaff-skill-market",
+  "kind": "plugin",
+  "name": "digitstaff-skill-market",
+  "description": "Related DeepSeek Harness project: ljhong0226-cn/digitstaff-skill-market",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ljhong0226-cn/digitstaff-skill-market",
+  "repositoryUrl": "https://github.com/ljhong0226-cn/digitstaff-skill-market",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12450
+}
