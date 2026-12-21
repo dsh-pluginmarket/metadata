@@ -1,0 +1,20 @@
+{
+  "id": "github:jiuwu02/dsh-token-panorama",
+  "kind": "plugin",
+  "name": "dsh-token-panorama",
+  "description": "读取全部会话日志，汇成 token 全景：累计总量、缓存命中率、峰谷分时成本、日历热力图、趋势曲线、折叠式会话树与工作区分布、CSV / JSON 导出，另带上下文清理 / 压缩与提示词优化两组工具。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jiuwu02/dsh-token-panorama",
+  "repositoryUrl": "https://github.com/jiuwu02/dsh-token-panorama",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12195
+}
