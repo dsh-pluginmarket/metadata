@@ -1,0 +1,20 @@
+{
+  "id": "github:Nuo-cl/dsh-arknights-skins",
+  "kind": "plugin",
+  "name": "dsh-arknights-skins",
+  "description": "明日方舟主题皮肤 · 莱茵生命 RHINE OS | An unofficial Arknights theme for DeepSeek Harness with a 3D home screen, dossier-style conversations and light/dark modes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Nuo-cl/dsh-arknights-skins",
+  "repositoryUrl": "https://github.com/Nuo-cl/dsh-arknights-skins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12013
+}
