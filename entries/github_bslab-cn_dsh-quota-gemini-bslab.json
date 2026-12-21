@@ -1,0 +1,20 @@
+{
+  "id": "github:bslab-cn/dsh-quota-gemini-bslab",
+  "kind": "plugin",
+  "name": "dsh-quota-gemini-bslab",
+  "description": "Antigravity, Claude Code, Codex & Free Gemini Quota Hub for DSH & DSH Go (BSLab Suite): dual-ring 5h/weekly quota with time-pace baseline, manual reasoning-effort selector, LAN file transfer, free 600K Gemini Desktop/Web engine, /dsh-host ops & /md reader.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bslab-cn/dsh-quota-gemini-bslab",
+  "repositoryUrl": "https://github.com/bslab-cn/dsh-quota-gemini-bslab",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12089
+}
