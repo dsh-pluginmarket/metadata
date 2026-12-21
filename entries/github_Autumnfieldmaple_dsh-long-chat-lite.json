@@ -1,0 +1,20 @@
+{
+  "id": "github:Autumnfieldmaple/dsh-long-chat-lite",
+  "kind": "plugin",
+  "name": "dsh-long-chat-lite",
+  "description": "暂停DSH客户端在长对话下对不可见内容的渲染尝试，使界面更加流畅",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Autumnfieldmaple/dsh-long-chat-lite",
+  "repositoryUrl": "https://github.com/Autumnfieldmaple/dsh-long-chat-lite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12166
+}
