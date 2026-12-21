@@ -1,0 +1,20 @@
+{
+  "id": "github:justZcc/dsh-project-deliverables",
+  "kind": "plugin",
+  "name": "dsh-project-deliverables",
+  "description": "Project Organizer: organize DeepSeek Harness sessions, deliverable folders, and project groups.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "justZcc/dsh-project-deliverables",
+  "repositoryUrl": "https://github.com/justZcc/dsh-project-deliverables",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12340
+}
