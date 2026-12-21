@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaoxi-kobo/dsh-proxy-identity",
+  "kind": "plugin",
+  "name": "dsh-proxy-identity",
+  "description": "DeepSeek Harness plugin: attach fixed identity headers to every model request so a shared LLM gateway or memory proxy recognizes the client without an interactive picker.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaoxi-kobo/dsh-proxy-identity",
+  "repositoryUrl": "https://github.com/xiaoxi-kobo/dsh-proxy-identity",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12006
+}
