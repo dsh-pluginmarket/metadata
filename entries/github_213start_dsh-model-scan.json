@@ -1,0 +1,20 @@
+{
+  "id": "github:213start/dsh-model-scan",
+  "kind": "plugin",
+  "name": "dsh-model-scan",
+  "description": "A DSH plugin that scans the models of your llm-pi-ai provider routes and writes their real image-input support and accepted thinking levels into the model configuration.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "213start/dsh-model-scan",
+  "repositoryUrl": "https://github.com/213start/dsh-model-scan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12040
+}
