@@ -1,0 +1,20 @@
+{
+  "id": "github:data-ai-platform/dsh-ai-us-stock-analysis",
+  "kind": "plugin",
+  "name": "dsh-ai-us-stock-analysis",
+  "description": "Compare US stock returns, volatility and drawdowns with adjusted daily prices in DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "data-ai-platform/dsh-ai-us-stock-analysis",
+  "repositoryUrl": "https://github.com/data-ai-platform/dsh-ai-us-stock-analysis",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12316
+}
