@@ -1,0 +1,20 @@
+{
+  "id": "github:chenyinrusi/dsh-llm-cost",
+  "kind": "plugin",
+  "name": "dsh-llm-cost",
+  "description": "Per-turn, per-step LLM cost metering for DeepSeek Harness - costUsage projection, per-message cost line, and an LLM+web price auto-maintenance tool.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenyinrusi/dsh-llm-cost",
+  "repositoryUrl": "https://github.com/chenyinrusi/dsh-llm-cost",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11922
+}
