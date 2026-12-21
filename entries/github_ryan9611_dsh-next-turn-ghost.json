@@ -1,0 +1,20 @@
+{
+  "id": "github:ryan9611/dsh-next-turn-ghost",
+  "kind": "plugin",
+  "name": "dsh-next-turn-ghost",
+  "description": "Same-model next-turn ghost-text prediction for DeepSeek Harness (no second inference)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ryan9611/dsh-next-turn-ghost",
+  "repositoryUrl": "https://github.com/ryan9611/dsh-next-turn-ghost",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12492
+}
