@@ -1,0 +1,20 @@
+{
+  "id": "github:suzvka/DClilt",
+  "kind": "plugin",
+  "name": "DClilt",
+  "description": "SVS singing for chat agents: learn a MIDI score into a local song library, then let an agent inspect, edit and sing it. DeepSeek Harness is one adapter; the core is host-neutral.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "suzvka/DClilt",
+  "repositoryUrl": "https://github.com/suzvka/DClilt",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12123
+}
