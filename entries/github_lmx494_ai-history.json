@@ -1,0 +1,20 @@
+{
+  "id": "github:lmx494/ai-history",
+  "kind": "plugin",
+  "name": "ai-history",
+  "description": "Related DeepSeek Harness project: lmx494/ai-history",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lmx494/ai-history",
+  "repositoryUrl": "https://github.com/lmx494/ai-history",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12073
+}
