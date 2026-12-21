@@ -1,0 +1,20 @@
+{
+  "id": "github:perfectnym/dsh-clean-search",
+  "kind": "plugin",
+  "name": "dsh-clean-search",
+  "description": "清爽搜索：DSH 无广告搜索首页（官网优先、公司官网置顶+行情、特殊号码、天气、以图搜图）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "perfectnym/dsh-clean-search",
+  "repositoryUrl": "https://github.com/perfectnym/dsh-clean-search",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11992
+}
