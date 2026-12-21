@@ -1,0 +1,20 @@
+{
+  "id": "github:miorin-chan/dsh-session-list",
+  "kind": "plugin",
+  "name": "dsh-session-list",
+  "description": "Shared DSH session browser, sidebar state, search and archive navigation",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miorin-chan/dsh-session-list",
+  "repositoryUrl": "https://github.com/miorin-chan/dsh-session-list",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12252
+}
