@@ -1,0 +1,20 @@
+{
+  "id": "github:data-ai-platform/dsh-ai-crypto-analysis",
+  "kind": "plugin",
+  "name": "dsh-ai-crypto-analysis",
+  "description": "Compare spot returns, volatility and drawdowns across cryptocurrencies in DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "data-ai-platform/dsh-ai-crypto-analysis",
+  "repositoryUrl": "https://github.com/data-ai-platform/dsh-ai-crypto-analysis",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12307
+}
