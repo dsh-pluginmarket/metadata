@@ -1,0 +1,20 @@
+{
+  "id": "github:HeZaoCha-DSH/dsh-plugin-token-governor",
+  "kind": "plugin",
+  "name": "dsh-plugin-token-governor",
+  "description": "DeepSeek Harness (DSH) open-source plugin: Token governance, semantic slicing, zero-LLM pruning, and built-in BI savings dashboard (npm: dsh-token-governor).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HeZaoCha-DSH/dsh-plugin-token-governor",
+  "repositoryUrl": "https://github.com/HeZaoCha-DSH/dsh-plugin-token-governor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12209
+}
