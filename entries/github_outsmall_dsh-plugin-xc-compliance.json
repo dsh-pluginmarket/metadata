@@ -1,0 +1,20 @@
+{
+  "id": "github:outsmall/dsh-plugin-xc-compliance",
+  "kind": "plugin",
+  "name": "dsh-plugin-xc-compliance",
+  "description": "Free EU Product Compliance Check by Xiaochu Compliance · 免费欧盟产品合规检查 · 霄楚合规。Free web precheck, no login or uploads. GPSR research for DeepSeek Harness and Kimi. Search EUR-Lex for EU Responsible Person rules and Safety Gate for historical product alerts with two read-only MCP tools. Model access uses your account. 欧盟产品合规检索，查欧代义务、上架条款及历史安全通报。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "outsmall/dsh-plugin-xc-compliance",
+  "repositoryUrl": "https://github.com/outsmall/dsh-plugin-xc-compliance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12126
+}
