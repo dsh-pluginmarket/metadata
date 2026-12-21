@@ -1,0 +1,20 @@
+{
+  "id": "github:HeZaoCha-DSH/dsh-plugin-anchored-preset",
+  "kind": "plugin",
+  "name": "dsh-plugin-anchored-preset",
+  "description": "Standalone anchored agent preset (Rust + N-API) for DeepSeek Harness 0.3 — 8-mode Turn-1 narrowing & deadlock-free Turn-2 promotion",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HeZaoCha-DSH/dsh-plugin-anchored-preset",
+  "repositoryUrl": "https://github.com/HeZaoCha-DSH/dsh-plugin-anchored-preset",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12372
+}
