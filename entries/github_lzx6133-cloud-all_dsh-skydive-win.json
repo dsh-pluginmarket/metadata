@@ -1,0 +1,20 @@
+{
+  "id": "github:lzx6133-cloud-all/dsh-skydive-win",
+  "kind": "plugin",
+  "name": "dsh-skydive-win",
+  "description": "SkyDive Panel — DSH 桌面浮窗插件：常驻小窗里的独立会话，系统级鼠标键盘 + 窗口定位 + 语音「允许」，Windows 专用",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lzx6133-cloud-all/dsh-skydive-win",
+  "repositoryUrl": "https://github.com/lzx6133-cloud-all/dsh-skydive-win",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12052
+}
