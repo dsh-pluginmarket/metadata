@@ -1,0 +1,20 @@
+{
+  "id": "github:zx-yk/dsh-codex-adapter",
+  "kind": "plugin",
+  "name": "dsh-codex-adapter",
+  "description": "Dispatch tasks from Claude Code / Codex to DSH agents as native subagents with live progress; configure dispatch defaults, execution mode, and vision / image-generation access, installed into the host in one click.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zx-yk/dsh-codex-adapter",
+  "repositoryUrl": "https://github.com/zx-yk/dsh-codex-adapter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12218
+}
