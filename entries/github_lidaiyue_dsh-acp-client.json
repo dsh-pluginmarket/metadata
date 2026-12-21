@@ -1,0 +1,20 @@
+{
+  "id": "github:lidaiyue/dsh-acp-client",
+  "kind": "plugin",
+  "name": "dsh-acp-client",
+  "description": "DeepSeek Harness Web 上的 Agent Client Protocol（ACP）客户端",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lidaiyue/dsh-acp-client",
+  "repositoryUrl": "https://github.com/lidaiyue/dsh-acp-client",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11971
+}
