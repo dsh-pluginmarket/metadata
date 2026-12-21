@@ -1,0 +1,20 @@
+{
+  "id": "github:IanPaws/basalt-control",
+  "kind": "plugin",
+  "name": "basalt-control",
+  "description": "DeepSeek Harness plugin for Basalt model status and start/stop control",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "IanPaws/basalt-control",
+  "repositoryUrl": "https://github.com/IanPaws/basalt-control",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12343
+}
