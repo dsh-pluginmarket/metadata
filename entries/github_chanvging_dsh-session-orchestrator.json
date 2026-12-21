@@ -1,0 +1,20 @@
+{
+  "id": "github:chanvging/dsh-session-orchestrator",
+  "kind": "plugin",
+  "name": "dsh-session-orchestrator",
+  "description": "DSH plugin: an Orchestrator agent preset that delegates work to subagents, tracks matters, and never marks one finished unless you say so.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chanvging/dsh-session-orchestrator",
+  "repositoryUrl": "https://github.com/chanvging/dsh-session-orchestrator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12241
+}
