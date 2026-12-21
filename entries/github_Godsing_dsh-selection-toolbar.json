@@ -1,0 +1,20 @@
+{
+  "id": "github:Godsing/dsh-selection-toolbar",
+  "kind": "plugin",
+  "name": "dsh-selection-toolbar",
+  "description": "Floating AI toolbar next to text selected in any macOS app, for DeepSeek Harness: translate, look up, explain, and copy.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Godsing/dsh-selection-toolbar",
+  "repositoryUrl": "https://github.com/Godsing/dsh-selection-toolbar",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12075
+}
