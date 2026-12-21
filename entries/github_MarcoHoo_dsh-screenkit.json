@@ -1,0 +1,20 @@
+{
+  "id": "github:MarcoHoo/dsh-screenkit",
+  "kind": "plugin",
+  "name": "dsh-screenkit",
+  "description": "Related DeepSeek Harness project: MarcoHoo/dsh-screenkit",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MarcoHoo/dsh-screenkit",
+  "repositoryUrl": "https://github.com/MarcoHoo/dsh-screenkit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12157
+}
