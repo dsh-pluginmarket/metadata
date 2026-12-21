@@ -1,0 +1,20 @@
+{
+  "id": "github:akshaydev17-portfolio-apps/quiz-app",
+  "kind": "plugin",
+  "name": "quiz-app",
+  "description": "Invite-only, timed, multiple-choice quizzes. Python Cloudflare Worker + D1, Next.js static export, Cloudflare Access (OTP).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "akshaydev17-portfolio-apps/quiz-app",
+  "repositoryUrl": "https://github.com/akshaydev17-portfolio-apps/quiz-app",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12155
+}
