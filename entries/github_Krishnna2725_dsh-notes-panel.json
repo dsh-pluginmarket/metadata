@@ -1,0 +1,20 @@
+{
+  "id": "github:Krishnna2725/dsh-notes-panel",
+  "kind": "plugin",
+  "name": "dsh-notes-panel",
+  "description": "A Markdown notebook in the DSH right sidebar: rich-text editing, inline image annotation, tags, trash, and on-demand AI notes tools.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Krishnna2725/dsh-notes-panel",
+  "repositoryUrl": "https://github.com/Krishnna2725/dsh-notes-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12178
+}
