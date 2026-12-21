@@ -1,0 +1,20 @@
+{
+  "id": "github:ggfgfgf-on/dsh-trajectory-anchor",
+  "kind": "plugin",
+  "name": "dsh-trajectory-anchor",
+  "description": "A DeepSeek Harness plugin that stops agents from drifting off-task: it locks in the good first-round behavior, watches every step, and pulls the agent back when it degrades.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ggfgfgf-on/dsh-trajectory-anchor",
+  "repositoryUrl": "https://github.com/ggfgfgf-on/dsh-trajectory-anchor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12429
+}
