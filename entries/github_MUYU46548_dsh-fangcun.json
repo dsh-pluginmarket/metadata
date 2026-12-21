@@ -1,0 +1,20 @@
+{
+  "id": "github:MUYU46548/dsh-fangcun",
+  "kind": "plugin",
+  "name": "dsh-fangcun",
+  "description": "方寸（Tegula）的附属项目，专用DSH插件，适用于DeepSeek Harness。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MUYU46548/dsh-fangcun",
+  "repositoryUrl": "https://github.com/MUYU46548/dsh-fangcun",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12128
+}
