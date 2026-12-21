@@ -1,0 +1,20 @@
+{
+  "id": "github:Peter-D-Work/ai-dev-workflow-for-DSH",
+  "kind": "plugin",
+  "name": "ai-dev-workflow-for-DSH",
+  "description": "Planner / Architect / Builder / Reviewer workflow plugin for DeepSeek Harness, backed by Linear and Git.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Peter-D-Work/ai-dev-workflow-for-DSH",
+  "repositoryUrl": "https://github.com/Peter-D-Work/ai-dev-workflow-for-DSH",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12392
+}
