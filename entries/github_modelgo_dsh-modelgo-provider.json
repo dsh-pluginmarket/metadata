@@ -1,0 +1,20 @@
+{
+  "id": "github:modelgo/dsh-modelgo-provider",
+  "kind": "plugin",
+  "name": "dsh-modelgo-provider",
+  "description": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "modelgo/dsh-modelgo-provider",
+  "repositoryUrl": "https://github.com/modelgo/dsh-modelgo-provider",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12250
+}
