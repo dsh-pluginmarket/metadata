@@ -1,0 +1,20 @@
+{
+  "id": "github:Lithane/dsh-account-balance",
+  "kind": "plugin",
+  "name": "dsh-account-balance",
+  "description": "dsh-account-balance插件，在dsh左下角显示deepseek账号余额",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lithane/dsh-account-balance",
+  "repositoryUrl": "https://github.com/Lithane/dsh-account-balance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11967
+}
