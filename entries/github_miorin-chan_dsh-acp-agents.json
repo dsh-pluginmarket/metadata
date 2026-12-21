@@ -1,0 +1,20 @@
+{
+  "id": "github:miorin-chan/dsh-acp-agents",
+  "kind": "plugin",
+  "name": "dsh-acp-agents",
+  "description": "Delegates tasks to external ACP agents and provides interactive multi-turn ACP sessions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miorin-chan/dsh-acp-agents",
+  "repositoryUrl": "https://github.com/miorin-chan/dsh-acp-agents",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12140
+}
