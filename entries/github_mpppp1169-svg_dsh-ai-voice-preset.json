@@ -1,0 +1,20 @@
+{
+  "id": "github:mpppp1169-svg/dsh-ai-voice-preset",
+  "kind": "plugin",
+  "name": "dsh-ai-voice-preset",
+  "description": "DSH plugin: inject prepared multi-step transcripts as real history — multi-segment reasoning, structured tool replay records, images and code blocks.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mpppp1169-svg/dsh-ai-voice-preset",
+  "repositoryUrl": "https://github.com/mpppp1169-svg/dsh-ai-voice-preset",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12279
+}
