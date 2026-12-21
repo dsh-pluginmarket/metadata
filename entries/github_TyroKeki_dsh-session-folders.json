@@ -1,0 +1,20 @@
+{
+  "id": "github:TyroKeki/dsh-session-folders",
+  "kind": "plugin",
+  "name": "dsh-session-folders",
+  "description": "DeepSeek Harness plugin that groups sidebar sessions by the actual working folder each session points to.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TyroKeki/dsh-session-folders",
+  "repositoryUrl": "https://github.com/TyroKeki/dsh-session-folders",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12437
+}
