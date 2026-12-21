@@ -1,0 +1,20 @@
+{
+  "id": "github:TryWorld2026/dsh-astra-mode",
+  "kind": "plugin",
+  "name": "dsh-astra-mode",
+  "description": "Astra-style infinity persistent mode for DeepSeek Harness: native goal loop + machine acceptance gate + wall-clock/stall brakes",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TryWorld2026/dsh-astra-mode",
+  "repositoryUrl": "https://github.com/TryWorld2026/dsh-astra-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12092
+}
