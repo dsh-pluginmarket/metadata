@@ -1,0 +1,20 @@
+{
+  "id": "github:luckyzhou666/dsh-voiceover",
+  "kind": "plugin",
+  "name": "dsh-voiceover",
+  "description": "Codex-style process narration for DeepSeek Harness: enforced visible progress updates, compact execution-chain presentation, and a clean final report.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "luckyzhou666/dsh-voiceover",
+  "repositoryUrl": "https://github.com/luckyzhou666/dsh-voiceover",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12046
+}
