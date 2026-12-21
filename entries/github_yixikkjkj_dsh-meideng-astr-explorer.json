@@ -1,0 +1,20 @@
+{
+  "id": "github:yixikkjkj/dsh-meideng-astr-explorer",
+  "kind": "plugin",
+  "name": "dsh-meideng-astr-explorer",
+  "description": "Read-only Meideng Astr Explorer for the DeepSeek Harness right sidebar: script tree, JavaScript highlighting, Markdown comments, DSH credential sign-in, and no edit locks.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yixikkjkj/dsh-meideng-astr-explorer",
+  "repositoryUrl": "https://github.com/yixikkjkj/dsh-meideng-astr-explorer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12193
+}
