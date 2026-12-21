@@ -1,0 +1,20 @@
+{
+  "id": "github:hanliang97/MatrixMedia",
+  "kind": "plugin",
+  "name": "MatrixMedia",
+  "description": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hanliang97/MatrixMedia",
+  "repositoryUrl": "https://github.com/hanliang97/MatrixMedia",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11996
+}
