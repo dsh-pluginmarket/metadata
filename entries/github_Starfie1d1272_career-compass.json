@@ -1,0 +1,20 @@
+{
+  "id": "github:Starfie1d1272/career-compass",
+  "kind": "plugin",
+  "name": "career-compass",
+  "description": "Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Starfie1d1272/career-compass",
+  "repositoryUrl": "https://github.com/Starfie1d1272/career-compass",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12345
+}
