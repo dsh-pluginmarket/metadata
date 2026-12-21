@@ -1,0 +1,20 @@
+{
+  "id": "github:HeZaoCha-DSH/dsh-plugin-anysearch-loop",
+  "kind": "plugin",
+  "name": "dsh-plugin-anysearch-loop",
+  "description": "Quota-aware multi-endpoint AnySearch rotation plugin for DeepSeek Harness (DSH) 0.3 — Rust N-API core + bilingual settings UI.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "HeZaoCha-DSH/dsh-plugin-anysearch-loop",
+  "repositoryUrl": "https://github.com/HeZaoCha-DSH/dsh-plugin-anysearch-loop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12005
+}
