@@ -1,0 +1,20 @@
+{
+  "id": "github:jaccen/Awesome-Gaussian-Skills",
+  "kind": "plugin",
+  "name": "Awesome-Gaussian-Skills",
+  "description": "1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jaccen/Awesome-Gaussian-Skills",
+  "repositoryUrl": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12018
+}
