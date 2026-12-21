@@ -1,0 +1,20 @@
+{
+  "id": "github:data-ai-platform/dsh-ai-video-generator",
+  "kind": "plugin",
+  "name": "dsh-ai-video-generator",
+  "description": "AI Video Generator for DeepSeek Harness. Create videos from text, preview clips in chat and open the full video to edit or download.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "data-ai-platform/dsh-ai-video-generator",
+  "repositoryUrl": "https://github.com/data-ai-platform/dsh-ai-video-generator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12037
+}
