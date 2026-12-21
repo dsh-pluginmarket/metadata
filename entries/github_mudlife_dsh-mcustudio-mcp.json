@@ -1,0 +1,20 @@
+{
+  "id": "github:mudlife/dsh-mcustudio-mcp",
+  "kind": "plugin",
+  "name": "dsh-mcustudio-mcp",
+  "description": "McuStudio MCP server bundle for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mudlife/dsh-mcustudio-mcp",
+  "repositoryUrl": "https://github.com/mudlife/dsh-mcustudio-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12259
+}
