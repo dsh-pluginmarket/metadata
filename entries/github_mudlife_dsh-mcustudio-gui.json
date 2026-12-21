@@ -1,0 +1,20 @@
+{
+  "id": "github:mudlife/dsh-mcustudio-gui",
+  "kind": "plugin",
+  "name": "dsh-mcustudio-gui",
+  "description": "McuStudio workbench for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mudlife/dsh-mcustudio-gui",
+  "repositoryUrl": "https://github.com/mudlife/dsh-mcustudio-gui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12256
+}
