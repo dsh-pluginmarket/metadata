@@ -1,0 +1,20 @@
+{
+  "id": "github:physics31415926/fl-plugin-upgrade-workflow",
+  "kind": "plugin",
+  "name": "fl-plugin-upgrade-workflow",
+  "description": "Configurable vLLM Plugin FL upgrade workflow with parallel backend validation and local dashboard",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "physics31415926/fl-plugin-upgrade-workflow",
+  "repositoryUrl": "https://github.com/physics31415926/fl-plugin-upgrade-workflow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11994
+}
