@@ -1,0 +1,20 @@
+{
+  "id": "github:neigong-ai/dsh-neigong",
+  "kind": "plugin",
+  "name": "dsh-neigong",
+  "description": "内功台 (DSH Neigong) — 企业私有化 AI 智能体系统：零改源码接入传统 ERP/费控/CRM，单二进制纯离线可部署，密钥不出内网。Enterprise private AI agent system connecting every legacy system.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "neigong-ai/dsh-neigong",
+  "repositoryUrl": "https://github.com/neigong-ai/dsh-neigong",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12061
+}
