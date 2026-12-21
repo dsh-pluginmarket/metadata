@@ -1,0 +1,20 @@
+{
+  "id": "github:miosleet/dsh-photo-view-and-selector",
+  "kind": "plugin",
+  "name": "dsh-photo-view-and-selector",
+  "description": "DeepSeek Harness 图片浏览、勾选、整理与导出插件：Photo View and Selector，支持 RAW | Image viewer and selector plugin for DSH",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miosleet/dsh-photo-view-and-selector",
+  "repositoryUrl": "https://github.com/miosleet/dsh-photo-view-and-selector",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12026
+}
