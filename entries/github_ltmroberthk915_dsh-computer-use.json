@@ -1,0 +1,20 @@
+{
+  "id": "github:ltmroberthk915/dsh-computer-use",
+  "kind": "plugin",
+  "name": "dsh-computer-use",
+  "description": "Windows Computer Use for DeepSeek Harness. Version 2.3.4 discovers actions per control, scrolls each axis precisely, and positions the caret before or after matching text. Includes OCR, screenshot target verification, batch actions and prebuilt Windows helpers.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ltmroberthk915/dsh-computer-use",
+  "repositoryUrl": "https://github.com/ltmroberthk915/dsh-computer-use",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12011
+}
