@@ -1,0 +1,20 @@
+{
+  "id": "github:xone-art/dsh-screenshot-button",
+  "kind": "plugin",
+  "name": "dsh-screenshot-button",
+  "description": "Snip button for DeepSeek Harness: free-form region capture to the clipboard, with an optional hide-window mode. Install: npm i dsh-screenshot-button",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xone-art/dsh-screenshot-button",
+  "repositoryUrl": "https://github.com/xone-art/dsh-screenshot-button",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12389
+}
