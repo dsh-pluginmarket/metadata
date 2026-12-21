@@ -1,0 +1,20 @@
+{
+  "id": "github:alanzhao0128/dsh-memory-lite",
+  "kind": "plugin",
+  "name": "dsh-memory-lite",
+  "description": "Lightweight zero-dependency long-term memory for DeepSeek Harness: Markdown memory store, L0 catalog injection, 5 model-facing tools, background extraction. | dsh 轻量跨会话记忆插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "alanzhao0128/dsh-memory-lite",
+  "repositoryUrl": "https://github.com/alanzhao0128/dsh-memory-lite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12292
+}
