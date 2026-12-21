@@ -1,0 +1,20 @@
+{
+  "id": "github:zhanghuafenggit/dsh-deepseek-usage",
+  "kind": "plugin",
+  "name": "dsh-deepseek-usage",
+  "description": "DeepSeek Harness 侧栏用量看板，显示 DeepSeek 余额、今日全模型 Token 用量和估算费用。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhanghuafenggit/dsh-deepseek-usage",
+  "repositoryUrl": "https://github.com/zhanghuafenggit/dsh-deepseek-usage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12235
+}
