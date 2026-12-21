@@ -1,0 +1,20 @@
+{
+  "id": "github:3133269645/dsh-vault",
+  "kind": "plugin",
+  "name": "dsh-vault",
+  "description": "DeepSeek Harness 的只写密钥保险库：密钥注入为环境变量，工具输出自动打码",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "3133269645/dsh-vault",
+  "repositoryUrl": "https://github.com/3133269645/dsh-vault",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12093
+}
