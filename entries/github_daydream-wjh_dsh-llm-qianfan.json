@@ -1,0 +1,20 @@
+{
+  "id": "github:daydream-wjh/dsh-llm-qianfan",
+  "kind": "plugin",
+  "name": "dsh-llm-qianfan",
+  "description": "Baidu Qianfan Token Plan provider route for the DeepSeek Harness LLM seam",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "daydream-wjh/dsh-llm-qianfan",
+  "repositoryUrl": "https://github.com/daydream-wjh/dsh-llm-qianfan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12331
+}
