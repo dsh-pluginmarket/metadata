@@ -1,0 +1,20 @@
+{
+  "id": "github:xxxxxxyp-bot/advisor-memory-engine",
+  "kind": "plugin",
+  "name": "advisor-memory-engine",
+  "description": "Related DeepSeek Harness project: xxxxxxyp-bot/advisor-memory-engine",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xxxxxxyp-bot/advisor-memory-engine",
+  "repositoryUrl": "https://github.com/xxxxxxyp-bot/advisor-memory-engine",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12113
+}
