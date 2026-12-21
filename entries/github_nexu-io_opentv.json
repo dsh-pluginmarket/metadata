@@ -1,0 +1,20 @@
+{
+  "id": "github:nexu-io/opentv",
+  "kind": "plugin",
+  "name": "opentv",
+  "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nexu-io/opentv",
+  "repositoryUrl": "https://github.com/nexu-io/opentv",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12056
+}
