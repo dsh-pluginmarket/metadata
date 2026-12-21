@@ -1,0 +1,20 @@
+{
+  "id": "github:YinLiuLiu66/dsh-archived-sessions",
+  "kind": "plugin",
+  "name": "dsh-archived-sessions",
+  "description": "DSH plugin: view and permanently delete archived sessions from the sidebar.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "YinLiuLiu66/dsh-archived-sessions",
+  "repositoryUrl": "https://github.com/YinLiuLiu66/dsh-archived-sessions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11947
+}
