@@ -1,0 +1,20 @@
+{
+  "id": "github:junhuangdev/dsh-plugins",
+  "kind": "plugin",
+  "name": "dsh-plugins",
+  "description": "DeepSeek Harness 开源插件合集（首批 dsh-quota-board）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "junhuangdev/dsh-plugins",
+  "repositoryUrl": "https://github.com/junhuangdev/dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12050
+}
