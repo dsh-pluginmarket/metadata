@@ -1,0 +1,20 @@
+{
+  "id": "github:anonRTtty/dsh-explosive-colorful-ui",
+  "kind": "plugin",
+  "name": "dsh-explosive-colorful-ui",
+  "description": "DSH 爆炸按钮插件：长按发送按钮，爆成彩色切片 | Explosion-button plugin for DeepSeek Harness: long-press the send button and watch it burst into colorful slices",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "anonRTtty/dsh-explosive-colorful-ui",
+  "repositoryUrl": "https://github.com/anonRTtty/dsh-explosive-colorful-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12182
+}
