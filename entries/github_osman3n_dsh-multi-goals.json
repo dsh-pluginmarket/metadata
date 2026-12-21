@@ -1,0 +1,20 @@
+{
+  "id": "github:osman3n/dsh-multi-goals",
+  "kind": "plugin",
+  "name": "dsh-multi-goals",
+  "description": "Multi-goal board for DeepSeek Harness: DSH's built-in goal as the main goal plus an ordered list of side goals",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "osman3n/dsh-multi-goals",
+  "repositoryUrl": "https://github.com/osman3n/dsh-multi-goals",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11942
+}
