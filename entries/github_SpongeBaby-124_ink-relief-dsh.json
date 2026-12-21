@@ -1,0 +1,20 @@
+{
+  "id": "github:SpongeBaby-124/ink-relief-dsh",
+  "kind": "plugin",
+  "name": "ink-relief-dsh",
+  "description": "Ink Relief · 墨岚浮山 — Stark 3D Chinese ink-wash (Shuimo) theme for DeepSeek Harness (DSH): seamless scroll, true Gaussian frosted glass, 24-frame hand-painted cranes, Song stationery & live seal tuner.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SpongeBaby-124/ink-relief-dsh",
+  "repositoryUrl": "https://github.com/SpongeBaby-124/ink-relief-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12080
+}
