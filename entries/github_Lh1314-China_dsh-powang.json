@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-powang",
+  "kind": "plugin",
+  "name": "dsh-powang",
+  "description": "破妄：把工程经验沉淀成可检索的卡片（FTS + LIKE，可选语义向量；独立可用，可与 cortex 并存）。Engineering memory cards for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-powang",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-powang",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12169
+}
