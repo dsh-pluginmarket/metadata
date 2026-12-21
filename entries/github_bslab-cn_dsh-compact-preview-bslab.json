@@ -1,0 +1,20 @@
+{
+  "id": "github:bslab-cn/dsh-compact-preview-bslab",
+  "kind": "plugin",
+  "name": "dsh-compact-preview-bslab",
+  "description": "DeepSeek Harness (DSH) & DSH Go Workspace & Sidebar Power-Pack: auto-pin finished/approval threads, live progress monitor, 65% auto /compact, live-reload HTML error canvas, 3D STL/3MF preview, Finder reveal & ZIP export, Markdown cards.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "bslab-cn/dsh-compact-preview-bslab",
+  "repositoryUrl": "https://github.com/bslab-cn/dsh-compact-preview-bslab",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12087
+}
