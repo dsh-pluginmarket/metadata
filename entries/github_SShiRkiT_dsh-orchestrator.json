@@ -1,0 +1,20 @@
+{
+  "id": "github:SShiRkiT/dsh-orchestrator",
+  "kind": "plugin",
+  "name": "dsh-orchestrator",
+  "description": "Hard guardrails keep the main agent focused on understanding requirements, breaking down tasks, overseeing progress, and final review, while subagents handle concrete implementation in parallel and in isolation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SShiRkiT/dsh-orchestrator",
+  "repositoryUrl": "https://github.com/SShiRkiT/dsh-orchestrator",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12103
+}
