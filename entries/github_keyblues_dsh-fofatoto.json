@@ -1,0 +1,20 @@
+{
+  "id": "github:keyblues/dsh-fofatoto",
+  "kind": "plugin",
+  "name": "dsh-fofatoto",
+  "description": "DeepSeek Harness (DSH) 插件：fofatoto —— FOFA 网络空间测绘（额度查询/语句检索/全量导出），原生 Agent 工具，插件页配置 API Key。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "keyblues/dsh-fofatoto",
+  "repositoryUrl": "https://github.com/keyblues/dsh-fofatoto",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12203
+}
