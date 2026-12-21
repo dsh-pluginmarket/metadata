@@ -1,0 +1,20 @@
+{
+  "id": "github:muou000/dsh-antigravity",
+  "kind": "plugin",
+  "name": "dsh-antigravity",
+  "description": "Related DeepSeek Harness project: muou000/dsh-antigravity",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "muou000/dsh-antigravity",
+  "repositoryUrl": "https://github.com/muou000/dsh-antigravity",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11982
+}
