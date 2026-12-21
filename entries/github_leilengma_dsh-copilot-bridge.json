@@ -1,0 +1,20 @@
+{
+  "id": "github:leilengma/dsh-copilot-bridge",
+  "kind": "plugin",
+  "name": "dsh-copilot-bridge",
+  "description": "enable copilot authentication for dsh, especially with custom ghe url",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "leilengma/dsh-copilot-bridge",
+  "repositoryUrl": "https://github.com/leilengma/dsh-copilot-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12148
+}
