@@ -1,0 +1,20 @@
+{
+  "id": "github:Lidozs55/mod-schedule",
+  "kind": "plugin",
+  "name": "mod-schedule",
+  "description": "DSH 日程插件族：通用核心 @lidozs55/dsh-schedule + 北航来源适配器 + 桌宠桥",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lidozs55/mod-schedule",
+  "repositoryUrl": "https://github.com/Lidozs55/mod-schedule",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11993
+}
