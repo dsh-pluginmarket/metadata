@@ -1,0 +1,20 @@
+{
+  "id": "github:Re02VClife/PCBpaint",
+  "kind": "plugin",
+  "name": "PCBpaint",
+  "description": "从 AI 视觉创作到 PCB 制造数据的自动化流水线（四色分层 / 数值闸门 / 嘉立创 EDA 写入）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Re02VClife/PCBpaint",
+  "repositoryUrl": "https://github.com/Re02VClife/PCBpaint",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11964
+}
