@@ -1,0 +1,20 @@
+{
+  "id": "github:ZHUBAI0528/dsh-client-ui-aqua-community-fix",
+  "kind": "plugin",
+  "name": "dsh-client-ui-aqua-community-fix",
+  "description": "Aqua 玻璃质感主题 · 适配 DeepSeek Harness V0.2.1-rc.3 · glassmorphism theme for DSH: adjustable blur/frost, fluid or wallpaper backdrop, unified corners; toggle off for the stock UI, no source changes",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ZHUBAI0528/dsh-client-ui-aqua-community-fix",
+  "repositoryUrl": "https://github.com/ZHUBAI0528/dsh-client-ui-aqua-community-fix",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12154
+}
