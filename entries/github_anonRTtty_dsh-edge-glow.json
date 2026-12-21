@@ -1,0 +1,20 @@
+{
+  "id": "github:anonRTtty/dsh-edge-glow",
+  "kind": "plugin",
+  "name": "dsh-edge-glow",
+  "description": "Apple-Intelligence-style living light around the whole native DSH window — 苹果智能风格的窗口跑马灯：沿 DSH 原生窗口边框流动的 WebGL2 光带，随 agent 工作呼吸，不侵入网页内容",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "anonRTtty/dsh-edge-glow",
+  "repositoryUrl": "https://github.com/anonRTtty/dsh-edge-glow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12086
+}
