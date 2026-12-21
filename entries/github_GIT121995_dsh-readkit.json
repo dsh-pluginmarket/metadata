@@ -1,0 +1,20 @@
+{
+  "id": "github:GIT121995/dsh-readkit",
+  "kind": "plugin",
+  "name": "dsh-readkit",
+  "description": "DeepSeek Harness plugin that turns local books into searchable chapters and reads them Feynman-style — readkit tools + Reading library sidebar (EPUB/PDF/DOCX, Chinese translations, illustrated editions, word lookup, wordbook, FSRS review, word glosses and mixed Chinese-English reading).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "GIT121995/dsh-readkit",
+  "repositoryUrl": "https://github.com/GIT121995/dsh-readkit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12044
+}
