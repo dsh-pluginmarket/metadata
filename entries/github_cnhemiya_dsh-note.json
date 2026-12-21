@@ -1,0 +1,20 @@
+{
+  "id": "github:cnhemiya/dsh-note",
+  "kind": "plugin",
+  "name": "dsh-note",
+  "description": "dsh-plugin note. dsh 便笺",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cnhemiya/dsh-note",
+  "repositoryUrl": "https://github.com/cnhemiya/dsh-note",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11978
+}
