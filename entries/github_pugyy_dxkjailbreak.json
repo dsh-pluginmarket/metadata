@@ -1,0 +1,20 @@
+{
+  "id": "github:pugyy/dxkjailbreak",
+  "kind": "plugin",
+  "name": "dxkjailbreak",
+  "description": "DSH 破甲 for DeepSeek Harness — armor prompt override, request boundary layer, host adapter layer, 24-tab console, 17 sub-plugins, multi-domain security workflow presets. MIT, by dxk.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pugyy/dxkjailbreak",
+  "repositoryUrl": "https://github.com/pugyy/dxkjailbreak",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12076
+}
