@@ -1,0 +1,20 @@
+{
+  "id": "github:liullai/dsh_douyin_sx",
+  "kind": "plugin",
+  "name": "dsh_douyin_sx",
+  "description": "DeepSeek Harness 抖音私信自动回复插件：只处理未读私信，整份企业资料作知识库，AI 人设、原文依据校验，收集用户联系方式，并通过 ClawBot 推送到个人微信。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liullai/dsh_douyin_sx",
+  "repositoryUrl": "https://github.com/liullai/dsh_douyin_sx",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12341
+}
