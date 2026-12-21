@@ -1,0 +1,20 @@
+{
+  "id": "github:lovams/dsh-companion-qqbot",
+  "kind": "plugin",
+  "name": "dsh-companion-qqbot",
+  "description": "适配官方 QQ Bot 的 DSH 伴侣预设插件，给 DSH 加一个有人设、有记忆、会随好感变化的聊天角色，可选合成语音。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lovams/dsh-companion-qqbot",
+  "repositoryUrl": "https://github.com/lovams/dsh-companion-qqbot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12440
+}
