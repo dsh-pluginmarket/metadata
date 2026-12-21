@@ -1,0 +1,20 @@
+{
+  "id": "github:chameleonn4/lab-study",
+  "kind": "plugin",
+  "name": "lab-study",
+  "description": "装进 Claude Code / Codex 的学习插件：先说、再讲、再检验，三档难度，跨会话掌握账本",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chameleonn4/lab-study",
+  "repositoryUrl": "https://github.com/chameleonn4/lab-study",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12304
+}
