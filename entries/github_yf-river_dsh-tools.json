@@ -1,0 +1,20 @@
+{
+  "id": "github:yf-river/dsh-tools",
+  "kind": "plugin",
+  "name": "dsh-tools",
+  "description": "Related DeepSeek Harness project: yf-river/dsh-tools",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yf-river/dsh-tools",
+  "repositoryUrl": "https://github.com/yf-river/dsh-tools",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12401
+}
