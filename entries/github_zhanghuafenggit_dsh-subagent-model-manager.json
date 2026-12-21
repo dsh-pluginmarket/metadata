@@ -1,0 +1,20 @@
+{
+  "id": "github:zhanghuafenggit/dsh-subagent-model-manager",
+  "kind": "plugin",
+  "name": "dsh-subagent-model-manager",
+  "description": "DeepSeek Harness 子智能体模型管理插件，支持跟随主模型、固定模型、任务规则与不可用时的回退策略。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhanghuafenggit/dsh-subagent-model-manager",
+  "repositoryUrl": "https://github.com/zhanghuafenggit/dsh-subagent-model-manager",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12231
+}
