@@ -1,0 +1,20 @@
+{
+  "id": "github:fanmao87/dsh-followup",
+  "kind": "plugin",
+  "name": "dsh-followup",
+  "description": "DSH web plugin: left-select follow-up questions with session context in a sidebar panel or floating windows",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "fanmao87/dsh-followup",
+  "repositoryUrl": "https://github.com/fanmao87/dsh-followup",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12144
+}
