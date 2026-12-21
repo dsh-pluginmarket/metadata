@@ -1,0 +1,20 @@
+{
+  "id": "github:TNJ2026/dsh-plugin-agent-plus",
+  "kind": "plugin",
+  "name": "dsh-plugin-agent-plus",
+  "description": "Agent Plus is an all-in-one plugin for DeepSeek Harness (DSH), featuring long-term memory, personalized context, skill learning, on-demand tool discovery, multi-agent collaboration, task scheduling, IM integration, and training data export.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "TNJ2026/dsh-plugin-agent-plus",
+  "repositoryUrl": "https://github.com/TNJ2026/dsh-plugin-agent-plus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12161
+}
