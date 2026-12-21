@@ -1,0 +1,20 @@
+{
+  "id": "github:hanfang5057-byte/co-space",
+  "kind": "plugin",
+  "name": "co-space",
+  "description": "Review agent-proposed edits to personal documents in DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hanfang5057-byte/co-space",
+  "repositoryUrl": "https://github.com/hanfang5057-byte/co-space",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12097
+}
