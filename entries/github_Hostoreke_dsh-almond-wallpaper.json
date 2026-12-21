@@ -1,0 +1,20 @@
+{
+  "id": "github:Hostoreke/dsh-almond-wallpaper",
+  "kind": "plugin",
+  "name": "dsh-almond-wallpaper",
+  "description": "A Van Gogh Almond Blossom wallpaper plugin for DeepSeek Harness (DSH): fixed content-area painting, blurred glass sidebar, translucent chat and context surfaces.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Hostoreke/dsh-almond-wallpaper",
+  "repositoryUrl": "https://github.com/Hostoreke/dsh-almond-wallpaper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12381
+}
