@@ -1,0 +1,20 @@
+{
+  "id": "github:grape-dev/grape-dsh",
+  "kind": "plugin",
+  "name": "grape-dsh",
+  "description": "Grape DevOps pipeline tools for DeepSeek Harness (dsh) — trigger, monitor and take over Grape multi-agent DevOps pipelines from your local agent.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "grape-dev/grape-dsh",
+  "repositoryUrl": "https://github.com/grape-dev/grape-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12370
+}
