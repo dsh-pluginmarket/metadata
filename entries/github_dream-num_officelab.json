@@ -1,0 +1,20 @@
+{
+  "id": "github:dream-num/officelab",
+  "kind": "plugin",
+  "name": "officelab",
+  "description": "Manage the Office content your agents create. An open-source, self-hosted workspace where people and AI agents edit, collaborate, and review changes. Built with Univer Office SDK.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dream-num/officelab",
+  "repositoryUrl": "https://github.com/dream-num/officelab",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12105
+}
