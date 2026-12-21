@@ -1,0 +1,20 @@
+{
+  "id": "github:Wooooooooood/ai-fiction-writer",
+  "kind": "plugin",
+  "name": "ai-fiction-writer",
+  "description": "一套让 AI 小说「能完本」的系统。不是 prompt 堆砌，而是拆书、大纲、角色、世界、逻辑、质检、审稿十大 Skill 工程化工作流。本地化、去 AI 味、防 OOC、防吃书，让 AI 真正帮你把故事写到底。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Wooooooooood/ai-fiction-writer",
+  "repositoryUrl": "https://github.com/Wooooooooood/ai-fiction-writer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12186
+}
