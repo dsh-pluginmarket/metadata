@@ -1,0 +1,20 @@
+{
+  "id": "github:toolsetlink/dsh-hive-link",
+  "kind": "plugin",
+  "name": "dsh-hive-link",
+  "description": "Hive Link · 蜂群 — DeepSeek Harness 多智能体（multi-agent）会话的 3D 蜂园：任务进度、工具调用、上下文与回放，覆盖会话页、右侧栏和蜂群总览。Install dsh-hive-link from npm.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "toolsetlink/dsh-hive-link",
+  "repositoryUrl": "https://github.com/toolsetlink/dsh-hive-link",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11958
+}
