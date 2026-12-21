@@ -1,0 +1,20 @@
+{
+  "id": "github:zyggood/dsh-acp-idea",
+  "kind": "plugin",
+  "name": "dsh-acp-idea",
+  "description": "Native JetBrains IntelliJ IDEA Agent Client Protocol (ACP) bridge plugin for DeepSeek Harness (dsh)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zyggood/dsh-acp-idea",
+  "repositoryUrl": "https://github.com/zyggood/dsh-acp-idea",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12286
+}
