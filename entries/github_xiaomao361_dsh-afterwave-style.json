@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaomao361/dsh-afterwave-style",
+  "kind": "plugin",
+  "name": "dsh-afterwave-style",
+  "description": "四号船坞 · DeepSeek Harness 干船坞主题与会话工作台",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaomao361/dsh-afterwave-style",
+  "repositoryUrl": "https://github.com/xiaomao361/dsh-afterwave-style",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12028
+}
