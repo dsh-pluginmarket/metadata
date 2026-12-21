@@ -1,0 +1,20 @@
+{
+  "id": "github:xxxyz/DeepSeekHarness-MCP-Manager",
+  "kind": "plugin",
+  "name": "DeepSeekHarness-MCP-Manager",
+  "description": "DSH durable MCP server manager plugin — Settings UI + HTTP API + mcp_manager_* model tools, cross-platform installers",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xxxyz/DeepSeekHarness-MCP-Manager",
+  "repositoryUrl": "https://github.com/xxxyz/DeepSeekHarness-MCP-Manager",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12377
+}
