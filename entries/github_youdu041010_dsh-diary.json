@@ -1,0 +1,20 @@
+{
+  "id": "github:youdu041010/dsh-diary",
+  "kind": "plugin",
+  "name": "dsh-diary",
+  "description": "DeepSeek Harness 上下文日记插件，在会话达到上下文阈值时生成可检索的本地 Markdown 日记。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "youdu041010/dsh-diary",
+  "repositoryUrl": "https://github.com/youdu041010/dsh-diary",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12131
+}
