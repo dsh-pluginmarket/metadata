@@ -1,0 +1,20 @@
+{
+  "id": "github:YaoQC-Ai/dsh-temporal-memory",
+  "kind": "plugin",
+  "name": "dsh-temporal-memory",
+  "description": "Temporal layered memory plugin for DeepSeek Harness (DSH): dual timestamps, day recall, corrections, and selective injection.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "YaoQC-Ai/dsh-temporal-memory",
+  "repositoryUrl": "https://github.com/YaoQC-Ai/dsh-temporal-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12367
+}
