@@ -1,0 +1,20 @@
+{
+  "id": "github:kevin93127/dsh-rule-context",
+  "kind": "plugin",
+  "name": "dsh-rule-context",
+  "description": "为 DeepSeek Harness 提供用户级与项目级规则的 L0/L1 分级管理、按需加载与一键只读解析。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kevin93127/dsh-rule-context",
+  "repositoryUrl": "https://github.com/kevin93127/dsh-rule-context",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12382
+}
