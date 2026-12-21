@@ -1,0 +1,20 @@
+{
+  "id": "github:lmx494/white_box-work",
+  "kind": "plugin",
+  "name": "white_box-work",
+  "description": "Related DeepSeek Harness project: lmx494/white_box-work",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lmx494/white_box-work",
+  "repositoryUrl": "https://github.com/lmx494/white_box-work",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12070
+}
