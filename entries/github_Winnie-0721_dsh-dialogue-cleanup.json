@@ -1,0 +1,20 @@
+{
+  "id": "github:Winnie-0721/dsh-dialogue-cleanup",
+  "kind": "plugin",
+  "name": "dsh-dialogue-cleanup",
+  "description": "DeepSeek Harness plugin: delete sessions from the running Web runtime — live store, workspace records, and on-disk artifacts. Host half + web client half in one package.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Winnie-0721/dsh-dialogue-cleanup",
+  "repositoryUrl": "https://github.com/Winnie-0721/dsh-dialogue-cleanup",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12188
+}
