@@ -1,0 +1,20 @@
+{
+  "id": "github:anhaoyang/dsh-remote-browser",
+  "kind": "plugin",
+  "name": "dsh-remote-browser",
+  "description": "远程浏览器控制：把你自己的真实 Chrome（带全部登录态）作为被控端，接入装了 dsh-remote-browser 插件的 DSH 服务。Agent 通过插件暴露的 rb_* 工具驱动这个浏览器。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "anhaoyang/dsh-remote-browser",
+  "repositoryUrl": "https://github.com/anhaoyang/dsh-remote-browser",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12226
+}
