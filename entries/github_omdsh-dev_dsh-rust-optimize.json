@@ -1,0 +1,20 @@
+{
+  "id": "github:omdsh-dev/dsh-rust-optimize",
+  "kind": "plugin",
+  "name": "dsh-rust-optimize",
+  "description": "面向 DeepSeek Harness 的高性能 Rust N-API 加速引擎与会话优化套件 ｜ High-performance Rust N-API acceleration engine & session optimization suite for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "omdsh-dev/dsh-rust-optimize",
+  "repositoryUrl": "https://github.com/omdsh-dev/dsh-rust-optimize",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12067
+}
