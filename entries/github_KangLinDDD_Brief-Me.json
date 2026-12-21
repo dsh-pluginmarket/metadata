@@ -1,0 +1,20 @@
+{
+  "id": "github:KangLinDDD/Brief-Me",
+  "kind": "plugin",
+  "name": "Brief-Me",
+  "description": "A DeepSeek Harness plugin that makes the agent brief you first: scope before edits, evidence before conclusions. Bundles analysis-guard and change-guard.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KangLinDDD/Brief-Me",
+  "repositoryUrl": "https://github.com/KangLinDDD/Brief-Me",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12196
+}
