@@ -1,0 +1,20 @@
+{
+  "id": "github:ISeethelight123/dsh-plugin-dolphindb-query",
+  "kind": "plugin",
+  "name": "dsh-plugin-dolphindb-query",
+  "description": "Query DolphinDB data from DeepSeek Harness through a DolphinDB REST API tool.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ISeethelight123/dsh-plugin-dolphindb-query",
+  "repositoryUrl": "https://github.com/ISeethelight123/dsh-plugin-dolphindb-query",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12124
+}
