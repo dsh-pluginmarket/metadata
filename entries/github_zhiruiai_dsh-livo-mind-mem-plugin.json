@@ -1,0 +1,20 @@
+{
+  "id": "github:zhiruiai/dsh-livo-mind-mem-plugin",
+  "kind": "plugin",
+  "name": "dsh-livo-mind-mem-plugin",
+  "description": "Long-term conversational memory for DeepSeek Harness, inspired by the Livo team's MindMem paper. Includes Chinese PerLTQA benchmarks against Mem0.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhiruiai/dsh-livo-mind-mem-plugin",
+  "repositoryUrl": "https://github.com/zhiruiai/dsh-livo-mind-mem-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12017
+}
