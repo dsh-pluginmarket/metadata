@@ -1,0 +1,20 @@
+{
+  "id": "github:zmm863-commits/dsh-agnes-studio",
+  "kind": "plugin",
+  "name": "dsh-agnes-studio",
+  "description": "🎬 泡泡猫的影视工具 — AI 影视创作工作站：文生图、图生图、文生视频、图生视频、短剧剧本拆解与提示词专家。支持 Agnes / DeepSeek / Qwen / 豆包 / MiniMax / Ollama 六大厂商，全局浮层不堵对话框。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zmm863-commits/dsh-agnes-studio",
+  "repositoryUrl": "https://github.com/zmm863-commits/dsh-agnes-studio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12352
+}
