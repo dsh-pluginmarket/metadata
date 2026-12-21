@@ -1,0 +1,20 @@
+{
+  "id": "github:renjiegod/godbot",
+  "kind": "plugin",
+  "name": "godbot",
+  "description": "Run Claude Code, Codex, Antigravity, and DSH as one team on macOS and Linux. Delegate tasks, review results, and take over native agent sessions from the Web or Android.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "renjiegod/godbot",
+  "repositoryUrl": "https://github.com/renjiegod/godbot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11987
+}
