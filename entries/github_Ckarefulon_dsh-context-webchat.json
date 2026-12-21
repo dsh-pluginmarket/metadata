@@ -1,0 +1,20 @@
+{
+  "id": "github:Ckarefulon/dsh-context-webchat",
+  "kind": "plugin",
+  "name": "dsh-context-webchat",
+  "description": "DSH sidebar plugin: embed GLM, Qwen, Kimi, Doubao, Yuanbao, ChatGPT, Claude, Gemini, Grok or DeepSeek web chat and fill selected context into the composer.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ckarefulon/dsh-context-webchat",
+  "repositoryUrl": "https://github.com/Ckarefulon/dsh-context-webchat",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12035
+}
