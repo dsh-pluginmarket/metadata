@@ -1,0 +1,20 @@
+{
+  "id": "github:liujiangnanchenjbguo/dsh-gufa-code",
+  "kind": "plugin",
+  "name": "dsh-gufa-code",
+  "description": "古法编程 · AI 辅助 — DeepSeek Harness 的 VS Code 风格 IDE 模式插件（Monaco 编辑器 / Git / SSH / PTY 终端 / 官方会话停靠右侧）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "liujiangnanchenjbguo/dsh-gufa-code",
+  "repositoryUrl": "https://github.com/liujiangnanchenjbguo/dsh-gufa-code",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12271
+}
