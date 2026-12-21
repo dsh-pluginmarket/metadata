@@ -1,0 +1,20 @@
+{
+  "id": "github:scalingx666-ai/EnvDream",
+  "kind": "plugin",
+  "name": "EnvDream",
+  "description": "EnvDream: Apple-inspired environment synthesis studio for DeepSeek Harness — data processing, EnvScaler-style executable environments, and quality review",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "scalingx666-ai/EnvDream",
+  "repositoryUrl": "https://github.com/scalingx666-ai/EnvDream",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12167
+}
