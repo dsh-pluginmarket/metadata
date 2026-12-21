@@ -1,0 +1,20 @@
+{
+  "id": "github:Kihara777/dsh-api-balance",
+  "kind": "plugin",
+  "name": "dsh-api-balance",
+  "description": "API 用量余额插件 for DeepSeek Harness — webui 用量圆圈内提供「用量 / 余额」标签切换，展示账户余额与用量明细",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Kihara777/dsh-api-balance",
+  "repositoryUrl": "https://github.com/Kihara777/dsh-api-balance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12396
+}
