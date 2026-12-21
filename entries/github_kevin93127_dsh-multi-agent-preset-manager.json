@@ -1,0 +1,20 @@
+{
+  "id": "github:kevin93127/dsh-multi-agent-preset-manager",
+  "kind": "plugin",
+  "name": "dsh-multi-agent-preset-manager",
+  "description": "DSH 的多智能体编排预设管理插件：模板化组织主代理与子代理角色，在设置面板中可视化配置并动态注册。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kevin93127/dsh-multi-agent-preset-manager",
+  "repositoryUrl": "https://github.com/kevin93127/dsh-multi-agent-preset-manager",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11962
+}
