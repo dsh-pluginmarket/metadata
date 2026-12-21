@@ -1,0 +1,20 @@
+{
+  "id": "github:PersistentJZH/dsh-memory-bond",
+  "kind": "plugin",
+  "name": "dsh-memory-bond",
+  "description": "A plugin for DeepSeek Harness featuring local-first, layered long-term memory and a proactive AI assistant that orchestrates tasks across workspaces. 为 DeepSeek Harness 打造的长期记忆与个人助手插件，支持本地分层记忆、主动跟进和跨工作区任务编排。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PersistentJZH/dsh-memory-bond",
+  "repositoryUrl": "https://github.com/PersistentJZH/dsh-memory-bond",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11984
+}
