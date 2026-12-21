@@ -1,0 +1,20 @@
+{
+  "id": "github:angel291592/dsh-myintent",
+  "kind": "plugin",
+  "name": "dsh-myintent",
+  "description": "See and correct the AI's understanding during long conversations, then check results against the same intent.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "angel291592/dsh-myintent",
+  "repositoryUrl": "https://github.com/angel291592/dsh-myintent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12357
+}
