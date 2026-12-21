@@ -1,0 +1,20 @@
+{
+  "id": "github:wenyuan12345/dsh-arcgis-services-viewer",
+  "kind": "plugin",
+  "name": "dsh-arcgis-services-viewer",
+  "description": "DeepSeek Harness (DSH) plugin for browsing ArcGIS services, building multi-view maps, styling layers, and quick map export.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wenyuan12345/dsh-arcgis-services-viewer",
+  "repositoryUrl": "https://github.com/wenyuan12345/dsh-arcgis-services-viewer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11966
+}
