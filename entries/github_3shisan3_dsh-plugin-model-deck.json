@@ -1,0 +1,20 @@
+{
+  "id": "github:3shisan3/dsh-plugin-model-deck",
+  "kind": "plugin",
+  "name": "dsh-plugin-model-deck",
+  "description": "Model Deck for DeepSeek Harness: manage OpenAI-compatible providers and discover local Codex models.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "3shisan3/dsh-plugin-model-deck",
+  "repositoryUrl": "https://github.com/3shisan3/dsh-plugin-model-deck",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12101
+}
