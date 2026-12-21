@@ -1,0 +1,20 @@
+{
+  "id": "github:jiangdaxia-AI/hindsight-dsh",
+  "kind": "plugin",
+  "name": "hindsight-dsh",
+  "description": "Long-term project memory for DeepSeek Harness (dsh) — a self-contained Cordis plugin with its own settings page.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jiangdaxia-AI/hindsight-dsh",
+  "repositoryUrl": "https://github.com/jiangdaxia-AI/hindsight-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12368
+}
