@@ -1,0 +1,20 @@
+{
+  "id": "github:hjxcloud-tech/dsh-harness",
+  "kind": "plugin",
+  "name": "dsh-harness",
+  "description": "DSH for Obsidian (dsh-harness): embedded native DSH Web UI, integrated DSH management (install, service, updates, backup), and two-way DSH-Obsidian bridging for text, files, and shortcuts. Desktop only; DSH 0.1.5-rc.1–0.3.0-rc.4.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hjxcloud-tech/dsh-harness",
+  "repositoryUrl": "https://github.com/hjxcloud-tech/dsh-harness",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12084
+}
