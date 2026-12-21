@@ -1,0 +1,20 @@
+{
+  "id": "github:xuanyuanchumo/dsh-env-general",
+  "kind": "plugin",
+  "name": "dsh-env-general",
+  "description": "Unified environment and runtime manager for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xuanyuanchumo/dsh-env-general",
+  "repositoryUrl": "https://github.com/xuanyuanchumo/dsh-env-general",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12016
+}
