@@ -1,0 +1,20 @@
+{
+  "id": "github:wzn16/dsh-session-health",
+  "kind": "plugin",
+  "name": "dsh-session-health",
+  "description": "DSH 会话健康度插件：顶部三态胶囊、体感校准、本地交接包与带上下文开启新会话。A session health and handoff plugin for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wzn16/dsh-session-health",
+  "repositoryUrl": "https://github.com/wzn16/dsh-session-health",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12112
+}
