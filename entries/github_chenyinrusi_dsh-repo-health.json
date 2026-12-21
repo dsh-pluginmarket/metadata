@@ -1,0 +1,20 @@
+{
+  "id": "github:chenyinrusi/dsh-repo-health",
+  "kind": "plugin",
+  "name": "dsh-repo-health",
+  "description": "Read-only repository health scanners for DeepSeek Harness and any repo: definition drift, unwired-module reachability, prompt bloat, evidence-gate calibration, registration completeness. CLI + MCP server.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenyinrusi/dsh-repo-health",
+  "repositoryUrl": "https://github.com/chenyinrusi/dsh-repo-health",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11925
+}
