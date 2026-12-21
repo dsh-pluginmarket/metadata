@@ -1,0 +1,20 @@
+{
+  "id": "github:Silicon-Based-Latent-Space/dsh-enhance-silicon-based",
+  "kind": "plugin",
+  "name": "dsh-enhance-silicon-based",
+  "description": "更好的 DSH - 面向 DeepSeek Harness 的增强合集",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Silicon-Based-Latent-Space/dsh-enhance-silicon-based",
+  "repositoryUrl": "https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11932
+}
