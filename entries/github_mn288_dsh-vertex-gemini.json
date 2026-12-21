@@ -1,0 +1,20 @@
+{
+  "id": "github:mn288/dsh-vertex-gemini",
+  "kind": "plugin",
+  "name": "dsh-vertex-gemini",
+  "description": "DeepSeek Harness plugin: Gemini on Google Cloud Vertex AI through Application Default Credentials",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mn288/dsh-vertex-gemini",
+  "repositoryUrl": "https://github.com/mn288/dsh-vertex-gemini",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12172
+}
