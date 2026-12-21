@@ -1,0 +1,20 @@
+{
+  "id": "github:MaloneTalk/DataAgent",
+  "kind": "plugin",
+  "name": "DataAgent",
+  "description": "LLM-powered natural language data agent — no vector retrieval, pure JDBC multi-datasource support, with a semantic layer that maps business language to schemas.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MaloneTalk/DataAgent",
+  "repositoryUrl": "https://github.com/MaloneTalk/DataAgent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12151
+}
