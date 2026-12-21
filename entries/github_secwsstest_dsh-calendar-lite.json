@@ -1,0 +1,20 @@
+{
+  "id": "github:secwsstest/dsh-calendar-lite",
+  "kind": "plugin",
+  "name": "dsh-calendar-lite",
+  "description": "轻量滴答式月历/任务插件 for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "secwsstest/dsh-calendar-lite",
+  "repositoryUrl": "https://github.com/secwsstest/dsh-calendar-lite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12469
+}
