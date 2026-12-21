@@ -1,0 +1,20 @@
+{
+  "id": "github:Delthin/dsh-plugins",
+  "kind": "plugin",
+  "name": "dsh-plugins",
+  "description": "Independently versioned DSH plugins maintained by Delthin",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Delthin/dsh-plugins",
+  "repositoryUrl": "https://github.com/Delthin/dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12268
+}
