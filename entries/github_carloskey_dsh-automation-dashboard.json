@@ -1,0 +1,20 @@
+{
+  "id": "github:carloskey/dsh-automation-dashboard",
+  "kind": "plugin",
+  "name": "dsh-automation-dashboard",
+  "description": "A standalone sci-fi dashboard for the official automation tasks: task status cards, a top readout bar (fired today, on-time delivery rate, next-run countdown) and a delivery-record timeline. Read only — every value comes from the official schedule service, and the Automation tasks page is left untouched.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "carloskey/dsh-automation-dashboard",
+  "repositoryUrl": "https://github.com/carloskey/dsh-automation-dashboard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12324
+}
