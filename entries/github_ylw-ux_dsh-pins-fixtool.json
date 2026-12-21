@@ -1,0 +1,20 @@
+{
+  "id": "github:ylw-ux/dsh-pins-fixtool",
+  "kind": "plugin",
+  "name": "dsh-pins-fixtool",
+  "description": "deepseek web端插件：把对话里划选的段落固定到右侧栏，像便签一样排成一列；点一下跳回原文，打 @ 引用进消息。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ylw-ux/dsh-pins-fixtool",
+  "repositoryUrl": "https://github.com/ylw-ux/dsh-pins-fixtool",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11949
+}
