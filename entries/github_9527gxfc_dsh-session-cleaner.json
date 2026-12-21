@@ -1,0 +1,20 @@
+{
+  "id": "github:9527gxfc/dsh-session-cleaner",
+  "kind": "plugin",
+  "name": "dsh-session-cleaner",
+  "description": "会话清理器 Session Cleaner for DeepSeek Harness (DSH) plugin: list active and archived sessions, permanently delete selected sessions and their image attachments, prune orphaned images. DeepSeek Harness 会话清理插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "9527gxfc/dsh-session-cleaner",
+  "repositoryUrl": "https://github.com/9527gxfc/dsh-session-cleaner",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11952
+}
