@@ -1,0 +1,20 @@
+{
+  "id": "github:theBeautifulIce/dsh-orchestra",
+  "kind": "plugin",
+  "name": "dsh-orchestra",
+  "description": "Related DeepSeek Harness project: theBeautifulIce/dsh-orchestra",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "theBeautifulIce/dsh-orchestra",
+  "repositoryUrl": "https://github.com/theBeautifulIce/dsh-orchestra",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12471
+}
