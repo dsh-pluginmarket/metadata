@@ -1,0 +1,20 @@
+{
+  "id": "github:Sivan757/dsh-agent-plugins-market",
+  "kind": "plugin",
+  "name": "dsh-agent-plugins-market",
+  "description": "Skills and extensions manager for DeepSeek Harness (DSH). Install Claude Code, Codex, Cursor and Kimi plugin repositories as they are, without waiting for a DSH port.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Sivan757/dsh-agent-plugins-market",
+  "repositoryUrl": "https://github.com/Sivan757/dsh-agent-plugins-market",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12419
+}
