@@ -1,0 +1,20 @@
+{
+  "id": "github:caseclose/dsh-whip-supervisor",
+  "kind": "plugin",
+  "name": "dsh-whip-supervisor",
+  "description": "DeepSeek Harness host-only plugin: a separate supervisor model nudges the main model into writing user-visible text when it only thinks and calls tools.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "caseclose/dsh-whip-supervisor",
+  "repositoryUrl": "https://github.com/caseclose/dsh-whip-supervisor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12229
+}
