@@ -1,0 +1,20 @@
+{
+  "id": "github:tinqiao-oss/clawtouch-mcp",
+  "kind": "plugin",
+  "name": "clawtouch-mcp",
+  "description": "ClawTouch MCP server — exposes a real USB-HID keyboard/mouse (Raspberry Pi Pico 2 or ESP32-S3) as Model Context Protocol tools for any LLM agent. MIT.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tinqiao-oss/clawtouch-mcp",
+  "repositoryUrl": "https://github.com/tinqiao-oss/clawtouch-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12477
+}
