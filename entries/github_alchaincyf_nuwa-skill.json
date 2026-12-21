@@ -1,0 +1,20 @@
+{
+  "id": "github:alchaincyf/nuwa-skill",
+  "kind": "plugin",
+  "name": "nuwa-skill",
+  "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "alchaincyf/nuwa-skill",
+  "repositoryUrl": "https://github.com/alchaincyf/nuwa-skill",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12336
+}
