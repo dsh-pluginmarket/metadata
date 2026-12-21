@@ -1,0 +1,20 @@
+{
+  "id": "github:chenyinrusi/dsh-engineering-skills",
+  "kind": "plugin",
+  "name": "dsh-engineering-skills",
+  "description": "Five engineering-discipline skills for AI coding agents (DeepSeek Harness, Claude Code, Codex): 18-dimension code review, CI failure triage, shell safety, redundancy/boundary audit, and cross-repo pattern absorption - pure markdown, no install.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenyinrusi/dsh-engineering-skills",
+  "repositoryUrl": "https://github.com/chenyinrusi/dsh-engineering-skills",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11926
+}
