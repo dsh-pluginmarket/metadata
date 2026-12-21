@@ -1,0 +1,20 @@
+{
+  "id": "github:379858263/dsh-sticky-notes-lite",
+  "kind": "plugin",
+  "name": "dsh-sticky-notes-lite",
+  "description": "极简便签墙 for DeepSeek Harness: 左侧栏一键记录灵感，支持草稿、编辑与撤销；仅保存在浏览器本机。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "379858263/dsh-sticky-notes-lite",
+  "repositoryUrl": "https://github.com/379858263/dsh-sticky-notes-lite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12388
+}
