@@ -1,0 +1,20 @@
+{
+  "id": "github:JulyFai/dsh-universal-preview",
+  "kind": "plugin",
+  "name": "dsh-universal-preview",
+  "description": "DSH 右侧栏全能预览：视频/音频流式播放，压缩包、字体、字幕、3D 模型、EPUB、TOML、Intel HEX、HEIC/AVIF/TIFF 等内置预览不支持的格式",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "JulyFai/dsh-universal-preview",
+  "repositoryUrl": "https://github.com/JulyFai/dsh-universal-preview",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12030
+}
