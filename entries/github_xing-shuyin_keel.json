@@ -1,0 +1,20 @@
+{
+  "id": "github:xing-shuyin/keel",
+  "kind": "plugin",
+  "name": "keel",
+  "description": "Just open your browser — get all your work done.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xing-shuyin/keel",
+  "repositoryUrl": "https://github.com/xing-shuyin/keel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12206
+}
