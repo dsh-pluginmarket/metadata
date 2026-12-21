@@ -1,0 +1,20 @@
+{
+  "id": "github:vicyangworld/dsh-music",
+  "kind": "plugin",
+  "name": "dsh-music",
+  "description": "DSH music plugin: local library, online preview (like to keep), personalized recommendations, welcome onboarding with starter library. 本地曲库·在线试听·个性推荐·欢迎页引导",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vicyangworld/dsh-music",
+  "repositoryUrl": "https://github.com/vicyangworld/dsh-music",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12483
+}
