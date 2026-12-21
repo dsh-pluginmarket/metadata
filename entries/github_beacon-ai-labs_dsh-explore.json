@@ -1,0 +1,20 @@
+{
+  "id": "github:beacon-ai-labs/dsh-explore",
+  "kind": "plugin",
+  "name": "dsh-explore",
+  "description": "DSH Explore is a DeepSeek Harness plugin to discover, preview, and remix interactive AI projects.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "beacon-ai-labs/dsh-explore",
+  "repositoryUrl": "https://github.com/beacon-ai-labs/dsh-explore",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12265
+}
