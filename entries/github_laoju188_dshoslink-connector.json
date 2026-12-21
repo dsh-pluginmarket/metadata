@@ -1,0 +1,20 @@
+{
+  "id": "github:laoju188/dshoslink-connector",
+  "kind": "plugin",
+  "name": "dshoslink-connector",
+  "description": "DeepSeek Harness (DSH) Windows plugin for a native HarmonyOS companion app. 鸿蒙手机接续桌面会话、接收任务通知，支持局域网与 Pro 跨网。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "laoju188/dshoslink-connector",
+  "repositoryUrl": "https://github.com/laoju188/dshoslink-connector",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12042
+}
