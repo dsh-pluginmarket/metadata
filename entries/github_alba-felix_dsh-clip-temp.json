@@ -1,0 +1,20 @@
+{
+  "id": "github:alba-felix/dsh-clip-temp",
+  "kind": "plugin",
+  "name": "dsh-clip-temp",
+  "description": "把长粘贴转成临时文本胶囊，可打开、换路径或删除。 | Turn long pastes into temporary clipboard capsules you can open, relocate, or remove.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "alba-felix/dsh-clip-temp",
+  "repositoryUrl": "https://github.com/alba-felix/dsh-clip-temp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12064
+}
