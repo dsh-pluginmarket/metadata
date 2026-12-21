@@ -1,0 +1,20 @@
+{
+  "id": "github:LeoGoat2004/dsh-memorax-feishu-bridge",
+  "kind": "plugin",
+  "name": "dsh-memorax-feishu-bridge",
+  "description": "MemoraX Feishu Group Bridge: binds Feishu/Lark group chats served by the DSH IM connector to MemoraX projects through project-scoped API keys.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LeoGoat2004/dsh-memorax-feishu-bridge",
+  "repositoryUrl": "https://github.com/LeoGoat2004/dsh-memorax-feishu-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12491
+}
