@@ -1,0 +1,20 @@
+{
+  "id": "github:norfish/ink-dsh-plugins",
+  "kind": "plugin",
+  "name": "ink-dsh-plugins",
+  "description": "deepseek harness enforce plugins",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "norfish/ink-dsh-plugins",
+  "repositoryUrl": "https://github.com/norfish/ink-dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11936
+}
