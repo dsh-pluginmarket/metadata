@@ -1,0 +1,20 @@
+{
+  "id": "github:Haobot/Projennial",
+  "kind": "plugin",
+  "name": "Projennial",
+  "description": "Projennial = Project + Perennial Project care, year after year. 延续项目生命的长期主义工具。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Haobot/Projennial",
+  "repositoryUrl": "https://github.com/Haobot/Projennial",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11956
+}
