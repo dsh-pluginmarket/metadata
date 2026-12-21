@@ -1,0 +1,20 @@
+{
+  "id": "github:hyan57056-droid/xiaoshuoyuedu",
+  "kind": "plugin",
+  "name": "xiaoshuoyuedu",
+  "description": "Floating TXT reader for DeepSeek Harness — continuous auto-scroll, adjustable size/opacity, one-key hiding.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hyan57056-droid/xiaoshuoyuedu",
+  "repositoryUrl": "https://github.com/hyan57056-droid/xiaoshuoyuedu",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12291
+}
