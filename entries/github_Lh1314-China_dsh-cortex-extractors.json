@@ -1,0 +1,20 @@
+{
+  "id": "github:Lh1314-China/dsh-cortex-extractors",
+  "kind": "plugin",
+  "name": "dsh-cortex-extractors",
+  "description": "OCR/ASR extraction bridge for DSH Cortex: Windows OCR, Tesseract, optional local PaddleOCR and whisper.cpp.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lh1314-China/dsh-cortex-extractors",
+  "repositoryUrl": "https://github.com/Lh1314-China/dsh-cortex-extractors",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12175
+}
