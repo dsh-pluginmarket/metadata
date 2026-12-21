@@ -1,0 +1,20 @@
+{
+  "id": "github:WJDdidi-1/ai-context-doctor",
+  "kind": "plugin",
+  "name": "ai-context-doctor",
+  "description": "Find the files your AI coding agent should not read before sending it your repo.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WJDdidi-1/ai-context-doctor",
+  "repositoryUrl": "https://github.com/WJDdidi-1/ai-context-doctor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12452
+}
