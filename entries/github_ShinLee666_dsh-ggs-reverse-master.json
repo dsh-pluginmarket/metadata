@@ -1,0 +1,20 @@
+{
+  "id": "github:ShinLee666/dsh-ggs-reverse-master",
+  "kind": "plugin",
+  "name": "dsh-ggs-reverse-master",
+  "description": "DeepSeek Harness bundle: AI-authored reverse-engineering practice arena (CTF/crack/malware/pwn/APK).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ShinLee666/dsh-ggs-reverse-master",
+  "repositoryUrl": "https://github.com/ShinLee666/dsh-ggs-reverse-master",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12319
+}
