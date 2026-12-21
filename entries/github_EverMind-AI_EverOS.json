@@ -1,0 +1,20 @@
+{
+  "id": "github:EverMind-AI/EverOS",
+  "kind": "plugin",
+  "name": "EverOS",
+  "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "EverMind-AI/EverOS",
+  "repositoryUrl": "https://github.com/EverMind-AI/EverOS",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12468
+}
