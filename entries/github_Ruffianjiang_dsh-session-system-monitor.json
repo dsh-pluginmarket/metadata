@@ -1,0 +1,20 @@
+{
+  "id": "github:Ruffianjiang/dsh-session-system-monitor",
+  "kind": "plugin",
+  "name": "dsh-session-system-monitor",
+  "description": "dsh-plugin",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ruffianjiang/dsh-session-system-monitor",
+  "repositoryUrl": "https://github.com/Ruffianjiang/dsh-session-system-monitor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12415
+}
