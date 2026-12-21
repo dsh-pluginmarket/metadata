@@ -1,0 +1,20 @@
+{
+  "id": "github:yakumioto/dsh-workspace-superagent",
+  "kind": "plugin",
+  "name": "dsh-workspace-superagent",
+  "description": "Binds DSH workspaces to Git repositories and IM bots; turns messages into Issues, Runs, and pull requests for human review.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yakumioto/dsh-workspace-superagent",
+  "repositoryUrl": "https://github.com/yakumioto/dsh-workspace-superagent",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11960
+}
