@@ -1,0 +1,20 @@
+{
+  "id": "github:ccr-wer/dsh-pool-water-theme",
+  "kind": "plugin",
+  "name": "dsh-pool-water-theme",
+  "description": "Animated pool-water backdrop theme plugin for the DSH Web GUI (WebGL, HDRP pool preset params)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ccr-wer/dsh-pool-water-theme",
+  "repositoryUrl": "https://github.com/ccr-wer/dsh-pool-water-theme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12398
+}
