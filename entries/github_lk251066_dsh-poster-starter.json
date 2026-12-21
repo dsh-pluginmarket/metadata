@@ -1,0 +1,20 @@
+{
+  "id": "github:lk251066/dsh-poster-starter",
+  "kind": "plugin",
+  "name": "dsh-poster-starter",
+  "description": "A DeepSeek Harness plugin for bilingual poster layout planning and copy review, with a bundled agent skill and offline example",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lk251066/dsh-poster-starter",
+  "repositoryUrl": "https://github.com/lk251066/dsh-poster-starter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12475
+}
