@@ -1,0 +1,20 @@
+{
+  "id": "github:chenyinrusi/dsh-kanban-mcp",
+  "kind": "plugin",
+  "name": "dsh-kanban-mcp",
+  "description": "Filesystem-driven four-lane kanban board (todo / doing / blocked / done) as a read-only MCP server and Python API. Works with DeepSeek Harness and any MCP client.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chenyinrusi/dsh-kanban-mcp",
+  "repositoryUrl": "https://github.com/chenyinrusi/dsh-kanban-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11924
+}
