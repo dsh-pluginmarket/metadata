@@ -1,0 +1,20 @@
+{
+  "id": "github:dtapps/dsh-git-guard",
+  "kind": "plugin",
+  "name": "dsh-git-guard",
+  "description": "阻止 agent 自行执行 git commit、git push 等写操作，装到 profile 后对整个 Harness 生效。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dtapps/dsh-git-guard",
+  "repositoryUrl": "https://github.com/dtapps/dsh-git-guard",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12338
+}
