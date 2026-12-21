@@ -1,0 +1,20 @@
+{
+  "id": "github:Ansellwan/DSH-prompt-polish",
+  "kind": "plugin",
+  "name": "DSH-prompt-polish",
+  "description": "DSH 输入框提示词打磨插件：一键把草稿重写成清晰可发送的提示词；模型用你当前对话选的那个，假设逐条可见，不满意一键还原。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ansellwan/DSH-prompt-polish",
+  "repositoryUrl": "https://github.com/Ansellwan/DSH-prompt-polish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12210
+}
