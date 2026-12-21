@@ -1,0 +1,20 @@
+{
+  "id": "github:chengliang1228/dsh-cyt-forwarder",
+  "kind": "plugin",
+  "name": "dsh-cyt-forwarder",
+  "description": "chengyuntong DSH plugin",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chengliang1228/dsh-cyt-forwarder",
+  "repositoryUrl": "https://github.com/chengliang1228/dsh-cyt-forwarder",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12058
+}
