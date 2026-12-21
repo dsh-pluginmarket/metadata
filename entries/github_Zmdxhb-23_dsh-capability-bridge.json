@@ -1,0 +1,20 @@
+{
+  "id": "github:Zmdxhb-23/dsh-capability-bridge",
+  "kind": "plugin",
+  "name": "dsh-capability-bridge",
+  "description": "DeepSeek Harness 能力桥接插件：为缺少识图等能力的模型配置备用模型与 API，自动/强制调用完成图像识别等任务。A DSH plugin that bridges missing capabilities (e.g. vision) by calling a configured fallback model/API.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Zmdxhb-23/dsh-capability-bridge",
+  "repositoryUrl": "https://github.com/Zmdxhb-23/dsh-capability-bridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12486
+}
