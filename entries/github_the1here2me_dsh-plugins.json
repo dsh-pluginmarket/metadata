@@ -1,0 +1,20 @@
+{
+  "id": "github:the1here2me/dsh-plugins",
+  "kind": "plugin",
+  "name": "dsh-plugins",
+  "description": "Related DeepSeek Harness project: the1here2me/dsh-plugins",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "the1here2me/dsh-plugins",
+  "repositoryUrl": "https://github.com/the1here2me/dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12159
+}
