@@ -1,0 +1,20 @@
+{
+  "id": "github:miorin-chan/dsh-interaction-ui",
+  "kind": "plugin",
+  "name": "dsh-interaction-ui",
+  "description": "Anchored interaction panels and composer notices for DSH plugins.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "miorin-chan/dsh-interaction-ui",
+  "repositoryUrl": "https://github.com/miorin-chan/dsh-interaction-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12254
+}
