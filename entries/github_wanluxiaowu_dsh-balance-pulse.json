@@ -1,0 +1,20 @@
+{
+  "id": "github:wanluxiaowu/dsh-balance-pulse",
+  "kind": "plugin",
+  "name": "dsh-balance-pulse",
+  "description": "Real-time DeepSeek API balance dock for DeepSeek Harness - auto-opens on launch, refreshes every 15s, and never covers chat content.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wanluxiaowu/dsh-balance-pulse",
+  "repositoryUrl": "https://github.com/wanluxiaowu/dsh-balance-pulse",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11935
+}
