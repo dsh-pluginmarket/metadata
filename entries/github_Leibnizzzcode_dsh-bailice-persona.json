@@ -1,0 +1,20 @@
+{
+  "id": "github:Leibnizzzcode/dsh-bailice-persona",
+  "kind": "plugin",
+  "name": "dsh-bailice-persona",
+  "description": "柏.Ice 人格与品牌层插件：人格注入、自动换会接力、可选自主时间和小红书桥工具，以及配套的 DSH 界面。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Leibnizzzcode/dsh-bailice-persona",
+  "repositoryUrl": "https://github.com/Leibnizzzcode/dsh-bailice-persona",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12354
+}
