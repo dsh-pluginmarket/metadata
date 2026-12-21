@@ -1,0 +1,20 @@
+{
+  "id": "github:luocheng812/dsh-vidglean",
+  "kind": "plugin",
+  "name": "dsh-vidglean",
+  "description": "VidGlean (观笺) — DSH plugin: turn Bilibili / YouTube / yt-dlp videos into summaries, notes, flashcards, quizzes and Q&A",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "luocheng812/dsh-vidglean",
+  "repositoryUrl": "https://github.com/luocheng812/dsh-vidglean",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12109
+}
