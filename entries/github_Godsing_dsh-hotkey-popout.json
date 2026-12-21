@@ -1,0 +1,20 @@
+{
+  "id": "github:Godsing/dsh-hotkey-popout",
+  "kind": "plugin",
+  "name": "dsh-hotkey-popout",
+  "description": "Global-hotkey floating DeepSeek Harness chat panel for macOS.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Godsing/dsh-hotkey-popout",
+  "repositoryUrl": "https://github.com/Godsing/dsh-hotkey-popout",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12150
+}
