@@ -1,0 +1,20 @@
+{
+  "id": "github:CHNAQW/dsh-app-row-brand",
+  "kind": "plugin",
+  "name": "dsh-app-row-brand",
+  "description": "Related DeepSeek Harness project: CHNAQW/dsh-app-row-brand",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "CHNAQW/dsh-app-row-brand",
+  "repositoryUrl": "https://github.com/CHNAQW/dsh-app-row-brand",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11951
+}
