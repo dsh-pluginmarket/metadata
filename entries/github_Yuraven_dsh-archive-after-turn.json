@@ -1,0 +1,20 @@
+{
+  "id": "github:Yuraven/dsh-archive-after-turn",
+  "kind": "plugin",
+  "name": "dsh-archive-after-turn",
+  "description": "DeepSeek Harness tool: archive the calling session after the current turn finishes (for scheduled checks with nothing to report).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Yuraven/dsh-archive-after-turn",
+  "repositoryUrl": "https://github.com/Yuraven/dsh-archive-after-turn",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12289
+}
