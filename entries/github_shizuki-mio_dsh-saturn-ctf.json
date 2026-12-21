@@ -1,0 +1,20 @@
+{
+  "id": "github:shizuki-mio/dsh-saturn-ctf",
+  "kind": "plugin",
+  "name": "dsh-saturn-ctf",
+  "description": "DeepSeek Harness plugin: dispatch CTF and pentest requests to the local Saturn runtime (ctf@1).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shizuki-mio/dsh-saturn-ctf",
+  "repositoryUrl": "https://github.com/shizuki-mio/dsh-saturn-ctf",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12405
+}
