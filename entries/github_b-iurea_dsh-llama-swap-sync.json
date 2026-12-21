@@ -1,0 +1,20 @@
+{
+  "id": "github:b-iurea/dsh-llama-swap-sync",
+  "kind": "plugin",
+  "name": "dsh-llama-swap-sync",
+  "description": "dsh plugin that keeps llama-swap providers' model lists, context, output limits and reasoning levels in sync with the server",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "b-iurea/dsh-llama-swap-sync",
+  "repositoryUrl": "https://github.com/b-iurea/dsh-llama-swap-sync",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12273
+}
