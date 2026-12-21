@@ -1,0 +1,20 @@
+{
+  "id": "github:PleasantGoat17/dsh-ore-ui",
+  "kind": "plugin",
+  "name": "dsh-ore-ui",
+  "description": "Ore UI style theme plugin for DeepSeek Harness (DSH NEXT).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PleasantGoat17/dsh-ore-ui",
+  "repositoryUrl": "https://github.com/PleasantGoat17/dsh-ore-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12497
+}
