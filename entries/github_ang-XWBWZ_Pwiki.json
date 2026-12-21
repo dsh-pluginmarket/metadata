@@ -1,0 +1,20 @@
+{
+  "id": "github:ang-XWBWZ/Pwiki",
+  "kind": "plugin",
+  "name": "Pwiki",
+  "description": "Local-first knowledge retrieval engine for AI agents — BM25, semantic search, reranking, MCP, Pi Agent and DeepSeek Harness integration.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ang-XWBWZ/Pwiki",
+  "repositoryUrl": "https://github.com/ang-XWBWZ/Pwiki",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12033
+}
