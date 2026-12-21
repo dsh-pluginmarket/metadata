@@ -1,0 +1,20 @@
+{
+  "id": "github:ChongCyrus/agent-team-playbook",
+  "kind": "plugin",
+  "name": "agent-team-playbook",
+  "description": "反馈驱动的多智能体协作规程（DSH / DeepSeek Harness 插件）：把每轮反馈变成流程改进，落成可执行的协作工作流、审计与复盘；提供 /atp 命令、Web 面板与手机原生面板",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ChongCyrus/agent-team-playbook",
+  "repositoryUrl": "https://github.com/ChongCyrus/agent-team-playbook",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12019
+}
