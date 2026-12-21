@@ -1,0 +1,20 @@
+{
+  "id": "github:qianzuibugui/dsh-freecad-plugin",
+  "kind": "plugin",
+  "name": "dsh-freecad-plugin",
+  "description": "DeepSeek Harness 插件，让 AI 直接驱动本机 FreeCAD：20 个工具覆盖 GUI 线程 Python、视口截图、几何体检、GLB/STEP/STL/3MF 导出、后台任务、对象增删改查、快照回滚、CalculiX FEM 与零件库。需 FreeCADMCP addon 在运行",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qianzuibugui/dsh-freecad-plugin",
+  "repositoryUrl": "https://github.com/qianzuibugui/dsh-freecad-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12212
+}
