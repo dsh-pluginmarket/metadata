@@ -1,0 +1,20 @@
+{
+  "id": "github:LetDshGreatAgain/dsh-plugin-index",
+  "kind": "plugin",
+  "name": "dsh-plugin-index",
+  "description": "DSH 插件索引：每日扫描 GitHub，产出可被 agent 检索的插件/技能目录（含官方市场格式与原生能力清单）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LetDshGreatAgain/dsh-plugin-index",
+  "repositoryUrl": "https://github.com/LetDshGreatAgain/dsh-plugin-index",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12406
+}
