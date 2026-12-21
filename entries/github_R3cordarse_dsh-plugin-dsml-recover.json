@@ -1,0 +1,20 @@
+{
+  "id": "github:R3cordarse/dsh-plugin-dsml-recover",
+  "kind": "plugin",
+  "name": "dsh-plugin-dsml-recover",
+  "description": "DeepSeek Harness plugin that recovers DeepSeek DSML tool calls leaked as assistant text",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "R3cordarse/dsh-plugin-dsml-recover",
+  "repositoryUrl": "https://github.com/R3cordarse/dsh-plugin-dsml-recover",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12448
+}
