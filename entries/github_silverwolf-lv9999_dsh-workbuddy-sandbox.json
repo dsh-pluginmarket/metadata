@@ -1,0 +1,20 @@
+{
+  "id": "github:silverwolf-lv9999/dsh-workbuddy-sandbox",
+  "kind": "plugin",
+  "name": "dsh-workbuddy-sandbox",
+  "description": "Drive WorkBuddy cloud sandboxes from DeepSeek Harness (E2B envd + ACP).",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "silverwolf-lv9999/dsh-workbuddy-sandbox",
+  "repositoryUrl": "https://github.com/silverwolf-lv9999/dsh-workbuddy-sandbox",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12098
+}
