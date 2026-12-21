@@ -1,0 +1,20 @@
+{
+  "id": "github:feigo313/dsh-leader",
+  "kind": "plugin",
+  "name": "dsh-leader",
+  "description": "Root-session Leader contract for DeepSeek Harness: orchestrate, delegate to subagents, audit.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "feigo313/dsh-leader",
+  "repositoryUrl": "https://github.com/feigo313/dsh-leader",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12393
+}
