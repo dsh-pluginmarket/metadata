@@ -1,0 +1,20 @@
+{
+  "id": "github:WaterDJiang/wtt-dsh-plugin",
+  "kind": "plugin",
+  "name": "wtt-dsh-plugin",
+  "description": "DeepSeek Harness 的 WTT 插件合集。用 WTT Bot 和小瓦对话，按需展开创作画布、股票分析、题库与记忆知识库。可制作可编辑课件、追溯原文并按版本出题。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "WaterDJiang/wtt-dsh-plugin",
+  "repositoryUrl": "https://github.com/WaterDJiang/wtt-dsh-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11920
+}
