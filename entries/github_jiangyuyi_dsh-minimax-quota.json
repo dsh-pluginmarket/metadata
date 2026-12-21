@@ -1,0 +1,20 @@
+{
+  "id": "github:jiangyuyi/dsh-minimax-quota",
+  "kind": "plugin",
+  "name": "dsh-minimax-quota",
+  "description": "MiniMax 5-hour and weekly quota indicator for the DeepSeek Harness composer.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jiangyuyi/dsh-minimax-quota",
+  "repositoryUrl": "https://github.com/jiangyuyi/dsh-minimax-quota",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12306
+}
