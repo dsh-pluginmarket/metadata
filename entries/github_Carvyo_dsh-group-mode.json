@@ -1,0 +1,20 @@
+{
+  "id": "github:Carvyo/dsh-group-mode",
+  "kind": "plugin",
+  "name": "dsh-group-mode",
+  "description": "在 DSH 中用群聊式频道和任务单组织多会话协作。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Carvyo/dsh-group-mode",
+  "repositoryUrl": "https://github.com/Carvyo/dsh-group-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 11919
+}
