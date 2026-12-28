@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-focus-loop",
+  "kind": "plugin",
+  "name": "dsh-focus-loop",
+  "description": "Related DeepSeek Harness project: zhang-1239/dsh-focus-loop",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-focus-loop",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-focus-loop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12772
+}
