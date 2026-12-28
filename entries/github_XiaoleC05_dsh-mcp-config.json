@@ -1,0 +1,20 @@
+{
+  "id": "github:XiaoleC05/dsh-mcp-config",
+  "kind": "plugin",
+  "name": "dsh-mcp-config",
+  "description": "DeepSeek Harness 独立 MCP 配置包：Context7、Playwright、codebase-memory。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "XiaoleC05/dsh-mcp-config",
+  "repositoryUrl": "https://github.com/XiaoleC05/dsh-mcp-config",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12919
+}
