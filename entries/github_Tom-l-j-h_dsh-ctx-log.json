@@ -1,0 +1,20 @@
+{
+  "id": "github:Tom-l-j-h/dsh-ctx-log",
+  "kind": "plugin",
+  "name": "dsh-ctx-log",
+  "description": "DeepSeek Harness plugin: full-fidelity session context trail logging (JSONL) + compaction-safe recall",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Tom-l-j-h/dsh-ctx-log",
+  "repositoryUrl": "https://github.com/Tom-l-j-h/dsh-ctx-log",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12907
+}
