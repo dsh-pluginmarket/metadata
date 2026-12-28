@@ -1,0 +1,20 @@
+{
+  "id": "github:cubeyu/dsh-app-center",
+  "kind": "plugin",
+  "name": "dsh-app-center",
+  "description": "App Center (community edition) for DeepSeek Harness: mini apps that live beside your conversation — cards, board, floating windows, right pane, market.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cubeyu/dsh-app-center",
+  "repositoryUrl": "https://github.com/cubeyu/dsh-app-center",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12704
+}
