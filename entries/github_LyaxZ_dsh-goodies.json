@@ -1,0 +1,20 @@
+{
+  "id": "github:LyaxZ/dsh-goodies",
+  "kind": "plugin",
+  "name": "dsh-goodies",
+  "description": "小功能合集：思考强度滑块、实时HUD、每条回答的成绩单、完成通知与界面动效。只改前端显示，可逐项开关，不改模型请求，也不上传数据。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LyaxZ/dsh-goodies",
+  "repositoryUrl": "https://github.com/LyaxZ/dsh-goodies",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12611
+}
