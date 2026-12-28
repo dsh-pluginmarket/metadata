@@ -1,0 +1,20 @@
+{
+  "id": "github:yidasanqian/dsh-code-simplifier",
+  "kind": "plugin",
+  "name": "dsh-code-simplifier",
+  "description": "DeepSeek Harness bundle that registers the code-simplifier skill: simplify recently changed code without changing behavior.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yidasanqian/dsh-code-simplifier",
+  "repositoryUrl": "https://github.com/yidasanqian/dsh-code-simplifier",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13001
+}
