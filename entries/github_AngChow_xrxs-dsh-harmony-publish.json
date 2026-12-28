@@ -1,0 +1,20 @@
+{
+  "id": "github:AngChow/xrxs-dsh-harmony-publish",
+  "kind": "plugin",
+  "name": "xrxs-dsh-harmony-publish",
+  "description": "DSH plugin: safe HarmonyOS build, Bugly symbol upload, AppGallery Connect upload and review submission with credential redaction and human approval",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AngChow/xrxs-dsh-harmony-publish",
+  "repositoryUrl": "https://github.com/AngChow/xrxs-dsh-harmony-publish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13036
+}
