@@ -1,0 +1,20 @@
+{
+  "id": "github:weixiaolv/dsh-sidebar-cards",
+  "kind": "plugin",
+  "name": "dsh-sidebar-cards",
+  "description": "A sidebar tool for DeepSeek Harness: switch between the card list and the native list, group workspaces and plugins, and browse the project file tree.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "weixiaolv/dsh-sidebar-cards",
+  "repositoryUrl": "https://github.com/weixiaolv/dsh-sidebar-cards",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12632
+}
