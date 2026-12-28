@@ -1,0 +1,20 @@
+{
+  "id": "github:AuoraCounty/dsh-sci-compute",
+  "kind": "plugin",
+  "name": "dsh-sci-compute",
+  "description": "DeepSeek Harness 科学计算插件。高等数学和线性代数默认精确式，物理实验默认不确定度。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AuoraCounty/dsh-sci-compute",
+  "repositoryUrl": "https://github.com/AuoraCounty/dsh-sci-compute",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12584
+}
