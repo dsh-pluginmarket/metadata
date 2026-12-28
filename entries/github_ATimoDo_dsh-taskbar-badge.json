@@ -1,0 +1,20 @@
+{
+  "id": "github:ATimoDo/dsh-taskbar-badge",
+  "kind": "plugin",
+  "name": "dsh-taskbar-badge",
+  "description": "DSH任务栏角标插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ATimoDo/dsh-taskbar-badge",
+  "repositoryUrl": "https://github.com/ATimoDo/dsh-taskbar-badge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13079
+}
