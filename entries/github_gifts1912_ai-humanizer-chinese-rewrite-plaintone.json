@@ -1,0 +1,20 @@
+{
+  "id": "github:gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+  "kind": "plugin",
+  "name": "ai-humanizer-chinese-rewrite-plaintone",
+  "description": "AI humanizer and Chinese rewrite: polish Chinese drafts by flagging machine-written sentences, saying why, and rewriting only those. Numbers, quotes and names are checked; exports Word with tracked changes. Detection runs locally.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+  "repositoryUrl": "https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12922
+}
