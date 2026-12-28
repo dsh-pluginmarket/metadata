@@ -1,0 +1,20 @@
+{
+  "id": "github:tc-adventureking/Taskflow",
+  "kind": "plugin",
+  "name": "Taskflow",
+  "description": "Multi-agent coding teams for Codex & DeepSeek Harness. Plan dependencies, run parallel tasks and verify handoffs. 主对话调度子 Agent 团队，按依赖分工、并行开发与测试、统一验收。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tc-adventureking/Taskflow",
+  "repositoryUrl": "https://github.com/tc-adventureking/Taskflow",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13017
+}
