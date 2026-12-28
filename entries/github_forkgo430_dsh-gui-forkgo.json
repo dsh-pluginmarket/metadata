@@ -1,0 +1,20 @@
+{
+  "id": "github:forkgo430/dsh-gui-forkgo",
+  "kind": "plugin",
+  "name": "dsh-gui-forkgo",
+  "description": "DSH 的 Windows 桌面操控引擎：10 个 MCP 工具覆盖屏幕、鼠标键盘、窗口与进程、系统任务、网页读取、虚拟桌面与独立子会话，附桌面操作技能与单文件 Rust 内核 · 支持 Windows 10/11 · 作者赢容",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "forkgo430/dsh-gui-forkgo",
+  "repositoryUrl": "https://github.com/forkgo430/dsh-gui-forkgo",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12925
+}
