@@ -1,0 +1,20 @@
+{
+  "id": "github:Vikrant-Aleph/DSH-FortisLoop",
+  "kind": "plugin",
+  "name": "DSH-FortisLoop",
+  "description": "DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。 | Independent completion checks for DeepSeek Harness with gap feedback and rechecks.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Vikrant-Aleph/DSH-FortisLoop",
+  "repositoryUrl": "https://github.com/Vikrant-Aleph/DSH-FortisLoop",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12647
+}
