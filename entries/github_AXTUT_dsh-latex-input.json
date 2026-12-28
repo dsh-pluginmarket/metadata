@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-latex-input",
+  "kind": "plugin",
+  "name": "dsh-latex-input",
+  "description": "DSH composer formula preview, ambiguity choices, and symbol input.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-latex-input",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-latex-input",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12955
+}
