@@ -1,0 +1,20 @@
+{
+  "id": "github:tingyumian662/dsh-next-predict",
+  "kind": "plugin",
+  "name": "dsh-next-predict",
+  "description": "Codex 式输入框预测 for DeepSeek Harness (dsh)：每轮回复结束后预测你下一句，灰字显示在空输入框，Tab 采纳不发送",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tingyumian662/dsh-next-predict",
+  "repositoryUrl": "https://github.com/tingyumian662/dsh-next-predict",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12612
+}
