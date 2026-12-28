@@ -1,0 +1,20 @@
+{
+  "id": "github:ranranyya/dsh-taskbridge",
+  "kind": "plugin",
+  "name": "dsh-taskbridge",
+  "description": "Safe, isolated AI delegation for Codex, Antigravity & Claude Code: DeepSeek Harness codes and tests in reusable isolated workspaces (zero source-repo pollution until reviewed & three-way merged), cutting host model costs by 76%–85% with zero-polling waits.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ranranyya/dsh-taskbridge",
+  "repositoryUrl": "https://github.com/ranranyya/dsh-taskbridge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12993
+}
