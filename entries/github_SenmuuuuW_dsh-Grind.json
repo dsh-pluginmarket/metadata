@@ -1,0 +1,20 @@
+{
+  "id": "github:SenmuuuuW/dsh-Grind",
+  "kind": "plugin",
+  "name": "dsh-Grind",
+  "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SenmuuuuW/dsh-Grind",
+  "repositoryUrl": "https://github.com/SenmuuuuW/dsh-Grind",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12655
+}
