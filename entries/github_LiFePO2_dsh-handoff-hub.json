@@ -1,0 +1,20 @@
+{
+  "id": "github:LiFePO2/dsh-handoff-hub",
+  "kind": "plugin",
+  "name": "dsh-handoff-hub",
+  "description": "Simultaneous handoff-document sync for independent DeepSeek Harness sessions.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LiFePO2/dsh-handoff-hub",
+  "repositoryUrl": "https://github.com/LiFePO2/dsh-handoff-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12811
+}
