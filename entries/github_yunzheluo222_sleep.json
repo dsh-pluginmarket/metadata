@@ -1,0 +1,20 @@
+{
+  "id": "github:yunzheluo222/sleep",
+  "kind": "plugin",
+  "name": "sleep",
+  "description": "睡眠疗愈 — 把睡眠当作自我观察入口的 DeepSeek Harness 插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yunzheluo222/sleep",
+  "repositoryUrl": "https://github.com/yunzheluo222/sleep",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12909
+}
