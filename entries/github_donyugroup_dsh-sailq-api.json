@@ -1,0 +1,20 @@
+{
+  "id": "github:donyugroup/dsh-sailq-api",
+  "kind": "plugin",
+  "name": "dsh-sailq-api",
+  "description": "Related DeepSeek Harness project: donyugroup/dsh-sailq-api",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "donyugroup/dsh-sailq-api",
+  "repositoryUrl": "https://github.com/donyugroup/dsh-sailq-api",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12934
+}
