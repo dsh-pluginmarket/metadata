@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-reasoning-merge",
+  "kind": "plugin",
+  "name": "dsh-reasoning-merge",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-reasoning-merge",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-reasoning-merge",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-reasoning-merge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12852
+}
