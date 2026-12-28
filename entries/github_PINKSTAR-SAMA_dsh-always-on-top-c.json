@@ -1,0 +1,20 @@
+{
+  "id": "github:PINKSTAR-SAMA/dsh-always-on-top-c",
+  "kind": "plugin",
+  "name": "dsh-always-on-top-c",
+  "description": "Windows title-bar pin with eight-way snapping; unpinning a snapped window centers the default startup size.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PINKSTAR-SAMA/dsh-always-on-top-c",
+  "repositoryUrl": "https://github.com/PINKSTAR-SAMA/dsh-always-on-top-c",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13094
+}
