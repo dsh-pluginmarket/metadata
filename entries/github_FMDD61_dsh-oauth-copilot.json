@@ -1,0 +1,20 @@
+{
+  "id": "github:FMDD61/dsh-oauth-copilot",
+  "kind": "plugin",
+  "name": "dsh-oauth-copilot",
+  "description": "GitHub Copilot OAuth sign-in and model route for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "FMDD61/dsh-oauth-copilot",
+  "repositoryUrl": "https://github.com/FMDD61/dsh-oauth-copilot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13030
+}
