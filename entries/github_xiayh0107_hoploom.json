@@ -1,0 +1,20 @@
+{
+  "id": "github:xiayh0107/hoploom",
+  "kind": "plugin",
+  "name": "hoploom",
+  "description": "Local-first SSH host & credential manager for humans and AI agents — OS-keychain vault, loopback web UI, one-line Agent Skill deploy",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiayh0107/hoploom",
+  "repositoryUrl": "https://github.com/xiayh0107/hoploom",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12624
+}
