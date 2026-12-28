@@ -1,0 +1,20 @@
+{
+  "id": "github:MJ-CJM/DSH-Bot",
+  "kind": "plugin",
+  "name": "DSH-Bot",
+  "description": "Personal agents with memory and workspace group chats for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MJ-CJM/DSH-Bot",
+  "repositoryUrl": "https://github.com/MJ-CJM/DSH-Bot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12767
+}
