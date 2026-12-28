@@ -1,0 +1,20 @@
+{
+  "id": "github:EpocheRan/DSHOneMoreStep",
+  "kind": "plugin",
+  "name": "DSHOneMoreStep",
+  "description": "让DSH按步骤执行命令的插件，支持条件判断与步骤分支",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "EpocheRan/DSHOneMoreStep",
+  "repositoryUrl": "https://github.com/EpocheRan/DSHOneMoreStep",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12997
+}
