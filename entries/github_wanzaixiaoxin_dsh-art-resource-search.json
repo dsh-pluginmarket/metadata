@@ -1,0 +1,20 @@
+{
+  "id": "github:wanzaixiaoxin/dsh-art-resource-search",
+  "kind": "plugin",
+  "name": "dsh-art-resource-search",
+  "description": "DSH sidebar plugin: search and preview 3D models and PBR materials from Poly Haven, ambientCG, downloadable Sketchfab CC0 models and NASA imagery.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wanzaixiaoxin/dsh-art-resource-search",
+  "repositoryUrl": "https://github.com/wanzaixiaoxin/dsh-art-resource-search",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13068
+}
