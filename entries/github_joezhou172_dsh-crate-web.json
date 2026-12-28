@@ -1,0 +1,20 @@
+{
+  "id": "github:joezhou172/dsh-crate-web",
+  "kind": "plugin",
+  "name": "dsh-crate-web",
+  "description": "DSH Crate Web plugin for DeepSeek Harness: export, inspect, import, and verify DSH environments as .dshcrate",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "joezhou172/dsh-crate-web",
+  "repositoryUrl": "https://github.com/joezhou172/dsh-crate-web",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13070
+}
