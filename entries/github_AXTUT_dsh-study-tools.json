@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-study-tools",
+  "kind": "plugin",
+  "name": "dsh-study-tools",
+  "description": "A study preset and interactive learning cards for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-study-tools",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-study-tools",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12956
+}
