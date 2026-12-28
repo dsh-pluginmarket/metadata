@@ -1,0 +1,20 @@
+{
+  "id": "github:yogurt-42/ai-daily-digest",
+  "kind": "plugin",
+  "name": "ai-daily-digest",
+  "description": "一个独属于你的 AI 日报：懂你的兴趣，搜你想看的 AI 新闻，追你关注的项目，每天投递到 DSH 对话。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yogurt-42/ai-daily-digest",
+  "repositoryUrl": "https://github.com/yogurt-42/ai-daily-digest",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12796
+}
