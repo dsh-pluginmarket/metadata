@@ -1,0 +1,20 @@
+{
+  "id": "github:gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek",
+  "kind": "plugin",
+  "name": "image-photo-viewer-gif-player-psd-raw-pixpeek",
+  "description": "Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Free; decoded locally.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek",
+  "repositoryUrl": "https://github.com/gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12943
+}
