@@ -1,0 +1,20 @@
+{
+  "id": "github:githuBlijingai/dsh-SSH-CLI",
+  "kind": "plugin",
+  "name": "dsh-SSH-CLI",
+  "description": "DeepSeek Harness 插件：通过 SSH 连接并编排多个远端第三方 CLI，支持 tmux 断线保活、重新接回和独立持久会话。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "githuBlijingai/dsh-SSH-CLI",
+  "repositoryUrl": "https://github.com/githuBlijingai/dsh-SSH-CLI",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12940
+}
