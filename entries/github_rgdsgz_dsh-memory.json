@@ -1,0 +1,20 @@
+{
+  "id": "github:rgdsgz/dsh-memory",
+  "kind": "plugin",
+  "name": "dsh-memory",
+  "description": "DSH Desktop 专用本地工作区记忆插件 · Local workspace memory plugin for DeepSeek Harness Desktop",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rgdsgz/dsh-memory",
+  "repositoryUrl": "https://github.com/rgdsgz/dsh-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12604
+}
