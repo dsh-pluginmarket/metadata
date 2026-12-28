@@ -1,0 +1,20 @@
+{
+  "id": "github:omnimux-ai/omnimux-client",
+  "kind": "plugin",
+  "name": "omnimux-client",
+  "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "omnimux-ai/omnimux-client",
+  "repositoryUrl": "https://github.com/omnimux-ai/omnimux-client",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13101
+}
