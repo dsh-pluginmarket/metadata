@@ -1,0 +1,20 @@
+{
+  "id": "github:Bert0000000000/dsh-rsi",
+  "kind": "plugin",
+  "name": "dsh-rsi",
+  "description": "dsh-rsi",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Bert0000000000/dsh-rsi",
+  "repositoryUrl": "https://github.com/Bert0000000000/dsh-rsi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12749
+}
