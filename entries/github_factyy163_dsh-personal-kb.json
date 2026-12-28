@@ -1,0 +1,20 @@
+{
+  "id": "github:factyy163/dsh-personal-kb",
+  "kind": "plugin",
+  "name": "dsh-personal-kb",
+  "description": "Self-built personal knowledge base for DeepSeek Harness: per-project SQLite FTS5 vaults, archive-triggered distillation, on-demand recall, daily review and a Client settings page.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "factyy163/dsh-personal-kb",
+  "repositoryUrl": "https://github.com/factyy163/dsh-personal-kb",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12880
+}
