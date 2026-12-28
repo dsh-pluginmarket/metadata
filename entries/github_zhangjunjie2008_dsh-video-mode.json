@@ -1,0 +1,20 @@
+{
+  "id": "github:zhangjunjie2008/dsh-video-mode",
+  "kind": "plugin",
+  "name": "dsh-video-mode",
+  "description": "Video mode for DSH: watch Bilibili and Douyin videos and turn tutorials into verifiable execution plans.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhangjunjie2008/dsh-video-mode",
+  "repositoryUrl": "https://github.com/zhangjunjie2008/dsh-video-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12789
+}
