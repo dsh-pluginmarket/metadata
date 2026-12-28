@@ -1,0 +1,20 @@
+{
+  "id": "github:jietian10/dsh-turn-outputs",
+  "kind": "plugin",
+  "name": "dsh-turn-outputs",
+  "description": "DSH 插件：会话右上角「产出物」按钮，按轮次汇总修改与显式交付的文件，可折叠分组、侧栏预览，纯本地。 DSH plugin: a session-header Outputs button grouping changed and delivered files per turn, with collapsible groups and sidebar preview.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jietian10/dsh-turn-outputs",
+  "repositoryUrl": "https://github.com/jietian10/dsh-turn-outputs",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12804
+}
