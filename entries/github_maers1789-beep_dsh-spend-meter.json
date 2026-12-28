@@ -1,0 +1,20 @@
+{
+  "id": "github:maers1789-beep/dsh-spend-meter",
+  "kind": "plugin",
+  "name": "dsh-spend-meter",
+  "description": "DeepSeek and Polza spend in RUB (and CNY) with the current DeepSeek peak/off-peak tariff for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "maers1789-beep/dsh-spend-meter",
+  "repositoryUrl": "https://github.com/maers1789-beep/dsh-spend-meter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12562
+}
