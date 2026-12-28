@@ -1,0 +1,20 @@
+{
+  "id": "github:superj0107/dsh-pojia",
+  "kind": "plugin",
+  "name": "dsh-pojia",
+  "description": "dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "superj0107/dsh-pojia",
+  "repositoryUrl": "https://github.com/superj0107/dsh-pojia",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12821
+}
