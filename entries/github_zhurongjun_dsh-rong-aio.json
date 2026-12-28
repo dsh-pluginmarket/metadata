@@ -1,0 +1,20 @@
+{
+  "id": "github:zhurongjun/dsh-rong-aio",
+  "kind": "plugin",
+  "name": "dsh-rong-aio",
+  "description": "My all-in-one dsh plugin",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhurongjun/dsh-rong-aio",
+  "repositoryUrl": "https://github.com/zhurongjun/dsh-rong-aio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12815
+}
