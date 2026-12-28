@@ -1,0 +1,20 @@
+{
+  "id": "github:zrrrrrrr77/dsh-destroyer",
+  "kind": "plugin",
+  "name": "dsh-destroyer",
+  "description": "session manage",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zrrrrrrr77/dsh-destroyer",
+  "repositoryUrl": "https://github.com/zrrrrrrr77/dsh-destroyer",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13015
+}
