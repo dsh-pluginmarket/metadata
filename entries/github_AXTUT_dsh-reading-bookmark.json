@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-reading-bookmark",
+  "kind": "plugin",
+  "name": "dsh-reading-bookmark",
+  "description": "阅读书签夹：在 DeepSeek Harness 对话中记住段落、添加备注并跳回。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-reading-bookmark",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-reading-bookmark",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12959
+}
