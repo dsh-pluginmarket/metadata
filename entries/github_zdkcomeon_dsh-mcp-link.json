@@ -1,0 +1,20 @@
+{
+  "id": "github:zdkcomeon/dsh-mcp-link",
+  "kind": "plugin",
+  "name": "dsh-mcp-link",
+  "description": "DeepSeek Harness (DSH) 插件：扫描 Cursor、Claude Code、Codex CLI、Gemini CLI、VS Code 等 13 种客户端的 MCP 配置，一键接入 DSH profile，支持连接测试、断线重连和项目级 .mcp.json 导入。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zdkcomeon/dsh-mcp-link",
+  "repositoryUrl": "https://github.com/zdkcomeon/dsh-mcp-link",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12733
+}
