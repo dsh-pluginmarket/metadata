@@ -1,0 +1,20 @@
+{
+  "id": "github:shashanihumanth/nived-factory",
+  "kind": "plugin",
+  "name": "nived-factory",
+  "description": "Nived Factory: a DeepSeek Harness (dsh) plugin that turns dsh into a software factory",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shashanihumanth/nived-factory",
+  "repositoryUrl": "https://github.com/shashanihumanth/nived-factory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12762
+}
