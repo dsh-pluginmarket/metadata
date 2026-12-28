@@ -1,0 +1,20 @@
+{
+  "id": "github:Steven-Cn-w/dsh-sync-folder",
+  "kind": "plugin",
+  "name": "dsh-sync-folder",
+  "description": "Pack a workspace's DSH sessions into one ZIP in a local sync folder and import packs from other computers, overwriting or creating sessions by event time.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Steven-Cn-w/dsh-sync-folder",
+  "repositoryUrl": "https://github.com/Steven-Cn-w/dsh-sync-folder",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13089
+}
