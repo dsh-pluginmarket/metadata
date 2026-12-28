@@ -1,0 +1,20 @@
+{
+  "id": "github:golddream-y/ratel-dsh-lumina",
+  "kind": "plugin",
+  "name": "ratel-dsh-lumina",
+  "description": "A developer experience suite for DeepSeek Harness. Track agent assignments and task dependencies, spot sessions that need attention, and customize motion and branding.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "golddream-y/ratel-dsh-lumina",
+  "repositoryUrl": "https://github.com/golddream-y/ratel-dsh-lumina",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13038
+}
