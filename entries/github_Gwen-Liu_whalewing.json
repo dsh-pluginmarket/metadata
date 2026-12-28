@@ -1,0 +1,20 @@
+{
+  "id": "github:Gwen-Liu/whalewing",
+  "kind": "plugin",
+  "name": "whalewing",
+  "description": "鲸翼 · DSH 超级个体工作台：小鲸当总管的专家团队、本机第二大脑、技能与 MCP、定时任务、办公工坊和模型世界。DeepSeek Harness 开源插件。积厚培风，扶摇九万里",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Gwen-Liu/whalewing",
+  "repositoryUrl": "https://github.com/Gwen-Liu/whalewing",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12768
+}
