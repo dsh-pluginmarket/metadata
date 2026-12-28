@@ -1,0 +1,20 @@
+{
+  "id": "github:Danceiny/harness",
+  "kind": "plugin",
+  "name": "harness",
+  "description": "An engineer that finishes the job: Definition of Done, evidence, authorization, a clock and a handoff for any coding agent.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Danceiny/harness",
+  "repositoryUrl": "https://github.com/Danceiny/harness",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12829
+}
