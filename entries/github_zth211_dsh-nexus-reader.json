@@ -1,0 +1,20 @@
+{
+  "id": "github:zth211/dsh-nexus-reader",
+  "kind": "plugin",
+  "name": "dsh-nexus-reader",
+  "description": "DSH 插件：通过 Nexus Mods 官方 API 读取 mod 信息，支持文件列表与可选预览图。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zth211/dsh-nexus-reader",
+  "repositoryUrl": "https://github.com/zth211/dsh-nexus-reader",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12875
+}
