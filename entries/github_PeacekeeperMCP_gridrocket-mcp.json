@@ -1,0 +1,20 @@
+{
+  "id": "github:PeacekeeperMCP/gridrocket-mcp",
+  "kind": "plugin",
+  "name": "gridrocket-mcp",
+  "description": "Official remote MCP server for GridRocket. Manage provisioned cloud AI agent servers across Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode. Browse 45 server plans across regions, inspect server status and health checks, launch, reboot, or destroy machines, and send HTTP requests directly to your deployed agents with server-side token injection.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PeacekeeperMCP/gridrocket-mcp",
+  "repositoryUrl": "https://github.com/PeacekeeperMCP/gridrocket-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12887
+}
