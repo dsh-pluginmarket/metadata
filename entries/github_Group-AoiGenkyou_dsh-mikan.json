@@ -1,0 +1,20 @@
+{
+  "id": "github:Group-AoiGenkyou/dsh-mikan",
+  "kind": "plugin",
+  "name": "dsh-mikan",
+  "description": "追番助手 — DeepSeek Harness 的追番与媒体库插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Group-AoiGenkyou/dsh-mikan",
+  "repositoryUrl": "https://github.com/Group-AoiGenkyou/dsh-mikan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12591
+}
