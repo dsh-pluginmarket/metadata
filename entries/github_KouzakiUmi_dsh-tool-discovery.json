@@ -1,0 +1,20 @@
+{
+  "id": "github:KouzakiUmi/dsh-tool-discovery",
+  "kind": "plugin",
+  "name": "dsh-tool-discovery",
+  "description": "Progressive tool discovery for DSH: a three-entry control protocol (tool_list / tool_search / tool_load) with a host-independent domain kernel and a DSH adapter.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KouzakiUmi/dsh-tool-discovery",
+  "repositoryUrl": "https://github.com/KouzakiUmi/dsh-tool-discovery",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13127
+}
