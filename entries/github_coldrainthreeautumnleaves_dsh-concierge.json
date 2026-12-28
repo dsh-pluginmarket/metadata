@@ -1,0 +1,20 @@
+{
+  "id": "github:coldrainthreeautumnleaves/dsh-concierge",
+  "kind": "plugin",
+  "name": "dsh-concierge",
+  "description": "DSH 维护中心：更新、插件、记忆、生图、性能与外观",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "coldrainthreeautumnleaves/dsh-concierge",
+  "repositoryUrl": "https://github.com/coldrainthreeautumnleaves/dsh-concierge",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12670
+}
