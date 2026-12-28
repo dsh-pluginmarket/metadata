@@ -1,0 +1,20 @@
+{
+  "id": "github:skillpie/dsh-plugins",
+  "kind": "plugin",
+  "name": "dsh-plugins",
+  "description": "DeepSeek Harness Plugins",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "skillpie/dsh-plugins",
+  "repositoryUrl": "https://github.com/skillpie/dsh-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12906
+}
