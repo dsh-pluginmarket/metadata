@@ -1,0 +1,20 @@
+{
+  "id": "github:simons-jiang/dsh-ide-window",
+  "kind": "plugin",
+  "name": "dsh-ide-window",
+  "description": "DeepSeek Harness code workspace plugin: IDEA-style file tree, tabs and code view with LSP navigation.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "simons-jiang/dsh-ide-window",
+  "repositoryUrl": "https://github.com/simons-jiang/dsh-ide-window",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12669
+}
