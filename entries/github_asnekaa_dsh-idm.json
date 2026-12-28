@@ -1,0 +1,20 @@
+{
+  "id": "github:asnekaa/dsh-idm",
+  "kind": "plugin",
+  "name": "dsh-idm",
+  "description": "DeepSeek Harness（DSH）的 IDM 下载插件：把下载交给 Windows 上的 IDM，支持任务列表与进度查询。 | Hand file downloads to Internet Download Manager (IDM) from DeepSeek Harness on Windows.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "asnekaa/dsh-idm",
+  "repositoryUrl": "https://github.com/asnekaa/dsh-idm",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13065
+}
