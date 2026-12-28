@@ -1,0 +1,20 @@
+{
+  "id": "github:tiancai-ailin/dsh-dianzhewan",
+  "kind": "plugin",
+  "name": "dsh-dianzhewan",
+  "description": "点着玩：为 DeepSeek Harness 的会话增加一个可点的页签，每点一下换一句；句子来自可配置的本地 Markdown 话本。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tiancai-ailin/dsh-dianzhewan",
+  "repositoryUrl": "https://github.com/tiancai-ailin/dsh-dianzhewan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12834
+}
