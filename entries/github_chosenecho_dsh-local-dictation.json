@@ -1,0 +1,20 @@
+{
+  "id": "github:chosenecho/dsh-local-dictation",
+  "kind": "plugin",
+  "name": "dsh-local-dictation",
+  "description": "一起听写 · Dictate Together｜在 DeepSeek Harness 的 Windows x64 桌面端用 X-ASR 本机转写中英文语音，停止后由会话模型整理草稿。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "chosenecho/dsh-local-dictation",
+  "repositoryUrl": "https://github.com/chosenecho/dsh-local-dictation",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12609
+}
