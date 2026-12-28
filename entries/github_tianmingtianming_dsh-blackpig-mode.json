@@ -1,0 +1,20 @@
+{
+  "id": "github:tianmingtianming/dsh-blackpig-mode",
+  "kind": "plugin",
+  "name": "dsh-blackpig-mode",
+  "description": "黑猪模式：DSH agent preset，规划者不持有任何动手工具",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tianmingtianming/dsh-blackpig-mode",
+  "repositoryUrl": "https://github.com/tianmingtianming/dsh-blackpig-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12559
+}
