@@ -1,0 +1,20 @@
+{
+  "id": "github:PeacekeeperMCP/pulado-arcade-studio-mcp",
+  "kind": "plugin",
+  "name": "pulado-arcade-studio-mcp",
+  "description": "Official remote MCP server for Pulado Arcade Studio. Design, customize, and publish HTML5 browser arcade games through 35 MCP tools. Browse your games, apply templates, edit player/enemy/level/power-up specs and gameplay mods, wire built-in or generated sprites and music, play-test drafts in a browser, and publish live pulado.app links.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PeacekeeperMCP/pulado-arcade-studio-mcp",
+  "repositoryUrl": "https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12892
+}
