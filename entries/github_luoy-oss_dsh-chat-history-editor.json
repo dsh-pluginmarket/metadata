@@ -1,0 +1,20 @@
+{
+  "id": "github:luoy-oss/dsh-chat-history-editor",
+  "kind": "plugin",
+  "name": "dsh-chat-history-editor",
+  "description": "Edit sent user messages in place in DeepSeek Harness: reuse the composer, keep original attachments, add new attachments, and replace later conversation in the same Session.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "luoy-oss/dsh-chat-history-editor",
+  "repositoryUrl": "https://github.com/luoy-oss/dsh-chat-history-editor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12809
+}
