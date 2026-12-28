@@ -1,0 +1,20 @@
+{
+  "id": "github:zrrrrrrr77/dsh-print-screen",
+  "kind": "plugin",
+  "name": "dsh-print-screen",
+  "description": "ZR's wangzhan for dsh-print screen",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zrrrrrrr77/dsh-print-screen",
+  "repositoryUrl": "https://github.com/zrrrrrrr77/dsh-print-screen",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12980
+}
