@@ -1,0 +1,22 @@
+{
+  "id": "github:BNB-LG/product-launch-video",
+  "kind": "skill",
+  "name": "product-launch-video",
+  "description": "Plan a product demo from a brief or supplied footage, review its storyboard and edit the beats before rendering an MP4 locally with Python and FFmpeg. For DSH, copy the skills/product-launch-video folder to .dsh/skills/product-launch-video in a project. Checked the bundle layout and rendered the nine-shot example on macOS. DSH runtime untested. Optional cloud inserts require separate approval and may cost money. Submitted via Codex with the repository owner's authorization.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "BNB-LG/product-launch-video",
+  "repositoryUrl": "https://github.com/BNB-LG/product-launch-video",
+  "tags": [
+    "video",
+    "storyboard",
+    "product-demo",
+    "local-rendering"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "BNB-LG",
+  "issueNumber": 13197
+}
