@@ -1,0 +1,20 @@
+{
+  "id": "github:lyan548926/dsh-conversation-tidy",
+  "kind": "plugin",
+  "name": "dsh-conversation-tidy",
+  "description": "DSH plugin to organize conversation titles and split unrelated topics into separate conversations. 对话整理插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lyan548926/dsh-conversation-tidy",
+  "repositoryUrl": "https://github.com/lyan548926/dsh-conversation-tidy",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12746
+}
