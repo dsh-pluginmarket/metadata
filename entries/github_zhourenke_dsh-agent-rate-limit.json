@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-agent-rate-limit",
+  "kind": "plugin",
+  "name": "dsh-agent-rate-limit",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-agent-rate-limit",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-agent-rate-limit",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-agent-rate-limit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12854
+}
