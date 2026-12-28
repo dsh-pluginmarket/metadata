@@ -1,0 +1,20 @@
+{
+  "id": "github:jackxiao17/dsh-session-cleaner",
+  "kind": "plugin",
+  "name": "dsh-session-cleaner",
+  "description": "DSH 会话清理：可恢复回收站、确认后强制删除、定时任务恢复与彻底删除。验证基线 0.4.0-rc.1；engines.dsh 仅声明下限 >=0.2.2-rc.5，不设上限 | DSH session cleaner; verified at 0.4.0-rc.1; DSH range lower bound >=0.2.2-rc.5, no upper bound",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jackxiao17/dsh-session-cleaner",
+  "repositoryUrl": "https://github.com/jackxiao17/dsh-session-cleaner",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12867
+}
