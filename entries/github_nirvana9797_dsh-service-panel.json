@@ -1,0 +1,20 @@
+{
+  "id": "github:nirvana9797/dsh-service-panel",
+  "kind": "plugin",
+  "name": "dsh-service-panel",
+  "description": "DeepSeek Harness Web 服务控制面板：一键重启/关闭、更新检查、诊断、回滚与定时重启 | Service control panel for the DeepSeek Harness Web UI: restart/stop, update checks, diagnostics, rollback and scheduled restarts",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nirvana9797/dsh-service-panel",
+  "repositoryUrl": "https://github.com/nirvana9797/dsh-service-panel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13139
+}
