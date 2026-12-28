@@ -1,0 +1,20 @@
+{
+  "id": "github:xbydx/dsh-qqbot-ultra",
+  "kind": "plugin",
+  "name": "dsh-qqbot-ultra",
+  "description": "让同一个qq机器人官方插件链接多个机器人",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xbydx/dsh-qqbot-ultra",
+  "repositoryUrl": "https://github.com/xbydx/dsh-qqbot-ultra",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12627
+}
