@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-plugin-dualtransfer-trial",
+  "kind": "plugin",
+  "name": "dsh-plugin-dualtransfer-trial",
+  "description": "Mac 和 Windows 围绕同一条主对话分工：在同一 GitHub 仓库协作，指定会话收发，连接状态自动更新，关闭协作时断线可继续等待。此前 Windows 连续检查超过 120 秒的场景已验收（开发侧确认）。闭源候选版，免费评估。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-plugin-dualtransfer-trial",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-plugin-dualtransfer-trial",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12952
+}
