@@ -1,0 +1,20 @@
+{
+  "id": "github:PeacekeeperMCP/rpg-ai-selfie-mcp",
+  "kind": "plugin",
+  "name": "rpg-ai-selfie-mcp",
+  "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat. Browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools and uploaded photos, generate custom portrait orders, and check job statuses and signed output links.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PeacekeeperMCP/rpg-ai-selfie-mcp",
+  "repositoryUrl": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12883
+}
