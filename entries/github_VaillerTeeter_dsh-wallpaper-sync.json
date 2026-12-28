@@ -1,0 +1,20 @@
+{
+  "id": "github:VaillerTeeter/dsh-wallpaper-sync",
+  "kind": "plugin",
+  "name": "dsh-wallpaper-sync",
+  "description": "为 DSH 提供背景图片插件：支持自定义静态图片、跟随 Windows 桌面壁纸，以及同步 Wallpaper Engine 实时壁纸（场景、视频、网页和预设图片）。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "VaillerTeeter/dsh-wallpaper-sync",
+  "repositoryUrl": "https://github.com/VaillerTeeter/dsh-wallpaper-sync",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12643
+}
