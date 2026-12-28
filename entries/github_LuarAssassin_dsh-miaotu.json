@@ -1,0 +1,20 @@
+{
+  "id": "github:LuarAssassin/dsh-miaotu",
+  "kind": "plugin",
+  "name": "dsh-miaotu",
+  "description": "Offline DWG/DXF CAD engineering plugin for DeepSeek Harness (powered by Miaotu Rust CLI)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "LuarAssassin/dsh-miaotu",
+  "repositoryUrl": "https://github.com/LuarAssassin/dsh-miaotu",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12570
+}
