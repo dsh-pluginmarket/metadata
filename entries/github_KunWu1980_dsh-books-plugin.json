@@ -1,0 +1,20 @@
+{
+  "id": "github:KunWu1980/dsh-books-plugin",
+  "kind": "plugin",
+  "name": "dsh-books-plugin",
+  "description": "A bookshelf plugin for DeepSeek Harness — read & manage TXT/EPUB/PDF/AZW3 libraries inside the app.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KunWu1980/dsh-books-plugin",
+  "repositoryUrl": "https://github.com/KunWu1980/dsh-books-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13004
+}
