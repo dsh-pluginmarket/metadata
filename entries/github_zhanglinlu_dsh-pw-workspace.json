@@ -1,0 +1,20 @@
+{
+  "id": "github:zhanglinlu/dsh-pw-workspace",
+  "kind": "plugin",
+  "name": "dsh-pw-workspace",
+  "description": "Visual pw worktree groups for DeepSeek Harness: choose repositories and branches, create pw worktrees, and register the folder as a DSH workspace.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhanglinlu/dsh-pw-workspace",
+  "repositoryUrl": "https://github.com/zhanglinlu/dsh-pw-workspace",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12827
+}
