@@ -1,0 +1,20 @@
+{
+  "id": "github:loopling-ai/loopling-plugins",
+  "kind": "plugin",
+  "name": "loopling-plugins",
+  "description": "AI video generation skills and an MCP server for Claude Code, Codex, Gemini CLI and other agents: Seedance skill, Kling skill, Gemini Omni, HappyWan and MAGI-2 prompt skills. Plugins for Dify, InvokeAI, New API, Hermes Agent and more, on one key.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "loopling-ai/loopling-plugins",
+  "repositoryUrl": "https://github.com/loopling-ai/loopling-plugins",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12931
+}
