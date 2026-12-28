@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-nitui",
+  "kind": "plugin",
+  "name": "dsh-nitui",
+  "description": "Related DeepSeek Harness project: zhang-1239/dsh-nitui",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-nitui",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-nitui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12683
+}
