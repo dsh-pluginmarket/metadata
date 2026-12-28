@@ -1,0 +1,20 @@
+{
+  "id": "github:mizuki5101/dsh-better-compaction-for-local",
+  "kind": "plugin",
+  "name": "dsh-better-compaction-for-local",
+  "description": "dsh-better-compaction-for-local：dsh 自动压缩拦截（四档）、上下文感知、压缩意图注入（实验/默认关）、占用仪表；给本地小窗口模型用。原名 dsh-refuse-compaction",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "mizuki5101/dsh-better-compaction-for-local",
+  "repositoryUrl": "https://github.com/mizuki5101/dsh-better-compaction-for-local",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12745
+}
