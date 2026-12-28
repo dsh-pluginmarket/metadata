@@ -1,0 +1,20 @@
+{
+  "id": "github:aipaigyx/dsh-qiyi",
+  "kind": "plugin",
+  "name": "dsh-qiyi",
+  "description": "栖忆（Qiyi）｜给 DSH 的长期陪伴插件：四层记忆 · 八维人格 · 主动关怀。非商业开源，禁止商用，商用/反馈请 B 站私信 @星萌Y小郭酱。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "aipaigyx/dsh-qiyi",
+  "repositoryUrl": "https://github.com/aipaigyx/dsh-qiyi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13034
+}
