@@ -1,0 +1,20 @@
+{
+  "id": "github:Lstalu/dsh-sidebar-fit",
+  "kind": "plugin",
+  "name": "dsh-sidebar-fit",
+  "description": "DSH 插件：给左侧栏「全局面板」与「工作区」之间加一条可拖动分界线，塞不下的面板行逐行进「更多」，工作区不再被挤没",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Lstalu/dsh-sidebar-fit",
+  "repositoryUrl": "https://github.com/Lstalu/dsh-sidebar-fit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12936
+}
