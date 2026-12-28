@@ -1,0 +1,20 @@
+{
+  "id": "github:Bai-yuanZzz/dsh-concerto",
+  "kind": "plugin",
+  "name": "dsh-concerto",
+  "description": "多 Agent / 多仓库编排层：一个仓库一个项目主管（Agent 或 Bot）——台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板、跨会话投递。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Bai-yuanZzz/dsh-concerto",
+  "repositoryUrl": "https://github.com/Bai-yuanZzz/dsh-concerto",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12671
+}
