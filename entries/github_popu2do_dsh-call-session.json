@@ -1,0 +1,20 @@
+{
+  "id": "github:popu2do/dsh-call-session",
+  "kind": "plugin",
+  "name": "dsh-call-session",
+  "description": "Multi-session collaboration for DeepSeek Harness: peer session calls, a shared blackboard, and a read-only topology canvas.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "popu2do/dsh-call-session",
+  "repositoryUrl": "https://github.com/popu2do/dsh-call-session",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12912
+}
