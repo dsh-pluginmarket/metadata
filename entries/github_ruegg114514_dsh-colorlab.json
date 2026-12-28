@@ -1,0 +1,20 @@
+{
+  "id": "github:ruegg114514/dsh-colorlab",
+  "kind": "plugin",
+  "name": "dsh-colorlab",
+  "description": "Chat UI colour theme plugin for DeepSeek Harness. Ships the Mariana palette as its default preset and adds a colour engine: 18 adjustable colour slots, 9 Markdown prose roles, saved presets, WCAG contrast hints and light/dark modes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ruegg114514/dsh-colorlab",
+  "repositoryUrl": "https://github.com/ruegg114514/dsh-colorlab",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13022
+}
