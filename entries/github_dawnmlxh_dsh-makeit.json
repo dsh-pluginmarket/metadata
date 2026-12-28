@@ -1,0 +1,20 @@
+{
+  "id": "github:dawnmlxh/dsh-makeit",
+  "kind": "plugin",
+  "name": "dsh-makeit",
+  "description": "MakeIt (做出来): 把想法做成看得见的成品 —— 澄清需求、联网做功课、跨会话执行、双签验收与一次性返工的 DeepSeek Harness 插件",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dawnmlxh/dsh-makeit",
+  "repositoryUrl": "https://github.com/dawnmlxh/dsh-makeit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12720
+}
