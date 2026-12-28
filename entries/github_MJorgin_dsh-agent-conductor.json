@@ -1,0 +1,20 @@
+{
+  "id": "github:MJorgin/dsh-agent-conductor",
+  "kind": "plugin",
+  "name": "dsh-agent-conductor",
+  "description": "Commander for DeepSeek Harness (DSH) — Multi-agent group chat with Codex, Claude Code, OpenCode and 9 more CLIs. 大肥鱼指挥官，模型与 CLI 进同一个群，主管并行派工、汇总结果。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MJorgin/dsh-agent-conductor",
+  "repositoryUrl": "https://github.com/MJorgin/dsh-agent-conductor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13084
+}
