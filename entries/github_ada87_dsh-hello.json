@@ -1,0 +1,20 @@
+{
+  "id": "github:ada87/dsh-hello",
+  "kind": "plugin",
+  "name": "dsh-hello",
+  "description": "Phone access for DeepSeek Harness (dsh): sessions, approvals, terminal, files, push.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ada87/dsh-hello",
+  "repositoryUrl": "https://github.com/ada87/dsh-hello",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13000
+}
