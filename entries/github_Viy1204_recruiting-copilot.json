@@ -1,0 +1,20 @@
+{
+  "id": "github:Viy1204/recruiting-copilot",
+  "kind": "plugin",
+  "name": "recruiting-copilot",
+  "description": "给 HR 和猎头的 AI 招聘工作流：岗位梳理、BOSS 直聘与猎聘双通道寻源初筛、人才盘点、简历评估、面试安排、候选台账与日报。支持 Claude Code、Codex、WorkBuddy 等工具及 DeepSeek Harness 插件，配有招聘进展看板；标准、台账与档案保存在自己的工作区。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Viy1204/recruiting-copilot",
+  "repositoryUrl": "https://github.com/Viy1204/recruiting-copilot",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13118
+}
