@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-surface-clone",
+  "kind": "plugin",
+  "name": "dsh-surface-clone",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-surface-clone",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-surface-clone",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-surface-clone",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12845
+}
