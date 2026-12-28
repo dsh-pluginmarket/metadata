@@ -1,0 +1,20 @@
+{
+  "id": "github:yhPrime/dsh-Engram",
+  "kind": "plugin",
+  "name": "dsh-Engram",
+  "description": "忆痕 Engram v5：DeepSeek Harness 的本地记忆、经验与技能插件。自持内核、可替换领域包与薄适配器，共享可追溯 GAM 图谱；支持睡后整理、混合检索、T0–T3 渐进披露与外部技能治理。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yhPrime/dsh-Engram",
+  "repositoryUrl": "https://github.com/yhPrime/dsh-Engram",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13063
+}
