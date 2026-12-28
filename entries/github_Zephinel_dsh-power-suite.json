@@ -1,0 +1,20 @@
+{
+  "id": "github:Zephinel/dsh-power-suite",
+  "kind": "plugin",
+  "name": "dsh-power-suite",
+  "description": "Related DeepSeek Harness project: Zephinel/dsh-power-suite",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Zephinel/dsh-power-suite",
+  "repositoryUrl": "https://github.com/Zephinel/dsh-power-suite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12588
+}
