@@ -1,0 +1,20 @@
+{
+  "id": "github:yafoo/dsh-pushme",
+  "kind": "plugin",
+  "name": "dsh-pushme",
+  "description": "DeepSeek Harness plugin for PushMe notifications: approvals, task status, token usage and account balance.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yafoo/dsh-pushme",
+  "repositoryUrl": "https://github.com/yafoo/dsh-pushme",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12600
+}
