@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-positions",
+  "kind": "plugin",
+  "name": "dsh-positions",
+  "description": "DSH plugin: cost-basis workbench for your own positions (no quotes)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-positions",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-positions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12777
+}
