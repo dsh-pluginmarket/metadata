@@ -1,0 +1,20 @@
+{
+  "id": "github:yut-cyber/dsh-persistent-jobs",
+  "kind": "plugin",
+  "name": "dsh-persistent-jobs",
+  "description": "Persistent jobs for DSH: long tasks that survive closing DSH, managed across sessions (Linux systemd / Windows Task Scheduler / macOS launchd)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yut-cyber/dsh-persistent-jobs",
+  "repositoryUrl": "https://github.com/yut-cyber/dsh-persistent-jobs",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12649
+}
