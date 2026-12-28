@@ -1,0 +1,20 @@
+{
+  "id": "github:Ainxin-1/dsh-local-models",
+  "kind": "plugin",
+  "name": "dsh-local-models",
+  "description": "在 DeepSeek Harness 中下载、管理和运行本地 GGUF 模型，支持自动上下文、显存监控与自定义下载目录。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Ainxin-1/dsh-local-models",
+  "repositoryUrl": "https://github.com/Ainxin-1/dsh-local-models",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12962
+}
