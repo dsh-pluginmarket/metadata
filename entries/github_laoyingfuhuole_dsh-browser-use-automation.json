@@ -1,0 +1,20 @@
+{
+  "id": "github:laoyingfuhuole/dsh-browser-use-automation",
+  "kind": "plugin",
+  "name": "dsh-browser-use-automation",
+  "description": "完全后台静默运行的浏览器自动化插件：每个对话一个离屏浏览器窗口，真实 CDP 输入与截图，不抢焦点、不弹窗。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "laoyingfuhuole/dsh-browser-use-automation",
+  "repositoryUrl": "https://github.com/laoyingfuhuole/dsh-browser-use-automation",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12897
+}
