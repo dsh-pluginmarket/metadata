@@ -1,0 +1,20 @@
+{
+  "id": "github:ShawnRen57/dsh-whale-trail",
+  "kind": "plugin",
+  "name": "dsh-whale-trail",
+  "description": "鲸迹 · Whale Trail | 在 DeepSeek Harness 里养一片自己的海。和 Agent 对话，点亮徽章、解锁 160 种海洋生物，生成年度航海护照。A local-first pixel aquarium, virtual pet and year in review for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ShawnRen57/dsh-whale-trail",
+  "repositoryUrl": "https://github.com/ShawnRen57/dsh-whale-trail",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12923
+}
