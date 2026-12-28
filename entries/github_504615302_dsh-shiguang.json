@@ -1,0 +1,20 @@
+{
+  "id": "github:504615302/dsh-shiguang",
+  "kind": "plugin",
+  "name": "dsh-shiguang",
+  "description": "一个以时间为索引、以标签为分类、以碎片为单位、以 AI 为整理助手的个人记录系统。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "504615302/dsh-shiguang",
+  "repositoryUrl": "https://github.com/504615302/dsh-shiguang",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12982
+}
