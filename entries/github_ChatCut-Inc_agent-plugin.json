@@ -1,0 +1,20 @@
+{
+  "id": "github:ChatCut-Inc/agent-plugin",
+  "kind": "plugin",
+  "name": "agent-plugin",
+  "description": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ChatCut-Inc/agent-plugin",
+  "repositoryUrl": "https://github.com/ChatCut-Inc/agent-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12637
+}
