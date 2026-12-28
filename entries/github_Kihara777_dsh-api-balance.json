@@ -1,0 +1,20 @@
+{
+  "id": "github:Kihara777/dsh-api-balance",
+  "kind": "plugin",
+  "name": "dsh-api-balance",
+  "description": "用量环 — DeepSeek Harness 的 API 用量余额插件：余额、用量明细、图表、服务状态与本地 Breeze 语音",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Kihara777/dsh-api-balance",
+  "repositoryUrl": "https://github.com/Kihara777/dsh-api-balance",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13111
+}
