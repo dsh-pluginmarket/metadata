@@ -1,0 +1,20 @@
+{
+  "id": "github:y0unge2114514-bit/dsh-project-docs-and-discipline",
+  "kind": "plugin",
+  "name": "dsh-project-docs-and-discipline",
+  "description": "DeepSeek Harness 的多 Agent 协作文档中心：编程纪律由代码强制——先读文档、动手前认领、交付带证据。共享端口/磁盘/缓存只留一份带留痕的权威值。Docs hub for DeepSeek Harness with code-enforced discipline gates and a versioned source of truth for shared resources. MIT.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "y0unge2114514-bit/dsh-project-docs-and-discipline",
+  "repositoryUrl": "https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12824
+}
