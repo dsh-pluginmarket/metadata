@@ -1,0 +1,20 @@
+{
+  "id": "github:Grisxxx/dsh-plugin-virtual-life",
+  "kind": "plugin",
+  "name": "dsh-plugin-virtual-life",
+  "description": "DSH 虚拟生活：首次启用插件自动生成随机日常生活事件并投递会话，此后依事件时长循环触发新随机事件；可在设置中指定会话归属工作区、会话方式与休眠时段",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Grisxxx/dsh-plugin-virtual-life",
+  "repositoryUrl": "https://github.com/Grisxxx/dsh-plugin-virtual-life",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12921
+}
