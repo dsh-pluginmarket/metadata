@@ -1,0 +1,20 @@
+{
+  "id": "github:zdalice/dsh-relay-compare",
+  "kind": "plugin",
+  "name": "dsh-relay-compare",
+  "description": "DeepSeek Harness 渠道费用对比插件：实时对比中转站与官方模型价格，显示每次会话省了多少钱。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zdalice/dsh-relay-compare",
+  "repositoryUrl": "https://github.com/zdalice/dsh-relay-compare",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12735
+}
