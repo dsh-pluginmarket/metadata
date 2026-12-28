@@ -1,0 +1,20 @@
+{
+  "id": "github:PINKSTAR-SAMA/dsh-always-on-top-s",
+  "kind": "plugin",
+  "name": "dsh-always-on-top-s",
+  "description": "Windows title-bar pin with eight-way snapping; unpinning a snapped window keeps the default startup size on the last boundary.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PINKSTAR-SAMA/dsh-always-on-top-s",
+  "repositoryUrl": "https://github.com/PINKSTAR-SAMA/dsh-always-on-top-s",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13099
+}
