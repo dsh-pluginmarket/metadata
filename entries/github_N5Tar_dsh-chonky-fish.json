@@ -1,0 +1,20 @@
+{
+  "id": "github:N5Tar/dsh-chonky-fish",
+  "kind": "plugin",
+  "name": "dsh-chonky-fish",
+  "description": "大肥鱼Agent IDE",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "N5Tar/dsh-chonky-fish",
+  "repositoryUrl": "https://github.com/N5Tar/dsh-chonky-fish",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12703
+}
