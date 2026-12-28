@@ -1,0 +1,20 @@
+{
+  "id": "github:13rokenVVonder/dsh-cue-memory",
+  "kind": "plugin",
+  "name": "dsh-cue-memory",
+  "description": "Cue-based memory OS for DeepSeek Harness: episodic memory, multi-cue retrieval, consolidation, provenance, SuperAgent leader/worker/meeting/archive views, and role-specific OKRs for leader, worker and side.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "13rokenVVonder/dsh-cue-memory",
+  "repositoryUrl": "https://github.com/13rokenVVonder/dsh-cue-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12602
+}
