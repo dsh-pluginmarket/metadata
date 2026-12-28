@@ -1,0 +1,20 @@
+{
+  "id": "github:wackyju2-beep/eventmem",
+  "kind": "plugin",
+  "name": "eventmem",
+  "description": "Memory for AI agents that remembers what changed—not just what was said. Local CPU-based relation judging, with traceable event history.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wackyju2-beep/eventmem",
+  "repositoryUrl": "https://github.com/wackyju2-beep/eventmem",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12791
+}
