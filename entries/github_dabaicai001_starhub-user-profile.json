@@ -1,0 +1,20 @@
+{
+  "id": "github:dabaicai001/starhub-user-profile",
+  "kind": "plugin",
+  "name": "starhub-user-profile",
+  "description": "DeepSeek Harness 的独立 AI 用户画像插件。从对话中学习用户的长期偏好与工作习惯，在每次新对话中读取最新画像，并支持在设置中查看、编辑、锁定和清空。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dabaicai001/starhub-user-profile",
+  "repositoryUrl": "https://github.com/dabaicai001/starhub-user-profile",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12567
+}
