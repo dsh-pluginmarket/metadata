@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-action-progress",
+  "kind": "plugin",
+  "name": "dsh-action-progress",
+  "description": "动作进度：在 DeepSeek Harness 会话中显示待办、实测进度和后台作业。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-action-progress",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-action-progress",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12958
+}
