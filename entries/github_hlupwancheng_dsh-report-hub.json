@@ -1,0 +1,20 @@
+{
+  "id": "github:hlupwancheng/dsh-report-hub",
+  "kind": "plugin",
+  "name": "dsh-report-hub",
+  "description": "DSH plugin: sidebar daily/weekly report workbench, scheduled AI drafts, employee consent or pre-authorized auto-send, and DingTalk, WeCom, or Feishu group-bot delivery.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hlupwancheng/dsh-report-hub",
+  "repositoryUrl": "https://github.com/hlupwancheng/dsh-report-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12614
+}
