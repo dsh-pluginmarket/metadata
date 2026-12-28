@@ -1,0 +1,20 @@
+{
+  "id": "github:qeggs-dev/dsh-session-utils",
+  "kind": "plugin",
+  "name": "dsh-session-utils",
+  "description": "Git-like session control for DeepSeek Harness agents: list, inspect, create, send to, wait for, fork, archive, and move sessions; address subagents with nested or flattened paths; regex-search session history; and copy the current session ID from the composer.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "qeggs-dev/dsh-session-utils",
+  "repositoryUrl": "https://github.com/qeggs-dev/dsh-session-utils",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12572
+}
