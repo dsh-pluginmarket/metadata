@@ -1,0 +1,20 @@
+{
+  "id": "github:yezhu05/dsh-paste-as-file",
+  "kind": "plugin",
+  "name": "dsh-paste-as-file",
+  "description": "DeepSeek Web style: long pasted text in the DSH chat input automatically becomes a .txt or .md attachment. Preview and edit the text, adjustable threshold and format.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "yezhu05/dsh-paste-as-file",
+  "repositoryUrl": "https://github.com/yezhu05/dsh-paste-as-file",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12623
+}
