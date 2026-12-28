@@ -1,0 +1,20 @@
+{
+  "id": "github:Pondsi/dsh-diwen",
+  "kind": "plugin",
+  "name": "dsh-diwen",
+  "description": "迪文（Diwen）dsh 插件：模型自行判断何时使用；AI↔AI 通讯（本体↔子代理、多 agent、机械化批处理）强制走迪文概念坐标。开源 CC BY 4.0，署名即用（Pondsi）。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Pondsi/dsh-diwen",
+  "repositoryUrl": "https://github.com/Pondsi/dsh-diwen",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12697
+}
