@@ -1,0 +1,20 @@
+{
+  "id": "github:Demonese/dsh-sandbox-mxc",
+  "kind": "plugin",
+  "name": "dsh-sandbox-mxc",
+  "description": "DeepSeek Harness 在 Windows 上的沙盒问题太多了。所以我搓了一个基于 Microsoft MXC 的沙盒。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Demonese/dsh-sandbox-mxc",
+  "repositoryUrl": "https://github.com/Demonese/dsh-sandbox-mxc",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12589
+}
