@@ -1,0 +1,20 @@
+{
+  "id": "github:An-Little-Grey/dsh-bash-as-root",
+  "kind": "plugin",
+  "name": "dsh-bash-as-root",
+  "description": "Root-only bash execution that asks the user for approval and a password on every call.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "An-Little-Grey/dsh-bash-as-root",
+  "repositoryUrl": "https://github.com/An-Little-Grey/dsh-bash-as-root",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13058
+}
