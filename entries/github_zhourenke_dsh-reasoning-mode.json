@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-reasoning-mode",
+  "kind": "plugin",
+  "name": "dsh-reasoning-mode",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-reasoning-mode",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-reasoning-mode",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-reasoning-mode",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12848
+}
