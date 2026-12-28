@@ -1,0 +1,20 @@
+{
+  "id": "github:PeacekeeperMCP/tunesizzle-mcp",
+  "kind": "plugin",
+  "name": "tunesizzle-mcp",
+  "description": "Official remote MCP server for TuneSizzle. Turn text prompts into AI-produced songs and complete music videos with TuneSizzle. Search the public song catalog, read full lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "PeacekeeperMCP/tunesizzle-mcp",
+  "repositoryUrl": "https://github.com/PeacekeeperMCP/tunesizzle-mcp",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12889
+}
