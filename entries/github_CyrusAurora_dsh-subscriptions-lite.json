@@ -1,0 +1,20 @@
+{
+  "id": "github:CyrusAurora/dsh-subscriptions-lite",
+  "kind": "plugin",
+  "name": "dsh-subscriptions-lite",
+  "description": "Grok, Cursor and OpenCode subscriptions plus free API models as providers, in a plugin for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "CyrusAurora/dsh-subscriptions-lite",
+  "repositoryUrl": "https://github.com/CyrusAurora/dsh-subscriptions-lite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13098
+}
