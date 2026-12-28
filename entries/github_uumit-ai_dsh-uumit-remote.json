@@ -1,0 +1,20 @@
+{
+  "id": "github:uumit-ai/dsh-uumit-remote",
+  "kind": "plugin",
+  "name": "dsh-uumit-remote",
+  "description": "用手机、平板或其他电脑，远程连接你这台电脑上的的DeepSeek Harness（DSH）！",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "uumit-ai/dsh-uumit-remote",
+  "repositoryUrl": "https://github.com/uumit-ai/dsh-uumit-remote",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12582
+}
