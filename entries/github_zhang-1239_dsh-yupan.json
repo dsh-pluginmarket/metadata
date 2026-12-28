@@ -1,0 +1,20 @@
+{
+  "id": "github:zhang-1239/dsh-yupan",
+  "kind": "plugin",
+  "name": "dsh-yupan",
+  "description": "Related DeepSeek Harness project: zhang-1239/dsh-yupan",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhang-1239/dsh-yupan",
+  "repositoryUrl": "https://github.com/zhang-1239/dsh-yupan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12652
+}
