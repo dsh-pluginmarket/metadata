@@ -1,0 +1,20 @@
+{
+  "id": "github:MeYangGe/dsh-alma-feel",
+  "kind": "plugin",
+  "name": "dsh-alma-feel",
+  "description": "Alma-inspired UI plugin for DeepSeek Harness: glowing typing caret, Magpie quota detail, sliding highlights, rolling timer, completion toast.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "MeYangGe/dsh-alma-feel",
+  "repositoryUrl": "https://github.com/MeYangGe/dsh-alma-feel",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12859
+}
