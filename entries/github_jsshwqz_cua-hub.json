@@ -1,0 +1,20 @@
+{
+  "id": "github:jsshwqz/cua-hub",
+  "kind": "plugin",
+  "name": "cua-hub",
+  "description": "Rust multi-engine Computer Use Agent orchestration platform",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jsshwqz/cua-hub",
+  "repositoryUrl": "https://github.com/jsshwqz/cua-hub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13060
+}
