@@ -1,0 +1,20 @@
+{
+  "id": "github:Heartfilia/dsh-wecom-bothub",
+  "kind": "plugin",
+  "name": "dsh-wecom-bothub",
+  "description": "Related DeepSeek Harness project: Heartfilia/dsh-wecom-bothub",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Heartfilia/dsh-wecom-bothub",
+  "repositoryUrl": "https://github.com/Heartfilia/dsh-wecom-bothub",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12813
+}
