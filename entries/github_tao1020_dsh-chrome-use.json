@@ -1,0 +1,20 @@
+{
+  "id": "github:tao1020/dsh-chrome-use",
+  "kind": "plugin",
+  "name": "dsh-chrome-use",
+  "description": "Chrome extension and DeepSeek Harness plugin for browser control and debugging. Initial version under development.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "tao1020/dsh-chrome-use",
+  "repositoryUrl": "https://github.com/tao1020/dsh-chrome-use",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12675
+}
