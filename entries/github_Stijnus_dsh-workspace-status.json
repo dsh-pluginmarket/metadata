@@ -1,0 +1,20 @@
+{
+  "id": "github:Stijnus/dsh-workspace-status",
+  "kind": "plugin",
+  "name": "dsh-workspace-status",
+  "description": "Workspace status marks, a pinned-conversation section and pinned-only notifications for the DeepSeek Harness sidebar.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Stijnus/dsh-workspace-status",
+  "repositoryUrl": "https://github.com/Stijnus/dsh-workspace-status",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12729
+}
