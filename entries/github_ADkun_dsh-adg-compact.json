@@ -1,0 +1,20 @@
+{
+  "id": "github:ADkun/dsh-adg-compact",
+  "kind": "plugin",
+  "name": "dsh-adg-compact",
+  "description": "一款DSH上下文管理插件：适用于长程任务，缓存友好，兼顾费用节省与长程任务效果",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ADkun/dsh-adg-compact",
+  "repositoryUrl": "https://github.com/ADkun/dsh-adg-compact",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13120
+}
