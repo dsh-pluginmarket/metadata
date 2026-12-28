@@ -1,0 +1,20 @@
+{
+  "id": "github:nzlov/dsh-tile-layout",
+  "kind": "plugin",
+  "name": "dsh-tile-layout",
+  "description": "A session-tiling panel for DSH Web. Keep several complete native conversations side by side, with independent widths, ordering, plugins, and right sidebars.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nzlov/dsh-tile-layout",
+  "repositoryUrl": "https://github.com/nzlov/dsh-tile-layout",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13108
+}
