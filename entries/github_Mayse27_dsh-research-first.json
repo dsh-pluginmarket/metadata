@@ -1,0 +1,20 @@
+{
+  "id": "github:Mayse27/dsh-research-first",
+  "kind": "plugin",
+  "name": "dsh-research-first",
+  "description": "目前停用了，强行加载不会生效",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Mayse27/dsh-research-first",
+  "repositoryUrl": "https://github.com/Mayse27/dsh-research-first",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12575
+}
