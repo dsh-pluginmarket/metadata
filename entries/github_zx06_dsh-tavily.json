@@ -1,0 +1,20 @@
+{
+  "id": "github:zx06/dsh-tavily",
+  "kind": "plugin",
+  "name": "dsh-tavily",
+  "description": "Tavily web search plugin for DeepSeek Harness (DSH): ctx.web search provider + search/extract/crawl/map/research tools + settings page (API key, quota, audit)",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zx06/dsh-tavily",
+  "repositoryUrl": "https://github.com/zx06/dsh-tavily",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12640
+}
