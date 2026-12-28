@@ -1,0 +1,20 @@
+{
+  "id": "github:Leonard614/dsh-window-state-plus",
+  "kind": "plugin",
+  "name": "dsh-window-state-plus",
+  "description": "Windows-only DeepSeek Harness desktop plugin: remembers the main window size and position and shows Windows notifications when a task finishes or an approval is needed.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Leonard614/dsh-window-state-plus",
+  "repositoryUrl": "https://github.com/Leonard614/dsh-window-state-plus",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12714
+}
