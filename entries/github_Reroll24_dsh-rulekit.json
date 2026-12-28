@@ -1,0 +1,20 @@
+{
+  "id": "github:Reroll24/dsh-rulekit",
+  "kind": "plugin",
+  "name": "dsh-rulekit",
+  "description": "可分类、打标签、跨工作区复用的 DSH 规则管理插件：共享规则库、规则组合与可靠写回。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Reroll24/dsh-rulekit",
+  "repositoryUrl": "https://github.com/Reroll24/dsh-rulekit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12695
+}
