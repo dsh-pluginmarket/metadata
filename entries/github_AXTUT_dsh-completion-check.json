@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-completion-check",
+  "kind": "plugin",
+  "name": "dsh-completion-check",
+  "description": "结束检查：在 DeepSeek Harness 当前会话收尾时复核遗漏，按需提示原智能体补做一次。默认关闭。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-completion-check",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-completion-check",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12960
+}
