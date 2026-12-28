@@ -1,0 +1,20 @@
+{
+  "id": "github:Severin189/finals-tutor",
+  "kind": "plugin",
+  "name": "finals-tutor",
+  "description": "面向理工科期末复习的 AI 教学技能与 DeepSeek Harness 插件。用课件、录播和试题排大纲，从符号和推导讲到例题与变式。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Severin189/finals-tutor",
+  "repositoryUrl": "https://github.com/Severin189/finals-tutor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12565
+}
