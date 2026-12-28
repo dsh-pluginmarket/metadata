@@ -1,0 +1,20 @@
+{
+  "id": "github:KUKU-0/moon-memory",
+  "kind": "plugin",
+  "name": "moon-memory",
+  "description": "给 AI 用的本地长期记忆库：把对话原话、每日摘要和当前进展存在本地文件里，换个会话也能接着聊；支持自动保存、旧对话导入和本地检索。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KUKU-0/moon-memory",
+  "repositoryUrl": "https://github.com/KUKU-0/moon-memory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12779
+}
