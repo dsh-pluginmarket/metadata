@@ -1,0 +1,20 @@
+{
+  "id": "github:AXTUT/dsh-gesture-control",
+  "kind": "plugin",
+  "name": "dsh-gesture-control",
+  "description": "DSH 手势控制实验插件：单手操作会话、可选语音输入与双端控制；需指定 Desktop 媒体权限补丁。预构建运行包。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "AXTUT/dsh-gesture-control",
+  "repositoryUrl": "https://github.com/AXTUT/dsh-gesture-control",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12949
+}
