@@ -1,0 +1,20 @@
+{
+  "id": "github:DDL095/dsh-moa-native",
+  "kind": "plugin",
+  "name": "dsh-moa-native",
+  "description": "Many models draft, one executes for DeepSeek Harness.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "DDL095/dsh-moa-native",
+  "repositoryUrl": "https://github.com/DDL095/dsh-moa-native",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12984
+}
