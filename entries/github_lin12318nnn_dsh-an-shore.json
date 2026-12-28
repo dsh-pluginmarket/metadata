@@ -1,0 +1,20 @@
+{
+  "id": "github:lin12318nnn/dsh-an-shore",
+  "kind": "plugin",
+  "name": "dsh-an-shore",
+  "description": "岸 · 潮生：给 dsh-world 的独立手机端通道（DSH 插件）。手机浏览器聊天、小屋、手账、世界状态与 108 景出游。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lin12318nnn/dsh-an-shore",
+  "repositoryUrl": "https://github.com/lin12318nnn/dsh-an-shore",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13040
+}
