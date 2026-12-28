@@ -1,0 +1,20 @@
+{
+  "id": "github:luo751/dsh-plugin-memory-cortex",
+  "kind": "plugin",
+  "name": "dsh-plugin-memory-cortex",
+  "description": "Zero-dependency local long-term memory plugin for DeepSeek Harness (DSH 0.1.x–0.4.0+): embedded settings UI, CJK FTS5 hybrid recall, recent session continuity, natural forget, pitfall fixes, lossless v2 backup & secret redaction.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "luo751/dsh-plugin-memory-cortex",
+  "repositoryUrl": "https://github.com/luo751/dsh-plugin-memory-cortex",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12900
+}
