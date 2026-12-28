@@ -1,0 +1,20 @@
+{
+  "id": "github:sidleo/dsh-desktop-mobile-remote",
+  "kind": "plugin",
+  "name": "dsh-desktop-mobile-remote",
+  "description": "Community DSH Desktop plugin: official remote-connection panel in the desktop window + fixed HTTPS mobile entry with QR/pairing login. Requires your own TLS certificate and raw-TCP tunnel. · DSH Desktop 社区插件：桌面端官方远程连接面板 + 固定 HTTPS 手机入口，支持扫码/配对。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sidleo/dsh-desktop-mobile-remote",
+  "repositoryUrl": "https://github.com/sidleo/dsh-desktop-mobile-remote",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12743
+}
