@@ -1,0 +1,20 @@
+{
+  "id": "github:Chsw-CC/dsh-lazy-tools",
+  "kind": "plugin",
+  "name": "dsh-lazy-tools",
+  "description": "DeepSeek Harness 工具收纳与上下文优化插件：按需加载工具、精简命令输出并回看原文、可视化放行面板与调用统计、工作区规则、带历史换模式、按模式开启内置棋谱压缩，并内置可配置的「破甲模式」预设与拒绝重锚。支持 DSH 0.2 / 0.3。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Chsw-CC/dsh-lazy-tools",
+  "repositoryUrl": "https://github.com/Chsw-CC/dsh-lazy-tools",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12932
+}
