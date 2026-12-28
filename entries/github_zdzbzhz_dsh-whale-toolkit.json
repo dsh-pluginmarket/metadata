@@ -1,0 +1,20 @@
+{
+  "id": "github:zdzbzhz/dsh-whale-toolkit",
+  "kind": "plugin",
+  "name": "dsh-whale-toolkit",
+  "description": "鲸鱼工具箱：本地优先的人格核心 + 分层记忆 + 跨会话回忆 + 情绪（后台尺子）+ 编排增强 + 并行会话窗口（DSH 插件）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zdzbzhz/dsh-whale-toolkit",
+  "repositoryUrl": "https://github.com/zdzbzhz/dsh-whale-toolkit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12756
+}
