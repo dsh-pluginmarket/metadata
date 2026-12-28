@@ -1,0 +1,20 @@
+{
+  "id": "github:OpenVulcan/dsh-openvulcan",
+  "kind": "plugin",
+  "name": "dsh-openvulcan",
+  "description": "A desktop and web plugin for DeepSeek Harness (DSH). Manage models and accounts across providers, group projects, and install coding tools with VulcanSkills. Includes a signed model catalog, multimodal tools, context compaction, scoped environment variables, and Vulcan themes.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "OpenVulcan/dsh-openvulcan",
+  "repositoryUrl": "https://github.com/OpenVulcan/dsh-openvulcan",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12658
+}
