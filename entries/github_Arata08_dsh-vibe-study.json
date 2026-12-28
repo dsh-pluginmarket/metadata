@@ -1,0 +1,20 @@
+{
+  "id": "github:Arata08/dsh-vibe-study",
+  "kind": "plugin",
+  "name": "dsh-vibe-study",
+  "description": "Related DeepSeek Harness project: Arata08/dsh-vibe-study",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Arata08/dsh-vibe-study",
+  "repositoryUrl": "https://github.com/Arata08/dsh-vibe-study",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13032
+}
