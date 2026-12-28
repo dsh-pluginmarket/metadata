@@ -1,0 +1,20 @@
+{
+  "id": "github:sysusicily/dsh-cloudoc",
+  "kind": "plugin",
+  "name": "dsh-cloudoc",
+  "description": "☁️ Type # in DeepSeek Harness to browse, cite & read Tencent Docs, WPS KDocs, and Feishu Docs on demand — no business license required.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sysusicily/dsh-cloudoc",
+  "repositoryUrl": "https://github.com/sysusicily/dsh-cloudoc",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12865
+}
