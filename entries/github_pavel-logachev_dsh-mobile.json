@@ -1,0 +1,20 @@
+{
+  "id": "github:pavel-logachev/dsh-mobile",
+  "kind": "plugin",
+  "name": "dsh-mobile",
+  "description": "Unofficial Android client & Windows host plugin for DeepSeek Harness (0.2.0–0.4.0) — offline tinyasr voice, model/effort picker, chat stats, syntax highlighting, demo mode, zero cloud. GPL-3.0.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "pavel-logachev/dsh-mobile",
+  "repositoryUrl": "https://github.com/pavel-logachev/dsh-mobile",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12787
+}
