@@ -1,0 +1,20 @@
+{
+  "id": "github:buxu777/dsh-theme-buxu",
+  "kind": "plugin",
+  "name": "dsh-theme-buxu",
+  "description": "不虚质肤（Buxu Skin）——DeepSeek Harness 主题：18 套配色与纸纹、自定义对话头像（上传裁剪/双头像）、思考强度滑条，零遥测。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "buxu777/dsh-theme-buxu",
+  "repositoryUrl": "https://github.com/buxu777/dsh-theme-buxu",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12901
+}
