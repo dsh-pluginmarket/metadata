@@ -1,0 +1,20 @@
+{
+  "id": "github:KyoMio/dsh-zen-remote",
+  "kind": "plugin",
+  "name": "dsh-zen-remote",
+  "description": "Mobile PWA, lock-screen Web Push, and E2EE multi-machine remote control for DeepSeek Harness (DSH). Zero public IP, self-hostable. DeepSeek Harness 手机免装 PWA 远程操控、锁屏推送与多机加密互联插件。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KyoMio/dsh-zen-remote",
+  "repositoryUrl": "https://github.com/KyoMio/dsh-zen-remote",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12964
+}
