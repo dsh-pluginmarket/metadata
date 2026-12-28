@@ -1,0 +1,20 @@
+{
+  "id": "github:Huxavier666/dsh-homework-assistant",
+  "kind": "plugin",
+  "name": "dsh-homework-assistant",
+  "description": "DeepSeek Harness 作业助手插件：学习通/智慧职教入口、教材术语核对、实践大作业/PPT/Word规范、交付检查，拦乱装和假截图，省词元。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Huxavier666/dsh-homework-assistant",
+  "repositoryUrl": "https://github.com/Huxavier666/dsh-homework-assistant",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13117
+}
