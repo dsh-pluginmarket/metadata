@@ -1,0 +1,20 @@
+{
+  "id": "github:godzhiwzz-create/yanxu-workbench",
+  "kind": "plugin",
+  "name": "yanxu-workbench",
+  "description": "研序：面向科研人员的 Agent 工作台与可移植研究工作流。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "godzhiwzz-create/yanxu-workbench",
+  "repositoryUrl": "https://github.com/godzhiwzz-create/yanxu-workbench",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12739
+}
