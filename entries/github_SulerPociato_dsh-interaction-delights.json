@@ -1,0 +1,20 @@
+{
+  "id": "github:SulerPociato/dsh-interaction-delights",
+  "kind": "plugin",
+  "name": "dsh-interaction-delights",
+  "description": "Local-first interaction delights for DeepSeek Harness: composer triggers, reply-aware stamps, session fortune, runtime receipts, confetti, and a settings panel.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "SulerPociato/dsh-interaction-delights",
+  "repositoryUrl": "https://github.com/SulerPociato/dsh-interaction-delights",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12770
+}
