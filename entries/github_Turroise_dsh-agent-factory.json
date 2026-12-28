@@ -1,0 +1,20 @@
+{
+  "id": "github:Turroise/dsh-agent-factory",
+  "kind": "plugin",
+  "name": "dsh-agent-factory",
+  "description": "Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Turroise/dsh-agent-factory",
+  "repositoryUrl": "https://github.com/Turroise/dsh-agent-factory",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12998
+}
