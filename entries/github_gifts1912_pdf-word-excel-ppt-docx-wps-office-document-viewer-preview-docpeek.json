@@ -1,0 +1,20 @@
+{
+  "id": "github:gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
+  "kind": "plugin",
+  "name": "pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
+  "description": "PDF, Word, Excel and PPT viewer: preview Office documents (docx, xlsx, pptx), PDF, WPS, Pages, Numbers, Keynote and OpenDocument files in the sidebar, with Excel charts shown. Converts Pages and WPS files to Office formats. Runs locally.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
+  "repositoryUrl": "https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12948
+}
