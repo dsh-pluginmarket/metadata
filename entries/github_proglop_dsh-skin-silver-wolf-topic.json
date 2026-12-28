@@ -1,0 +1,20 @@
+{
+  "id": "github:proglop/dsh-skin-silver-wolf-topic",
+  "kind": "plugin",
+  "name": "dsh-skin-silver-wolf-topic",
+  "description": "This is a Silver Wolf-themed skin for the DeepSeek Harness.这是一个以银狼为主题的DeepSeek Harness皮肤。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "proglop/dsh-skin-silver-wolf-topic",
+  "repositoryUrl": "https://github.com/proglop/dsh-skin-silver-wolf-topic",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13138
+}
