@@ -1,0 +1,20 @@
+{
+  "id": "github:Hilbert-beinghappy/seektty",
+  "kind": "plugin",
+  "name": "seektty",
+  "description": "面向 DeepSeek Harness 的 Claude Code 风格终端界面，支持 Windows、macOS 与 Linux，兼容透明终端、VS Code 主题和自定义配色。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Hilbert-beinghappy/seektty",
+  "repositoryUrl": "https://github.com/Hilbert-beinghappy/seektty",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12807
+}
