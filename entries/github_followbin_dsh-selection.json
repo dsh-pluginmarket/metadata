@@ -1,0 +1,20 @@
+{
+  "id": "github:followbin/dsh-selection",
+  "kind": "plugin",
+  "name": "dsh-selection",
+  "description": "DeepSeek Harness (DSH) 划词+截图插件：在任意应用里翻译、解释、OCR、追问 | Select text or capture screen in any app",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "followbin/dsh-selection",
+  "repositoryUrl": "https://github.com/followbin/dsh-selection",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12836
+}
