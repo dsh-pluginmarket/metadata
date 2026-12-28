@@ -1,0 +1,20 @@
+{
+  "id": "github:zhuzhaoyun/Molio",
+  "kind": "plugin",
+  "name": "Molio",
+  "description": "A local-first knowledge base for AI agents. Turn Obsidian notes, PDFs and web clips into a linked wiki. Ask Codex or Claude Code and save answers as Markdown.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhuzhaoyun/Molio",
+  "repositoryUrl": "https://github.com/zhuzhaoyun/Molio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13071
+}
