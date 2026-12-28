@@ -1,0 +1,20 @@
+{
+  "id": "github:wudidiandian/dsh-solo",
+  "kind": "plugin",
+  "name": "dsh-solo",
+  "description": "Remote DeepSeek Harness sessions, tasks and approvals from your phone.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "wudidiandian/dsh-solo",
+  "repositoryUrl": "https://github.com/wudidiandian/dsh-solo",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13116
+}
