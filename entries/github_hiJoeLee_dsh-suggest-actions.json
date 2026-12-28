@@ -1,0 +1,20 @@
+{
+  "id": "github:hiJoeLee/dsh-suggest-actions",
+  "kind": "plugin",
+  "name": "dsh-suggest-actions",
+  "description": "A DeepSeek Harness plugin that adds clickable next-step suggestions under every reply — click to send, or fill the composer and edit before sending.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hiJoeLee/dsh-suggest-actions",
+  "repositoryUrl": "https://github.com/hiJoeLee/dsh-suggest-actions",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12717
+}
