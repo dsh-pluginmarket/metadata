@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-tool-everything",
+  "kind": "plugin",
+  "name": "dsh-tool-everything",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-tool-everything",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-tool-everything",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-tool-everything",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12840
+}
