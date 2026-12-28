@@ -1,0 +1,20 @@
+{
+  "id": "github:cavenzhong/dsh-obsidian-memo",
+  "kind": "plugin",
+  "name": "dsh-obsidian-memo",
+  "description": "DeepSeek Harness 的 Obsidian 便签插件：把 Obsidian 文件夹变成淡色便签墙，随手记、贴图、勾待办；值得继续的想法拖成项目。笔记仍是本地 Markdown。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cavenzhong/dsh-obsidian-memo",
+  "repositoryUrl": "https://github.com/cavenzhong/dsh-obsidian-memo",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12872
+}
