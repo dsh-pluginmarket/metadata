@@ -1,0 +1,20 @@
+{
+  "id": "github:Zephinel/dsh-intelligent-ui",
+  "kind": "plugin",
+  "name": "dsh-intelligent-ui",
+  "description": "Intelligent UI extension for DeepSeek Harness: render OpenUI Lang answers as interactive pages.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Zephinel/dsh-intelligent-ui",
+  "repositoryUrl": "https://github.com/Zephinel/dsh-intelligent-ui",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12586
+}
