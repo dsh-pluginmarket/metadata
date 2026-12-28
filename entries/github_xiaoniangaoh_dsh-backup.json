@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaoniangaoh/dsh-backup",
+  "kind": "plugin",
+  "name": "dsh-backup",
+  "description": "DSH 插件：备份与恢复 DSH 记忆、插件配置、已安装插件与设置。默认本地目录；GitHub 上传、WebDAV、S3、OneDrive、OpenList 均为可选目标。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaoniangaoh/dsh-backup",
+  "repositoryUrl": "https://github.com/xiaoniangaoh/dsh-backup",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12798
+}
