@@ -1,0 +1,20 @@
+{
+  "id": "github:sophie007w/dsh-file-annotations",
+  "kind": "plugin",
+  "name": "dsh-file-annotations",
+  "description": "DeepSeek Harness 文件批注插件，右侧预览文档，选中原文直接引用到对话，点击历史消息回到原文。支持 Markdown、Word、PDF、Excel 和 PPT。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "sophie007w/dsh-file-annotations",
+  "repositoryUrl": "https://github.com/sophie007w/dsh-file-annotations",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13119
+}
