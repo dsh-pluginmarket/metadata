@@ -1,0 +1,20 @@
+{
+  "id": "github:zhourenke/dsh-tool-call-limit",
+  "kind": "plugin",
+  "name": "dsh-tool-call-limit",
+  "description": "Related DeepSeek Harness project: zhourenke/dsh-tool-call-limit",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "zhourenke/dsh-tool-call-limit",
+  "repositoryUrl": "https://github.com/zhourenke/dsh-tool-call-limit",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12841
+}
