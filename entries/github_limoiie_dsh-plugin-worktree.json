@@ -1,0 +1,20 @@
+{
+  "id": "github:limoiie/dsh-plugin-worktree",
+  "kind": "plugin",
+  "name": "dsh-plugin-worktree",
+  "description": "Related DeepSeek Harness project: limoiie/dsh-plugin-worktree",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "limoiie/dsh-plugin-worktree",
+  "repositoryUrl": "https://github.com/limoiie/dsh-plugin-worktree",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12701
+}
