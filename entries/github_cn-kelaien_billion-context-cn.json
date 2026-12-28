@@ -1,0 +1,20 @@
+{
+  "id": "github:cn-kelaien/billion-context-cn",
+  "kind": "plugin",
+  "name": "billion-context-cn",
+  "description": "为billion-context的提示词打上中文补丁，可以有效避免使用该插件时，多轮对话大模型会越来越倾向于使用英文思考的问题",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "cn-kelaien/billion-context-cn",
+  "repositoryUrl": "https://github.com/cn-kelaien/billion-context-cn",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12828
+}
