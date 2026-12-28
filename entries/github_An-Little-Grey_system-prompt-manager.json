@@ -1,0 +1,20 @@
+{
+  "id": "github:An-Little-Grey/system-prompt-manager",
+  "kind": "plugin",
+  "name": "system-prompt-manager",
+  "description": "DSH 系统提示词管理插件：按 Agent 预设管理个人提示词与系统提示词改写",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "An-Little-Grey/system-prompt-manager",
+  "repositoryUrl": "https://github.com/An-Little-Grey/system-prompt-manager",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13049
+}
