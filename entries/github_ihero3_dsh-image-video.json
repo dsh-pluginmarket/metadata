@@ -1,0 +1,20 @@
+{
+  "id": "github:ihero3/dsh-image-video",
+  "kind": "plugin",
+  "name": "dsh-image-video",
+  "description": "DeepSeek Harness 插件：文生图与文生视频工具，支持 minimax-h3 、 wan3.0-video、Seedance2.5 服务商切换、异步轮询、克隆爆款视频",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ihero3/dsh-image-video",
+  "repositoryUrl": "https://github.com/ihero3/dsh-image-video",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12645
+}
