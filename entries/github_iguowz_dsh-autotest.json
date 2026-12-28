@@ -1,0 +1,20 @@
+{
+  "id": "github:iguowz/dsh-autotest",
+  "kind": "plugin",
+  "name": "dsh-autotest",
+  "description": "面向 DSH/LLM 与测试工程师的多通道 UI 自动化插件，统一 Android ADB、Web Playwright、WebView CDP 的目标发现、观察、查询、受控操作、断言、用例执行与证据产出",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "iguowz/dsh-autotest",
+  "repositoryUrl": "https://github.com/iguowz/dsh-autotest",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12578
+}
