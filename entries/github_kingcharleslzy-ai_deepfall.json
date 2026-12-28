@@ -1,0 +1,20 @@
+{
+  "id": "github:kingcharleslzy-ai/deepfall",
+  "kind": "plugin",
+  "name": "deepfall",
+  "description": "Open-source desktop AI assistant for macOS & Windows, built for DeepSeek · 专为 DeepSeek 打造的 Mac 与 Windows 双端开源桌面 AI 助手：按 ⌥/Alt + 空格说句话，DeepSeek Flash 看着屏幕跨应用替你干活；国内免代理安装、可选一键办公文档直编、桌宠蓝铃。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "kingcharleslzy-ai/deepfall",
+  "repositoryUrl": "https://github.com/kingcharleslzy-ai/deepfall",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12662
+}
