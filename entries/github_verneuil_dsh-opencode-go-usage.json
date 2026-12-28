@@ -1,0 +1,20 @@
+{
+  "id": "github:verneuil/dsh-opencode-go-usage",
+  "kind": "plugin",
+  "name": "dsh-opencode-go-usage",
+  "description": "DeepSeek balance and OpenCode Go usage (5-hour / weekly / monthly) merged into one floating pill, with a matching settings page",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "verneuil/dsh-opencode-go-usage",
+  "repositoryUrl": "https://github.com/verneuil/dsh-opencode-go-usage",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13093
+}
