@@ -1,0 +1,20 @@
+{
+  "id": "github:Toximiner/dsh-tokmeter",
+  "kind": "plugin",
+  "name": "dsh-tokmeter",
+  "description": "Live model decode speed (tok/s) pill for the DeepSeek Harness Web UI",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "Toximiner/dsh-tokmeter",
+  "repositoryUrl": "https://github.com/Toximiner/dsh-tokmeter",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12561
+}
