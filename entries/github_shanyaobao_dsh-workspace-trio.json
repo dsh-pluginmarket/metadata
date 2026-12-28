@@ -1,0 +1,20 @@
+{
+  "id": "github:shanyaobao/dsh-workspace-trio",
+  "kind": "plugin",
+  "name": "dsh-workspace-trio",
+  "description": "A DeepSeek Harness plugin that prepares Deliverables / Backups / Temp folders in each local workspace and gives the agent clear file-placement rules.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "shanyaobao/dsh-workspace-trio",
+  "repositoryUrl": "https://github.com/shanyaobao/dsh-workspace-trio",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12905
+}
