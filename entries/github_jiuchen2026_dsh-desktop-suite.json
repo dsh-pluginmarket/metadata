@@ -1,0 +1,20 @@
+{
+  "id": "github:jiuchen2026/dsh-desktop-suite",
+  "kind": "plugin",
+  "name": "dsh-desktop-suite",
+  "description": "Windows desktop control suite for DeepSeek Harness: window enumerate, UIA tree, click/type/key/scroll/screenshot in one tool",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "jiuchen2026/dsh-desktop-suite",
+  "repositoryUrl": "https://github.com/jiuchen2026/dsh-desktop-suite",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12899
+}
