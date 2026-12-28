@@ -1,0 +1,20 @@
+{
+  "id": "github:ralphtc/dsh-enhanced",
+  "kind": "plugin",
+  "name": "dsh-enhanced",
+  "description": "General enhancements for DeepSeek Harness Web, including chat and workspace organization, conversation recovery, context management, task verification, and media previews.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ralphtc/dsh-enhanced",
+  "repositoryUrl": "https://github.com/ralphtc/dsh-enhanced",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12963
+}
