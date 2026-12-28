@@ -1,0 +1,20 @@
+{
+  "id": "github:xia-sc/dsh-workspace-integrity",
+  "kind": "plugin",
+  "name": "dsh-workspace-integrity",
+  "description": "Windows-only DSH bundle that repairs Low integrity labels left by the workspace-write sandbox",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xia-sc/dsh-workspace-integrity",
+  "repositoryUrl": "https://github.com/xia-sc/dsh-workspace-integrity",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12996
+}
