@@ -1,0 +1,20 @@
+{
+  "id": "github:KylinMountain/tradingagents-dsh",
+  "kind": "plugin",
+  "name": "tradingagents-dsh",
+  "description": "A 股多智能体投研插件（TradingAgents for DeepSeek Harness）：分析师团队研究一只股票，给出引用证据的报告",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "KylinMountain/tradingagents-dsh",
+  "repositoryUrl": "https://github.com/KylinMountain/tradingagents-dsh",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12698
+}
