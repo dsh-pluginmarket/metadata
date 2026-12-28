@@ -1,0 +1,20 @@
+{
+  "id": "github:hlupwancheng/dsh-hlup-systems",
+  "kind": "plugin",
+  "name": "dsh-hlup-systems",
+  "description": "Hailiang Youpin Cloud Warehouse system launcher for DeepSeek Harness",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "hlupwancheng/dsh-hlup-systems",
+  "repositoryUrl": "https://github.com/hlupwancheng/dsh-hlup-systems",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12707
+}
