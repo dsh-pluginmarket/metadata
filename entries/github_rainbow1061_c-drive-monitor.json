@@ -1,0 +1,20 @@
+{
+  "id": "github:rainbow1061/c-drive-monitor",
+  "kind": "plugin",
+  "name": "c-drive-monitor",
+  "description": "DeepSeek Harness 插件：监控 C 盘容量、历史变化与写入活跃线索，提前发现磁盘爆满风险。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "rainbow1061/c-drive-monitor",
+  "repositoryUrl": "https://github.com/rainbow1061/c-drive-monitor",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12916
+}
