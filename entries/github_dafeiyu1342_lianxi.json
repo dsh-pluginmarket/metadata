@@ -1,0 +1,20 @@
+{
+  "id": "github:dafeiyu1342/lianxi",
+  "kind": "plugin",
+  "name": "lianxi",
+  "description": "鲢汐 Lianxi · DeepSeek Harness 陪伴插件。九景互动、十三维情绪、作息与本地记忆。支持私聊隔离、记忆更正和工作时免打扰。 仅供非商业用途。",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dafeiyu1342/lianxi",
+  "repositoryUrl": "https://github.com/dafeiyu1342/lianxi",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12564
+}
