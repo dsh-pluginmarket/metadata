@@ -1,0 +1,20 @@
+{
+  "id": "github:lumoio/dsh-chat-delete",
+  "kind": "plugin",
+  "name": "dsh-chat-delete",
+  "description": "Adds Delete conversation to the DSH sidebar menu with confirmation, activity safety checks, and permanent removal of the stored log.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lumoio/dsh-chat-delete",
+  "repositoryUrl": "https://github.com/lumoio/dsh-chat-delete",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12786
+}
