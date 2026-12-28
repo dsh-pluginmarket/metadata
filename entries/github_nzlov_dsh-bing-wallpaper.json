@@ -1,0 +1,20 @@
+{
+  "id": "github:nzlov/dsh-bing-wallpaper",
+  "kind": "plugin",
+  "name": "dsh-bing-wallpaper",
+  "description": "Daily Bing wallpapers, image-derived theme colours, and automatic light/dark appearance for DSH Web.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "nzlov/dsh-bing-wallpaper",
+  "repositoryUrl": "https://github.com/nzlov/dsh-bing-wallpaper",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13106
+}
