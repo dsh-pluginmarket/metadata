@@ -1,0 +1,20 @@
+{
+  "id": "github:ai-acexy/dsh-workspace-config-plugin",
+  "kind": "plugin",
+  "name": "dsh-workspace-config-plugin",
+  "description": "A DSH Web plugin that lets each workspace override the default model and MCP servers without changing global settings.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "ai-acexy/dsh-workspace-config-plugin",
+  "repositoryUrl": "https://github.com/ai-acexy/dsh-workspace-config-plugin",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12860
+}
