@@ -1,0 +1,20 @@
+{
+  "id": "github:dnmsrc/dsh-local-resource-console",
+  "kind": "plugin",
+  "name": "dsh-local-resource-console",
+  "description": "dsh 插件：本地资源自动调度控制台（Strata/ComfyUI/LoRA 互斥调度、动态工作流+最小量测试闸门、后台委托执行、只读状态面板）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "dnmsrc/dsh-local-resource-console",
+  "repositoryUrl": "https://github.com/dnmsrc/dsh-local-resource-console",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12595
+}
