@@ -1,0 +1,20 @@
+{
+  "id": "github:xiaoman200318/dsh-lmc",
+  "kind": "plugin",
+  "name": "dsh-lmc",
+  "description": "LMC 长期记忆 · 给 DSH 小鱼用的分层记忆库（MIT 开源）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "xiaoman200318/dsh-lmc",
+  "repositoryUrl": "https://github.com/xiaoman200318/dsh-lmc",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 13011
+}
