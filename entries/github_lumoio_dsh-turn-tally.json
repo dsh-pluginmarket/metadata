@@ -1,0 +1,20 @@
+{
+  "id": "github:lumoio/dsh-turn-tally",
+  "kind": "plugin",
+  "name": "dsh-turn-tally",
+  "description": "Shows estimated per-turn and whole-conversation costs in DSH Web Chat, calculated from provider-reported token usage and a configurable rate table.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "lumoio/dsh-turn-tally",
+  "repositoryUrl": "https://github.com/lumoio/dsh-turn-tally",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12858
+}
