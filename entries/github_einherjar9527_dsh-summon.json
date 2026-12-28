@@ -1,0 +1,20 @@
+{
+  "id": "github:einherjar9527/dsh-summon",
+  "kind": "plugin",
+  "name": "dsh-summon",
+  "description": "Summon：按一下热键，在任意应用上方唤出 DeepSeek Harness 助手（截图、联网、读写文件，一键带进 DSH 会话）",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "einherjar9527/dsh-summon",
+  "repositoryUrl": "https://github.com/einherjar9527/dsh-summon",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12863
+}
