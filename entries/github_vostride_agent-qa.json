@@ -1,0 +1,20 @@
+{
+  "id": "github:vostride/agent-qa",
+  "kind": "plugin",
+  "name": "agent-qa",
+  "description": "Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "vostride/agent-qa",
+  "repositoryUrl": "https://github.com/vostride/agent-qa",
+  "tags": [
+    "dsh-plugin",
+    "community"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "deepseek-harness-plugin[bot]",
+  "issueNumber": 12911
+}
