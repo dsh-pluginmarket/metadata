@@ -1,0 +1,25 @@
+{
+  "id": "github:luyu-go/dsh-qa-switch",
+  "kind": "plugin",
+  "name": "dsh-qa-switch",
+  "description": "Read-only Q&A mode switch beside the DeepSeek Harness composer. The bilingual (Chinese/English) pill button toggles a per-session question-answering mode that allows only read-only and network-query tools, blocks mutating/executing/delegating tools before dispatch, queues official interjections for the next turn, and applies mid-turn toggles only at the next turn boundary. Supports DSH 0.2.0-rc.1 through 0.4.0. README includes a WeChat Pay donation QR code.",
+  "source": "github",
+  "sources": [
+    "github",
+    "npm"
+  ],
+  "githubRepo": "luyu-go/dsh-qa-switch",
+  "repositoryUrl": "https://github.com/luyu-go/dsh-qa-switch",
+  "npmPackage": "dsh-qa-switch",
+  "tags": [
+    "dsh",
+    "dsh-plugin",
+    "qa-mode",
+    "read-only",
+    "deepseek-harness"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "luyu-go",
+  "issueNumber": 13199
+}
