@@ -1,0 +1,26 @@
+{
+  "id": "github:forrestsweet/dsh-agent-replay",
+  "kind": "plugin",
+  "name": "dsh-agent-replay",
+  "description": "Unofficial DeepSeek Harness session replay and privacy-first sharing plugin. It adds a session-scoped Replay timeline and can export selected turns as standalone interactive HTML, Markdown, or a reopenable redacted snapshot. Sharing defaults to the latest turn's user messages and final public assistant answer; tool/command/error traces and attachment placeholders require explicit opt-in. System context, live events, hidden reasoning, and attachment file bytes are excluded. A strict offline CSP, event allowlist, and second redaction pass protect standalone output. The install-free Agent Replay Studio at https://forrestsweet.github.io/dsh-agent-replay/studio.html processes local JSON or pasted data entirely in the browser and supports both agent-replay/v1 snapshots and dsh-turn-export JSON. Current target compatibility is DeepSeek Harness 0.4.0-rc.2 with Cordis ~4.3.0; verification includes typecheck, build, 20/20 tests, prebuilt release checksum verification, CI, Pages deployment, and desktop/mobile Playwright checks. AI assistance disclosure: Codex (OpenAI) assisted with design, implementation, tests, documentation, release preparation, browser verification, and this submission. The project is independently maintained and not endorsed by the DeepSeek Harness team. DSH is pre-1.0, so plugin contracts can change.",
+  "source": "github",
+  "sources": [
+    "github"
+  ],
+  "githubRepo": "forrestsweet/dsh-agent-replay",
+  "repositoryUrl": "https://github.com/forrestsweet/dsh-agent-replay",
+  "tags": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "session-replay",
+    "observability",
+    "privacy",
+    "redaction",
+    "local-first",
+    "typescript"
+  ],
+  "status": "active",
+  "official": false,
+  "submittedBy": "forrestsweet",
+  "issueNumber": 13202
+}
